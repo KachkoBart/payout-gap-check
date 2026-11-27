@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Payout Gap Check · Interactive sample</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <strong>Payout Gap Check</strong>
+      <nav aria-label="Demo navigation">
+        <a href="#cedar">Cedar payment</a>
+        <a href="#replay">Agent replay</a>
+        <a href="https://github.com/KachkoBart/payout-gap-check">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="load-status" role="status">Loading the synthetic sample…</p>
+    <div id="demo" hidden>
+      <section id="cedar" aria-labelledby="cedar-title">
+        <div class="intro">
+          <div>
+            <h1 id="cedar-title">Can you cover both bills?</h1>
+            <p>Two supplier invoices draw from the same bank balance on 30 November.</p>
+          </div>
+          <span class="sample-label">Synthetic sample</span>
+        </div>
+        <div class="board">
+          <article class="panel forecast" aria-labelledby="forecast-title">
+            <h2 id="forecast-title">Payment calendar</h2>
+            <div class="figures">
+              <div><span>Combined shortfall</span><strong id="gap"></strong></div>
+              <div><span>Cedar deadline</span><strong id="deadline"></strong></div>
+            </div>
+            <p class="result" id="decision" aria-live="polite"></p>
+            <table>
+              <thead><tr><th scope="col">Invoice</th><th scope="col">Due</th><th scope="col">Amount</th></tr></thead>
+              <tbody id="bills"></tbody>
+            </table>
+            <section class="recommendation" aria-labelledby="move-title">
+              <div><h3 id="move-title">Suggested deadline</h3><p id="suggestion"></p></div>
+              <div class="actions">
+                <button class="primary" id="prepare" type="button">Prepare supplier draft</button>
+                <button class="secondary" id="open-credit" type="button">Open booked bank row</button>
+              </div>
+            </section>
+          </article>
+          <article class="panel communication" aria-labelledby="draft-title">
+            <h2 id="draft-title">Talk to Cedar</h2>
+            <p>Prepare an editable note, then try the two sample replies.</p>
+            <section id="conversation" hidden>
+              <label for="draft">Draft for <span id="invoice-ref"></span></label>
+              <textarea id="draft" rows="5" spellcheck="false"></textarea>
+              <div class="actions">
+                <button class="secondary" id="copy" type="button">Copy draft</button>
+                <span id="copy-status" role="status"></span>
+              </div>
+              <div class="reply-review">
+                <h3>Supplier reply</h3>
+                <div id="reply-actions" class="actions" aria-label="Sample replies"></div>
+                <blockquote id="reply" hidden></blockquote>
+                <div class="actions">
+                  <button class="primary" id="apply" type="button" hidden>Apply confirmed deadline</button>
+                  <button class="secondary" id="reset" type="button">Reset sample</button>
+                </div>
+              </div>
+            </section>
+          </article>
+        </div>
+      </section>
+      <section id="replay" class="panel replay" aria-labelledby="replay-title">
+        <h2 id="replay-title">Watch the adaptive queue</h2>
+        <p>Replay the recorded 20-task Polza run. The comparison below uses a separate pair of measured runs.</p>
+        <div id="comparison" class="figures"></div>
+        <div class="trace">
+          <div class="trace-top">
+            <p><strong id="active-agents"></strong> agents active</p>
+            <ul id="agent-pairs" aria-hidden="true"></ul>
+          </div>
+          <p id="queue-counts"></p>
+        </div>
+        <div class="actions">
+          <button class="primary" id="play" type="button">Replay saved run</button>
+          <button class="secondary" id="peak" type="button">Jump to peak</button>
+        </div>
+        <label class="scrub-label" for="position">Replay position <output id="position-label"></output></label>
+        <input id="position" type="range" step="1" value="0">
+        <p class="method">Both comparison runs matched 20 of 20 expected outcomes and bank rows.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a href="https://github.com/KachkoBart/payout-gap-check#quickstart">Run the full workspace locally</a>
+    <a href="https://github.com/KachkoBart/payout-gap-check/blob/main/evidence/review-queue/README.md">Benchmark evidence</a>
+  </footer>
+  <dialog id="bank" aria-labelledby="bank-title">
+    <form method="dialog" class="dialog-title">
+      <h2 id="bank-title">Booked credit</h2>
+      <button class="secondary" aria-label="Close bank evidence">Close</button>
+    </form>
+    <dl id="bank-record"></dl>
+    <a id="statement" target="_blank" rel="noopener noreferrer">Open original CSV</a>
+  </dialog>
+</body>
+</html>

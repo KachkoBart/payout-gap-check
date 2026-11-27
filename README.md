@@ -2,7 +2,47 @@
 
 **Can you pay the supplier by Friday if your payout is still pending?** Payout Gap Check compares a supplier invoice with booked bank cash. A small shop can see what is due, how much is still to fund and which source rows support that result.
 
-[Try it without an API key](#quickstart) · [Four screenshots](#demo) · [Architecture](#how-it-works) · [Evaluation](#evaluation)
+[Open the interactive demo](https://kachkobart.github.io/payout-gap-check/judge/) · [Run locally](#quickstart) · [Architecture](#architecture) · [Four screenshots](#demo) · [Evaluation](#evaluation)
+
+## What you can try
+
+- **Find a safer deadline.** Cedar and Alder share one balance and are €1,575 short at 16:00. The planner finds a booked €125 credit at 16:40 and suggests moving Cedar. The remaining shortfall would be €1,450.
+- **Draft the request to the supplier.** The editable note fills in the invoice reference, proposed date, time and zone. Try a tentative reply, then an explicit agreement. Applying the agreement updates the calendar and preserves the original invoice. [Supplier workflow](docs/SUPPLIER-COMMUNICATION.md)
+- **Replay the adaptive agents.** Each invoice has two independent Mozaik reviewers. With more work waiting, the queue admits up to three pairs. The same 20 synthetic reviews took **38.22 s with one pair** and **16.05 s with the adaptive queue**, with 20/20 correct decisions and bank citations in both runs. [Raw measurements](evidence/review-queue/README.md)
+
+## Architecture
+
+```mermaid
+flowchart TD
+    subgraph Coverage["Invoice coverage"]
+        Start["Case starts"] --> Supplier["Supplier agent · PDF and deadline"]
+        Start --> Bank["Bank agent · CSV and booked cash"]
+        Supplier --> State["Shared Mozaik case state"]
+        Bank --> State
+        State -->|Was this payout booked by the cutoff?| Followup["Bank agent follow-up"]
+        Followup -->|Cited bank row or missing proof| Verify["Source checks + integer-cent calculation"]
+    end
+    subgraph Replies["Supplier replies"]
+        Queue["Adaptive queue · one to three pairs"] --> ReadReply["Supplier reply reviewer"]
+        Queue --> ReadBank["Bank deadline reviewer"]
+        ReadReply --> Confirm["Verified agreement and bank evidence"]
+        ReadBank --> Confirm
+    end
+    Verify --> Card["Calendar, proposed deadline and supplier draft"]
+    Confirm -->|User applies the deadline| Card
+```
+
+The two agent loops begin concurrently. The bank follow-up answers the supplier agent's question after both initial findings reach shared state. The public sample uses the same planner and draft generator as the workspace and replays a saved Polza run. [Architecture and event flow](docs/ARCHITECTURE.md)
+
+## Supplier draft example
+
+> Hi Cedar team,
+>
+> Can we move the payment deadline for invoice CSE-318 to 4:40 pm CET on 30 November 2026?
+>
+> Thanks
+
+The merchant can edit or copy the draft in the payment workspace. [Try the Cedar sample](https://kachkobart.github.io/payout-gap-check/judge/#cedar) · [Supplier workflow](docs/SUPPLIER-COMMUNICATION.md)
 
 ## Why it matters
 

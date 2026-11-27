@@ -39,6 +39,10 @@ The two initial requests may overlap. The follow-up depends on both findings. Th
 - Calculations use integer cents. The latest time considered is the earlier of the cutoff and the statement observation. Each payment is assessed against its own statement. The calendar displays these checks per payment.
 - Replacing a source creates a new local version. The older result remains linked to the documents it used. When evidence is inconclusive, the card shows what needs clarification.
 
+## Public interactive sample
+
+The public page loads a single synthetic fixture and a recorded timeline. The fixture exporter runs the workspace planner on the Cedar and Alder PDF and CSV inputs, calls the same supplier draft generator and checks both canned replies. The browser switches between those verified states. The queue replay uses the recorded timestamp and active-agent count at each point. Regenerate the fixture with `node scripts/export-judge-demo.ts`. [Public demo](https://kachkobart.github.io/payout-gap-check/judge/) · [Exporter](../scripts/export-judge-demo.ts)
+
 ## Repository map
 
 | Path | Purpose |

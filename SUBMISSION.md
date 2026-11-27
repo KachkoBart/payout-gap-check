@@ -9,7 +9,7 @@
 | Team name | Leave blank for a solo entry |
 | Track | Agents in Finance |
 | Repository URL | https://github.com/KachkoBart/payout-gap-check |
-| Live deployment URL | Optional. Add a public deployment URL if available. |
+| Live deployment URL | https://kachkobart.github.io/payout-gap-check/judge/ |
 | Demo or video URL | Leave blank for this submission. The README contains the screenshot walkthrough and instructions for opening the local demo. |
 | Rules checkbox | Review and accept the rules in the form before submitting |
 
@@ -36,7 +36,7 @@ Upload these four PNGs in order. Each is below the 5 MB limit.
 
 ## Verify from the repository
 
-Start the workspace with the [README quickstart](README.md#quickstart). Choose **Try Cedar sample** to open the calendar on the shortfall and try both supplier replies. Then open **Interactive demo**, keep **Northstar · Payout in transit** selected, and choose **Parallel review** followed by **Outcome**. Open statement row 5, then switch to **Northstar · Payout booked** to see the shortfall fall from €1,550 to €50. Open **Batch benchmark**, select **20 tasks** and compare the two recorded runs. The bundled recordings use synthetic data and replay without provider credentials.
+Open the [public interactive sample](https://kachkobart.github.io/payout-gap-check/judge/) to try both supplier replies, inspect the original statement and replay the adaptive queue. Start the full workspace with the [README quickstart](README.md#quickstart) to see the Northstar handoff and compare the pending and booked statement versions. The samples and recordings use synthetic data and need no provider credentials for replay.
 
 Clean-install check on Windows with Node 24.15.0 and npm 11.12.1. The local candidate installed with `npm ci` and passed TypeScript, 62 automated tests and the HTTP smoke checks without provider credentials.
 
