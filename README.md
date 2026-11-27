@@ -1,8 +1,18 @@
 # Payout Gap Check
 
-**Will your bank balance cover your supplier bills when they're due?** Payout Gap Check shows small online merchants when cash will run short, which bank entries support the result and whether moving a bill could help.
+**See which supplier bills you can pay by their deadlines and what to do about a shortfall.** Payout Gap Check turns invoices and bank records into a payment calendar with evidence for each decision.
 
-[Try the interactive demo](https://kachkobart.github.io/payout-gap-check/judge/) · [See the workflow](#demo) · [Run locally](#quickstart) · [Architecture](#architecture) · [Evaluation](#evaluation)
+[Try Cedar](https://kachkobart.github.io/payout-gap-check/judge/) · [Follow the agents](https://kachkobart.github.io/payout-gap-check/judge/#review) · [See the workflow](#demo) · [Run locally](#quickstart) · [Architecture](#architecture) · [Evaluation](#evaluation)
+
+## What it can do
+
+- **Read invoices and bank evidence.** Import a supplier PDF, an optional addendum and a EUR bank CSV. Open the invoice amount and deadline on the PDF and the matching rows in the statement.
+- **Forecast the cash shortfall.** Check one bill or combine unpaid bills on the same account. Count booked cash and see the first deadline the balance cannot cover.
+- **Check payout and transfer status.** Match Stripe, Square and GoCardless Sandbox payouts to booked statement entries. Check an existing Wise Sandbox transfer from its payment card.
+- **Suggest a later date and draft the request.** Use an observed bank credit to find a deadline that reduces the gap. Edit or copy a draft with the invoice reference and proposed time. After explicit agreement, apply the change and recalculate the calendar. The original invoice and reply history stay available.
+- **Run and replay agent checks.** Two Mozaik agents review the invoice and bank records in parallel. For batches of supplier replies, the adaptive queue grows from **one to three pairs** as work remains. Replays show what the agents read, which question they exchanged and which rows supported the outcome. Results can also be exported as JSON or HTML.
+
+**Measured on 20 synthetic reviews:** one pair took **38.22 s**. The adaptive queue reached **six active agents** and took **16.05 s**, with **20/20** correct decisions and bank citations in both modes. [Replay the queue](https://kachkobart.github.io/payout-gap-check/judge/#replay) · [Benchmark evidence](evidence/review-queue/README.md)
 
 ## Why it matters
 
@@ -10,14 +20,9 @@ A supplier invoice can come due while the money from a sale is still in transit.
 
 In the 2025 U.S. Small Business Credit Survey, **50%** of small employer firms reported uneven cash flow. In a separate survey, **52%** of EU enterprises reported problems from late payments in 2024.
 
-<details>
-<summary>Survey chart and sources</summary>
-
 ![Two independent surveys. Among U.S. small employer firms in 2025, 50% reported uneven cash flow and 54% reported difficulty paying operating expenses. The EU share reporting problems from late payments was 47%, 44%, 42%, 43%, 47% and 52% from 2019 to 2024.](docs/images/cash-flow-survey.png)
 
 *Chart sources* · [Federal Reserve Banks, 2026 Report on Employer Firms, p. 3](https://www.fedsmallbusiness.org/-/media/project/clevelandfedtenant/fsbsite/reports/2026/2026-report-on-employer-firms/2026-report-on-employer-firms.pdf#page=9) · [EU Payment Observatory, 2025 Annual Report, fig. 1](https://single-market-economy.ec.europa.eu/document/download/db1722d8-9cad-40fd-9ad4-f56a907317fa_en?filename=AnnualReport2025_FinalC.pdf#page=14)
-
-</details>
 
 ## How Payout Gap Check helps
 
@@ -27,7 +32,7 @@ In the 2025 U.S. Small Business Credit Survey, **50%** of small employer firms r
 
 ## Demo
 
-Try the Cedar decision and the saved batch replay in your browser. The four screenshots below also show the Northstar document check from the local workspace. [Open the public demo](https://kachkobart.github.io/payout-gap-check/judge/)
+Try the Cedar decision, Northstar agent review and adaptive batch replay in your browser. [Open the public demo](https://kachkobart.github.io/payout-gap-check/judge/)
 
 ### 1. Find the shortfall and a possible move
 
@@ -37,7 +42,7 @@ Alder and Cedar share one bank account. Together they are **€1,575 short at 16
 
 ### 2. Check which money is available
 
-In the Northstar case, the supplier agent asks whether a **€1,500** payout was booked by the deadline. The bank agent points to row 5, where it is marked pending. Their initial requests overlapped for **2.000 seconds**. Switch to the booked version to see the shortfall fall from **€1,550 to €50**. [Highlighted invoice PDF](docs/images/northstar-invoice-evidence.png) · [Northstar inputs and audit pair](evidence/workspace/README.md)
+In the Northstar case, the supplier agent asks whether a **€1,500** payout was booked by the deadline. The bank agent points to row 5, where it is marked pending. Their initial requests overlapped for **2.000 seconds**. The replay highlights the invoice total, deadline and cited row. Switch to the booked version to see the shortfall fall from **€1,550 to €50**. [Replay the evidence](https://kachkobart.github.io/payout-gap-check/judge/#review) · [Northstar inputs and audit pair](evidence/workspace/README.md)
 
 ![The supplier agent's question and highlighted bank row 5, marked Pending](docs/images/northstar-handoff.png)
 
@@ -117,6 +122,8 @@ Try the booked, pending and bounced GoCardless examples under **Load sample work
 
 ## Evaluation
 
+API cost estimates use the Bank of Russia rate on 27 November 2026 of 82.1265 RUB per USD, rounded to four decimal places after conversion. Raw billing remains in the run evidence. [Exchange rate source](https://cbr.ru/eng/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=27.11.2026)
+
 | Check | Recorded result |
 | --- | --- |
 | Initial request overlap | **2.000 s** pending and **2.205 s** booked, with distinct agents and loop IDs. [Northstar traces](evidence/workspace/README.md) |
@@ -128,11 +135,11 @@ Try the booked, pending and bounced GoCardless examples under **Load sample work
 
 We ran the same three synthetic cases twice per configuration on GPT-4.1 Mini through Polza. One analyst received all the records in a single call. The Mozaik pair made two overlapping initial calls and a bank follow-up. Both used the same ledger, evidence validators and expected results.
 
-| Configuration | Exact results | Passed citation check | Rejected results | False Covered | Median wall time (all runs) | Polza cost for 6 runs |
+| Configuration | Exact results | Passed citation check | Rejected results | False Covered | Median wall time (all runs) | Est. cost for 6 runs (USD) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| One analyst, initial prompt | 0/6 | 0/6 | 6 | 0 | 4.644 s | ₽0.624 |
-| One analyst, clarified prompt | 4/6 | 4/6 | 2 | 0 | 4.667 s | ₽0.599 |
-| Two agents, Mozaik | **6/6** | **6/6** | **0** | 0 | 4.825 s | ₽1.011 |
+| One analyst, initial prompt | 0/6 | 0/6 | 6 | 0 | 4.644 s | 0.0076 |
+| One analyst, clarified prompt | 4/6 | 4/6 | 2 | 0 | 4.667 s | 0.0073 |
+| Two agents, Mozaik | **6/6** | **6/6** | **0** | 0 | 4.825 s | 0.0123 |
 
 The initial prompt produced four responses with bracketed citation IDs. Clarifying the format fixed those four rejections. On both attempts at the amended deadline case, the same analyst cited the booked row but still judged payout proof against the invoice total. The validator rejected those answers. The pair cost about 1.7× as much as the clarified one-call run. Its observational median was close, and the follow-up was measured in a separate batch. The pair includes a code-constrained review schema, so this measures the whole workflow. [Protocol, case results and raw measurements](evidence/agent-count/README.md)
 
@@ -140,14 +147,14 @@ The initial prompt produced four responses with bracketed citation IDs. Clarifyi
 
 In the controlled test, one sequential agent, two sequential agents and two parallel agents used the same three planned requests, evidence, prompt templates, JSON schemas and validators. Each model ran the same three cases twice per mode. Values in each cell follow that order.
 
-| Polza model | Exact results / 6 | Full citation passes / 6 | Median accepted time | Reported rubles per six trials |
+| Polza model | Exact results / 6 | Full citation passes / 6 | Median accepted time | Est. cost per six trials (USD) |
 | --- | --- | --- | --- | --- |
-| GPT-4.1 Mini | **6 · 6 · 6** | 6 · 6 · 6 | 8.066 · 7.906 · 5.611 s | 1.024 · 1.003 · 1.001 |
-| GPT-4.1 Nano | 5 · 4 · 5 | 5 · 4 · 5 | 5.636 · 5.550 · 4.127 s | 0.235 · 0.205 · 0.234† |
-| GPT-4o mini | 0 · 0 · 0 | 0 · 0 · 0 | — | 0.124 · 0.125 · 0.145† |
-| Claude Haiku 4.5 | **6 · 6 · 6** | 6 · 6 · 6 | 6.659 · 6.427 · 4.599 s | 4.037 · 4.035 · 4.039 |
-| Gemini 2.5 Flash-Lite | **6 · 6 · 6** | 6 · 6 · 6 | 5.121 · 5.731 · 4.242 s | 0.261 · 0.268† · 0.269 |
-| DeepSeek V3.2 | 4 · 3 · 4 | 4 · 3 · 4 | 12.481 · 15.121 · 9.502 s | 0.408 · 0.297† · 0.367 |
+| GPT-4.1 Mini | **6 · 6 · 6** | 6 · 6 · 6 | 8.066 · 7.906 · 5.611 s | 0.0125 · 0.0122 · 0.0122 |
+| GPT-4.1 Nano | 5 · 4 · 5 | 5 · 4 · 5 | 5.636 · 5.550 · 4.127 s | 0.0029 · 0.0025 · 0.0028† |
+| GPT-4o mini | 0 · 0 · 0 | 0 · 0 · 0 | — | 0.0015 · 0.0015 · 0.0018† |
+| Claude Haiku 4.5 | **6 · 6 · 6** | 6 · 6 · 6 | 6.659 · 6.427 · 4.599 s | 0.0492 · 0.0491 · 0.0492 |
+| Gemini 2.5 Flash-Lite | **6 · 6 · 6** | 6 · 6 · 6 | 5.121 · 5.731 · 4.242 s | 0.0032 · 0.0033† · 0.0033 |
+| DeepSeek V3.2 | 4 · 3 · 4 | 4 · 3 · 4 | 12.481 · 15.121 · 9.502 s | 0.0050 · 0.0036† · 0.0045 |
 
 With GPT-4.1 Mini, both sequential modes scored 6/6. Running the same two agents in parallel cut wall time in all six exact pairs, with a median paired reduction of **28.6%**. In this sample, scheduling provided a measured speed gain. Adding a second sequential agent provided no observed accuracy gain. The previous section compares a different design with one request.
 
@@ -165,7 +172,7 @@ Both modes use two Mozaik reviewers per payment. The adaptive queue starts with 
 | 5 | 9.42 s | 5.97 s | 2 / 5 | 5/5 |
 | 20 | 38.22 s | 16.05 s | 2 / 6 | 20/20 |
 
-The 20-task batch finished **2.38× as fast** at ₽1.03 in each mode. On one task, the two timings were within 0.05 seconds. Each cell is one run. The test used distinct suppliers and measured agreement classification and the cited bank row. [Benchmark method and replay data](evidence/review-queue/README.md)
+The 20-task batch finished **2.38× as fast** at about 0.0126 USD per mode. On one task, the two timings were within 0.05 seconds. Each cell is one run. The test used distinct suppliers and measured agreement classification and the cited bank row. [Benchmark method and replay data](evidence/review-queue/README.md)
 
 Run `npm run verify` for TypeScript, automated tests and an HTTP check of the local workspace and bundled replays. [Evidence index](evidence/README.md) · [Audit and retest](docs/AUDIT-RETEST-2026-11-27.md) · [GitHub Actions](.github/workflows/ci.yml)
 

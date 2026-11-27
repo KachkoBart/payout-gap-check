@@ -56,10 +56,11 @@ export type QualityComparison = {
 }
 
 export function renderQuality(comparison: QualityComparison): string {
-  const rub = (value: number) => new Intl.NumberFormat('en', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value)
+  const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 4, maximumFractionDigits: 4 })
+  const usd = (rubles: number) => dollars.format(rubles / 82.1265)
   const rows = Object.entries(comparison.summary).map(([model, result]) => {
-    const cost = result.providerCostRub !== null ? `₽${rub(result.providerCostRub)} · complete usage`
-      : `₽${rub(result.providerCostRubReported)} reported · ${result.billedRequests}/${result.requests} requests`
+    const cost = result.providerCostRub !== null ? `${usd(result.providerCostRub)} · complete usage`
+      : `${usd(result.providerCostRubReported)} subtotal · ${result.billedRequests}/${result.requests} requests`
     return `<tr><th scope="row">${escape(model)}</th><td><strong>${result.exact}/${result.trials}</strong></td>
       <td>${result.falseCovered}</td><td>${result.errors}</td>
       <td>${result.medianCompletedMs === null ? '—' : seconds(result.medianCompletedMs)}</td><td>${cost}</td></tr>`
@@ -68,9 +69,10 @@ export function renderQuality(comparison: QualityComparison): string {
     <div class="benchmark-heading"><h2 id="quality-title">Model quality on frozen cases</h2>
       <p>${comparison.baseline.length} synthetic cases · ${comparison.repeats} repeats per model · includes two held-out cases</p></div>
     <div class="benchmark-table"><table><thead><tr><th scope="col">Polza model</th><th scope="col">Exact</th><th scope="col">False covered</th>
-      <th scope="col">Rejected or failed</th><th scope="col">Median completion</th><th scope="col">Provider usage cost</th></tr></thead><tbody>${rows}</tbody></table></div>
+      <th scope="col">Rejected or failed</th><th scope="col">Median completion</th><th scope="col">Estimated cost (USD)</th></tr></thead><tbody>${rows}</tbody></table></div>
     <div class="benchmark-foot"><p>Exact includes matching amounts, cutoff and bank evidence. Median uses completed trials. The simple ETA rule yielded
-    ${comparison.baseline.filter(result => result.falseCovered).length} false positives across ${comparison.baseline.length} cases.</p>
+    ${comparison.baseline.filter(result => result.falseCovered).length} false positives across ${comparison.baseline.length} cases.
+    USD estimates use the <a href="https://cbr.ru/eng/currency_base/daily/?UniDbQuery.Posted=True&amp;UniDbQuery.To=27.11.2026">27 November 2026 reference rate</a>.</p>
     <a href="/quality/comparison.json">Open case results, source hashes and usage</a></div>
   </section>`
 }

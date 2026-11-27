@@ -41,7 +41,9 @@ The two initial requests may overlap. The follow-up depends on both findings. Th
 
 ## Public interactive sample
 
-The public page loads a single synthetic fixture and a recorded timeline. The fixture exporter runs the workspace planner on the Cedar and Alder PDF and CSV inputs, calls the same supplier draft generator and checks both canned replies. The browser switches between those verified states. The queue replay uses the recorded timestamp and active-agent count at each point. Regenerate the fixture with `node scripts/export-judge-demo.ts`. [Public demo](https://kachkobart.github.io/payout-gap-check/judge/) · [Exporter](../scripts/export-judge-demo.ts)
+The public page loads synthetic fixture data. The exporter runs the workspace planner on the Cedar and Alder inputs, calls the supplier draft generator and checks both sample replies. For Northstar, the browser uses recorded request intervals and the actual Mozaik handoff and verification events. The colored PDF marks use the document index coordinates, and the CSV highlight uses the cited row ID. The queue shows recorded capacity, reviewing invoices and finished outcomes. [Public demo](https://kachkobart.github.io/payout-gap-check/judge/) · [Exporter](../scripts/export-judge-demo.ts)
+
+Regenerate the fixture with `node scripts/export-judge-demo.ts`. The Northstar page image is a rendering of the original synthetic PDF. Rebuild it with `pdftoppm -r 115 -png -singlefile cases/product-samples/northstar-invoice.pdf docs/judge/northstar-invoice`.
 
 ## Repository map
 

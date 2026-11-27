@@ -1,3 +1,5 @@
+import { mountSourceReview } from './review.js'
+
 const $ = id => document.getElementById(id)
 const money = new Intl.NumberFormat('en-IE', { style: 'currency', currency: 'EUR', minimumFractionDigits: 0 })
 const euro = cents => money.format(cents / 100)
@@ -111,6 +113,18 @@ function mountReplay({ replay, comparison }) {
   }
   const dots = Array.from({ length: replay.peakAgents }, () => node('li'))
   $('agent-pairs').append(...dots)
+  const capacities = [...new Set(replay.timeline.map(point => point.capacity))].map(capacity => {
+    const label = node('li', `${capacity} ${capacity === 1 ? 'pair' : 'pairs'} · up to ${2 * capacity} agents`)
+    $('queue-capacity').append(label)
+    return { capacity, label }
+  })
+  const tasks = replay.tasks.map(task => {
+    const tile = node('li')
+    const description = node('small')
+    tile.append(node('strong', task.label), description)
+    $('queue-tasks').append(tile)
+    return { task, tile, description }
+  })
   const position = $('position')
   position.max = Math.ceil(replay.elapsedMs)
   let frame
@@ -120,6 +134,17 @@ function mountReplay({ replay, comparison }) {
     $('active-agents').textContent = point.agents
     $('queue-counts').textContent = `${point.waiting} queued · ${point.running} reviewing · ${point.ready} ready · ${point.failed} failed`
     dots.forEach((dot, index) => { dot.dataset.active = String(index < point.agents) })
+    for (const { capacity, label } of capacities) label.setAttribute('aria-current', capacity === point.capacity ? 'step' : 'false')
+    for (const { task, tile, description } of tasks) {
+      const finished = task.finishedMs !== null && task.finishedMs <= ms
+      const started = task.startedMs !== null && task.startedMs <= ms
+      const state = finished ? task.status : started ? 'working' : 'queued'
+      if (tile.dataset.state === state) continue
+      tile.dataset.state = state
+      const outcome = task.outcome === 'verified' ? 'Agreement verified' : 'Deadline unchanged'
+      description.textContent = state === 'ready' ? `${outcome} · ${task.bankId}`
+        : state === 'working' ? 'Reply and bank review' : state === 'failed' ? 'Review failed' : 'Queued'
+    }
     position.value = Math.min(position.max, Math.round(ms))
     position.setAttribute('aria-valuetext', `${seconds(ms)}, ${point.agents} agents active`)
     $('position-label').textContent = `${seconds(ms)} / ${seconds(replay.elapsedMs)}`
@@ -151,13 +176,16 @@ function mountReplay({ replay, comparison }) {
 }
 
 try {
-  const response = await fetch(new URL('./scenario.json', import.meta.url))
+  const response = await fetch(new URL('./scenario.json?v=agent-evidence', import.meta.url))
   if (!response.ok) throw Error('The sample could not be loaded.')
   const fixture = await response.json()
   mountDecision(fixture)
+  mountSourceReview(fixture.northstar, source)
   mountReplay(fixture)
   $('load-status').hidden = true
   $('demo').hidden = false
+  const section = location.hash.slice(1)
+  if (['cedar', 'review', 'replay'].includes(section)) requestAnimationFrame(() => $(section).scrollIntoView())
 } catch {
   $('load-status').textContent = 'The sample could not be loaded. Reload or run the workspace from GitHub.'
 }

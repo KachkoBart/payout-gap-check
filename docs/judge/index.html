@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="light">
   <title>Payout Gap Check · Interactive sample</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" type="module"></script>
+  <link rel="stylesheet" href="style.css?v=agent-evidence">
+  <script src="app.js?v=agent-evidence" type="module"></script>
 </head>
 <body>
   <header class="mast">
@@ -15,7 +15,8 @@
       <strong>Payout Gap Check</strong>
       <nav aria-label="Demo navigation">
         <a href="#cedar">Cedar payment</a>
-        <a href="#replay">Agent replay</a>
+        <a href="#review">Agent evidence</a>
+        <a href="#replay">Adaptive queue</a>
         <a href="https://github.com/KachkoBart/payout-gap-check">GitHub</a>
       </nav>
     </div>
@@ -74,24 +75,77 @@
           </article>
         </div>
       </section>
+      <section id="review" class="panel replay" aria-labelledby="review-title">
+        <h2 id="review-title">Follow the agents to the source</h2>
+        <p>Replay the Northstar invoice check, then switch the statement from pending to booked.</p>
+        <div class="review-controls">
+          <div class="actions" role="group" aria-label="Statement version">
+            <button class="secondary" id="review-pending" type="button" aria-pressed="true">Payout pending</button>
+            <button class="secondary" id="review-booked" type="button" aria-pressed="false">Payout booked</button>
+          </div>
+          <button class="primary" id="review-play" type="button">Play agent review</button>
+        </div>
+        <div class="actions review-chapters" role="group" aria-label="Recorded moments">
+          <button class="secondary" id="review-parallel" type="button">Both agents reading</button>
+          <button class="secondary" id="review-question" type="button">Question to bank</button>
+          <button class="secondary" id="review-outcome" type="button">Verified result</button>
+        </div>
+        <label class="scrub-label" for="review-position">Review position <output id="review-clock"></output></label>
+        <input id="review-position" class="range" type="range" step="1" value="0">
+        <div class="agent-board" aria-label="Agent work">
+          <article id="review-supplier"><h3>Supplier agent</h3><p id="supplier-work"></p></article>
+          <article id="review-bank"><h3>Bank agent</h3><p id="bank-work"></p></article>
+        </div>
+        <div class="handoff" aria-live="polite">
+          <p id="review-question-text"></p>
+          <p id="review-answer" hidden></p>
+        </div>
+        <div class="review-docs">
+          <article class="source-panel" aria-labelledby="review-pdf-title">
+            <header><h3 id="review-pdf-title">Invoice PDF</h3><a id="review-pdf-link" target="_blank" rel="noopener noreferrer">Open original</a></header>
+            <div class="invoice-window">
+              <div class="invoice-sheet">
+                <img src="northstar-invoice.png" width="951" height="1345" alt="Original synthetic Northstar invoice NS-447, page 1">
+                <div class="invoice-overlays" id="invoice-overlays" aria-hidden="true"></div>
+              </div>
+            </div>
+            <ul class="invoice-citations" id="invoice-citations"></ul>
+          </article>
+          <article class="source-panel" aria-labelledby="review-csv-title">
+            <header><h3 id="review-csv-title">Bank statement</h3><a id="review-csv-link" target="_blank" rel="noopener noreferrer">Open original CSV</a></header>
+            <div class="source-table">
+              <table><thead><tr><th scope="col">Row</th><th scope="col">Date and movement</th><th scope="col">Amount</th><th scope="col">Status</th></tr></thead>
+                <tbody id="review-bank-rows"></tbody></table>
+            </div>
+            <p id="review-bank-note"></p>
+          </article>
+        </div>
+        <div id="review-verdict" class="figures review-verdict" aria-live="polite" hidden>
+          <div><span>Invoice due</span><strong id="review-payable"></strong></div>
+          <div><span>Booked cash by cutoff</span><strong id="review-cash"></strong></div>
+          <div><span>Shortfall</span><strong id="review-gap"></strong></div>
+        </div>
+      </section>
       <section id="replay" class="panel replay" aria-labelledby="replay-title">
         <h2 id="replay-title">Watch the adaptive queue</h2>
-        <p>Replay the recorded 20-task Polza run. The comparison below uses a separate pair of measured runs.</p>
+        <p>Each invoice gets a supplier-reply reviewer and a bank-deadline reviewer. The queue adds pairs as earlier reviews finish and work remains.</p>
         <div id="comparison" class="figures"></div>
+        <p class="method">A separate benchmark used the same 20 tasks in both modes, with 20 correct decisions and bank citations each.</p>
         <div class="trace">
           <div class="trace-top">
             <p><strong id="active-agents"></strong> agents active</p>
             <ul id="agent-pairs" aria-hidden="true"></ul>
           </div>
           <p id="queue-counts"></p>
+          <ol id="queue-capacity" aria-label="Recorded capacity changes"></ol>
         </div>
         <div class="actions">
           <button class="primary" id="play" type="button">Replay saved run</button>
           <button class="secondary" id="peak" type="button">Jump to peak</button>
         </div>
         <label class="scrub-label" for="position">Replay position <output id="position-label"></output></label>
-        <input id="position" type="range" step="1" value="0">
-        <p class="method">Both comparison runs matched 20 of 20 expected outcomes and bank rows.</p>
+        <input id="position" class="range" type="range" step="1" value="0">
+        <ol id="queue-tasks" aria-label="Invoice reviews over time"></ol>
       </section>
     </div>
   </main>

@@ -36,7 +36,7 @@ Upload these four PNGs in order. Each is below the 5 MB limit.
 
 ## Verify from the repository
 
-Open the [public interactive sample](https://kachkobart.github.io/payout-gap-check/judge/) to try both supplier replies, inspect the original statement and replay the adaptive queue. Start the full workspace with the [README quickstart](README.md#quickstart) to see the Northstar handoff and compare the pending and booked statement versions. The samples and recordings use synthetic data and need no provider credentials for replay.
+Open the [public interactive sample](https://kachkobart.github.io/payout-gap-check/judge/) to try both supplier replies, replay the Northstar handoff with highlighted PDF and CSV evidence, compare the pending and booked statement versions, and see the adaptive queue add more reviewer pairs. Start the full workspace with the [README quickstart](README.md#quickstart) to check new synthetic documents. The public samples and recordings need no provider credentials.
 
 Clean-install check on Windows with Node 24.15.0 and npm 11.12.1. The local candidate installed with `npm ci` and passed TypeScript, 62 automated tests and the HTTP smoke checks without provider credentials.
 

@@ -67,7 +67,44 @@ blockquote { border-left: 3px solid #83a99a; padding: 7px 10px; background: #f0f
 #agent-pairs li[data-active=true] { border-color: var(--green); background: var(--green); }
 #queue-counts, #copy-status, .method { font-size: 13px; color: var(--muted); }
 .scrub-label { display: flex; justify-content: space-between; margin-top: 10px; font-size: 13px; }
-#position { display: block; width: 100%; padding: 0; accent-color: var(--green); }
+.range { display: block; width: 100%; padding: 0; accent-color: var(--green); }
+.review-controls, .source-panel header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 9px; }
+.review-controls { margin-block: 13px 8px; }
+.agent-board, .review-docs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+.agent-board article, .handoff, .source-panel { border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
+.agent-board article, .handoff, #review-bank-note { padding: 10px 12px; }
+#review-supplier[data-active=true] { border-color: #75aa94; box-shadow: inset 3px 0 var(--green); background: var(--mint); }
+#review-bank[data-active=true] { border-color: #85acc2; box-shadow: inset 3px 0 #35739b; background: #e6f2f9; }
+.handoff { margin-top: 10px; background: #eef4ef; }
+.handoff p + p { margin-top: 4px; }
+.source-panel header { padding: 9px 12px; border-bottom: 1px solid var(--line); }
+.source-panel header a { font-size: 13px; }
+.invoice-window { overflow: hidden; aspect-ratio: 1.13; }
+.invoice-sheet { position: relative; }
+.invoice-sheet img { display: block; width: 100%; height: auto; }
+.invoice-overlays { position: absolute; inset: 0; pointer-events: none; }
+.invoice-highlight { position: absolute; background: #ffdb76ad; mix-blend-mode: multiply; outline: 1px solid #af781f; border-radius: 2px; }
+.invoice-citations { list-style: none; padding: 7px 12px; margin: 0; border-top: 1px solid var(--line); font-size: 13px; }
+.invoice-citations li + li { margin-top: 4px; }
+mark { background: #ffe49b; color: #332514; border-radius: 3px; padding: 0 2px; }
+.source-table { overflow-x: auto; }
+.source-table table { margin: 0; min-width: 365px; }
+.source-table th, .source-table td { text-align: left; white-space: normal; padding: 8px; }
+.source-table td:nth-child(3) { white-space: nowrap; }
+.source-table tr[data-cited=true] { background: #fff2cf; box-shadow: inset 3px 0 #b4802a; }
+#review-bank-note { font-size: 13px; color: var(--muted); }
+.review-verdict { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.review-verdict strong { font-size: clamp(18px, 3.5vw, 33px); }
+#review-gap { color: var(--rust); }
+#queue-capacity, #queue-tasks { padding: 0; margin: 8px 0 0; list-style: none; }
+#queue-capacity { display: flex; flex-wrap: wrap; gap: 5px; }
+#queue-capacity li { padding: 3px 8px; border: 1px solid #a9c4b6; border-radius: 5px; color: var(--muted); font-size: 12px; }
+#queue-capacity li[aria-current=step] { background: var(--green); color: #fff; border-color: var(--green); }
+#queue-tasks { display: grid; grid-template-columns: repeat(auto-fit, minmax(124px, 1fr)); gap: 6px; }
+#queue-tasks li { border: 1px solid var(--line); padding: 7px; border-radius: 5px; min-width: 0; }
+#queue-tasks small { display: block; color: var(--muted); font-size: 12px; }
+#queue-tasks li[data-state=working] { background: #e6f2f9; border-color: #85acc2; }
+#queue-tasks li[data-state=ready] { background: var(--mint); border-color: #a9c4b6; }
 #load-status { margin-block: 26px; }
 footer { padding-block: 19px 24px; display: flex; flex-wrap: wrap; gap: 8px 16px; }
 dialog { width: min(450px, calc(100% - 32px)); border: 1px solid var(--line); padding: 18px; border-radius: 10px; background: var(--paper); color: var(--ink); }
@@ -76,6 +113,6 @@ dialog::backdrop { background: #0f252c8c; }
 #bank-record div { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line); }
 #bank-record dd { margin: 0; text-align: right; font-weight: 650; }
 @media (max-width: 740px) {
-  .board { grid-template-columns: 1fr; }
+  .board, .review-docs { grid-template-columns: 1fr; }
   .intro { margin-top: 22px; }
 }

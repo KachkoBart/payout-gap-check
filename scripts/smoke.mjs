@@ -169,7 +169,10 @@ async function checkWorkspace(withProvider = false, supplierReplies = false) {
       return
     }
     assert.match(await (await get('/demo')).text(), /Northstar · Payout in transit/)
-    assert.match(await (await get('/evaluation')).text(), /Model quality on frozen cases/)
+    const evaluation = await (await get('/evaluation')).text()
+    assert.match(evaluation, /Model quality on frozen cases/)
+    assert.match(evaluation, /Estimated cost \(USD\)/)
+    assert.doesNotMatch(evaluation, /₽/)
     const recordings = await (await get('/recordings.json')).json()
 
     for (const [file, gap, bankId] of [['pending.json', 155000, null], ['booked.json', 5000, 'CSV-R5']]) {
