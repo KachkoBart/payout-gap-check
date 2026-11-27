@@ -1,0 +1,17 @@
+{
+  "source": "stripe_sandbox_connectivity_check",
+  "environment": "anonymous claimable Stripe Sandbox",
+  "credentialType": "claimable test credential",
+  "checkedAt": "2026-11-27T00:39:54.671Z",
+  "request": {
+    "method": "GET",
+    "path": "/v1/payouts"
+  },
+  "httpStatus": 403,
+  "stripeRequestId": "req_2PhjFdH6J1D8BX",
+  "stripeErrorType": "invalid_request_error",
+  "requiresClaim": true,
+  "reportsMissingPermission": true,
+  "result": "permission_denied",
+  "adapterMessage": "This Stripe Sandbox key lacks permission to read payouts (HTTP 403)."
+}

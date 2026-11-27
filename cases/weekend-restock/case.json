@@ -1,0 +1,8 @@
+{
+  "caseId": "weekend-restock",
+  "shop": "Alder & Finch Supply",
+  "currency": "EUR",
+  "timezone": "Europe/Belgrade",
+  "asOf": "2026-11-26T17:00:00+01:00",
+  "synthetic": true
+}

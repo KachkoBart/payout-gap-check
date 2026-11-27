@@ -1,0 +1,10 @@
+{
+  "snapshot": {"id":"LC-BAL","at":"2026-11-27T08:00:00+01:00","currency":"EUR","availableCents":190000,"accountAlias":"Operating EUR"},
+  "entries": [
+    {"id":"LC-11","bookedAt":"2026-11-26T15:30:00+01:00","status":"booked","currency":"EUR","amountCents":-50000,"payoutId":null,"memo":"Deposit on LC-604"},
+    {"id":"LC-12","bookedAt":"2026-11-27T09:15:00+01:00","status":"booked","currency":"EUR","amountCents":125000,"payoutId":"po_LC2715","memo":"Processor settlement tranche A"},
+    {"id":"LC-13","bookedAt":"2026-11-27T09:22:00+01:00","status":"booked","currency":"EUR","amountCents":115000,"payoutId":"po_LC2715","memo":"Processor settlement tranche B"},
+    {"id":"LC-14","bookedAt":"2026-11-27T11:47:00+01:00","status":"booked","currency":"EUR","amountCents":-57100,"payoutId":null,"memo":"Fulfilment warehouse charge"},
+    {"id":"LC-15","bookedAt":"2026-11-27T13:11:00+01:00","status":"booked","currency":"EUR","amountCents":6300,"payoutId":null,"memo":"Damage claim credit"}
+  ]
+}

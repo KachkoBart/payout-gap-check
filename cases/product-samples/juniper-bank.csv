@@ -1,0 +1,4 @@
+Booking date,Description,Amount,Currency,Running balance,Status,Payout reference,Transaction ID
+2026-12-01 08:30,Retail pickup,650.00,EUR,2280.00,Booked,,demo-juniper-01
+2026-12-01 09:05,Delivery fees,-180.00,EUR,2100.00,Booked,,demo-juniper-02
+2026-12-01 11:10,GoCardless pending member collections,1250.00,EUR,,Pending,GC-DEMO-JUNIPER-1250,demo-juniper-03

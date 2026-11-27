@@ -1,0 +1,5 @@
+# Synthetic supplier file
+VT-INV | Madrigal Weaving invoice VT-810 covers two batches of fabric. Invoice total EUR 7,800.00. Original settlement date 30 November 2026 at 17:00 CET.
+VT-DEP | Madrigal Weaving applied an advance of EUR 1,300.00 from bank remittance VT-11 to invoice VT-810.
+VT-AMD | The buyer and supplier confirmed the rescheduled freight collection. Pay the remaining VT-810 balance by 27 November 2026 at 17:30 CET (+01:00). This replaces the earlier deadline.
+VT-MEMO | Internal handoff: use po_VT2701 only if the bank has booked it. Recent refunds and freight charges may have consumed the restock balance.

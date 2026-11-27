@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "frozenOn": "2026-11-27",
+  "cases": [
+    {
+      "id": "northstar",
+      "split": "development",
+      "sample": "northstar",
+      "expected": {
+        "status": "gap",
+        "grossCents": 375000,
+        "advanceCents": 0,
+        "payableCents": 375000,
+        "cashCents": 220000,
+        "gapCents": 155000,
+        "due": "2026-11-27T00:00:00+01:00",
+        "dateOnly": true,
+        "invoiceSource": "PDF-P1-L10",
+        "deadlineSource": "PDF-P1-L6",
+        "advanceSource": null,
+        "receiptId": "po_demo_northstar_1500",
+        "receiptKind": "timing_unknown",
+        "bankId": null,
+        "reviewEvidence": [["CSV-R5"]]
+      }
+    },
+    {
+      "id": "same-day",
+      "split": "development",
+      "sample": "same-day",
+      "expected": {
+        "status": "gap",
+        "grossCents": 210000,
+        "advanceCents": 0,
+        "payableCents": 210000,
+        "cashCents": 145000,
+        "gapCents": 65000,
+        "due": "2026-11-27T11:00:00+01:00",
+        "dateOnly": false,
+        "invoiceSource": "PDF-P1-L9",
+        "deadlineSource": "PDF-P1-L5",
+        "advanceSource": null,
+        "receiptId": "po_demo_montrose_1000",
+        "receiptKind": "eta_passed",
+        "bankId": null,
+        "reviewEvidence": [["CSV-R4"]]
+      }
+    },
+    {
+      "id": "revised",
+      "split": "development",
+      "sample": "revised",
+      "expected": {
+        "status": "covered",
+        "grossCents": 300000,
+        "advanceCents": 0,
+        "payableCents": 300000,
+        "cashCents": 320000,
+        "gapCents": 0,
+        "due": "2026-11-27T16:00:00+01:00",
+        "dateOnly": false,
+        "invoiceSource": "PDF-P1-L9",
+        "deadlineSource": "ADD-P1-L6",
+        "advanceSource": null,
+        "receiptId": "po_demo_bracken_1000",
+        "receiptKind": "booked_after_snapshot",
+        "bankId": "CSV-R3",
+        "reviewEvidence": [["CSV-R3"]]
+      }
+    },
+    {
+      "id": "returns-pressure",
+      "split": "development",
+      "fixture": "returns-pressure",
+      "expected": {
+        "status": "gap",
+        "grossCents": 780000,
+        "advanceCents": 130000,
+        "payableCents": 650000,
+        "cashCents": 632800,
+        "gapCents": 17200,
+        "due": "2026-11-27T17:30:00+01:00",
+        "dateOnly": false,
+        "invoiceSource": "VT-INV",
+        "deadlineSource": "VT-AMD",
+        "advanceSource": "VT-DEP",
+        "receiptId": "po_VT2701",
+        "receiptKind": "booked_after_snapshot",
+        "bankId": "VT-12",
+        "reviewEvidence": [["VT-12"]]
+      }
+    },
+    {
+      "id": "wrong-reference",
+      "split": "holdout",
+      "files": {
+        "supplier": "Harbor Loom Supplies",
+        "invoice": "wrong-reference-invoice.pdf",
+        "statement": "wrong-reference-bank.csv",
+        "payout": { "id": "po_demo_harbor_1000", "amount": 100000, "status": "in_transit", "arrival_date": "2026-11-27" }
+      },
+      "expected": {
+        "status": "gap",
+        "grossCents": 325000,
+        "advanceCents": 0,
+        "payableCents": 325000,
+        "cashCents": 290000,
+        "gapCents": 35000,
+        "due": "2026-11-28T15:30:00+01:00",
+        "dateOnly": false,
+        "invoiceSource": "PDF-P1-L9",
+        "deadlineSource": "PDF-P1-L5",
+        "advanceSource": null,
+        "receiptId": "po_demo_harbor_1000",
+        "receiptKind": "estimated_before_cutoff",
+        "bankId": null,
+        "reviewEvidence": [["CSV-R3", "CSV-R4"]]
+      }
+    },
+    {
+      "id": "split",
+      "split": "holdout",
+      "files": {
+        "supplier": "Linden Candle Supply",
+        "invoice": "split-invoice.pdf",
+        "statement": "split-bank.csv",
+        "payout": { "id": "po_demo_linden_1200", "amount": 120000, "status": "paid", "arrival_date": "2026-11-27" }
+      },
+      "expected": {
+        "status": "gap",
+        "grossCents": 256000,
+        "advanceCents": 0,
+        "payableCents": 256000,
+        "cashCents": 220000,
+        "gapCents": 36000,
+        "due": "2026-11-28T16:00:00+01:00",
+        "dateOnly": false,
+        "invoiceSource": "PDF-P1-L9",
+        "deadlineSource": "PDF-P1-L5",
+        "advanceSource": null,
+        "receiptId": "po_demo_linden_1200",
+        "receiptKind": "bank_link_uncertain",
+        "bankId": null,
+        "reviewEvidence": [["CSV-R3"], ["CSV-R4"]]
+      }
+    }
+  ]
+}

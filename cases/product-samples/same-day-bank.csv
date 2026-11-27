@@ -1,0 +1,4 @@
+Booking date;Details;Debit;Credit;CCY;Saldo;Status;Payout ID
+26/11/2026 16:00;Dispatch credit;;225,00;EUR;1575,00;Posted;
+27/11/2026 08:35;Packing materials;125,00;;EUR;1450,00;Posted;
+27/11/2026 12:05;Marketplace card payout;;1000,00;EUR;2450,00;Posted;po_demo_montrose_1000

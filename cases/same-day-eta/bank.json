@@ -1,0 +1,10 @@
+{
+  "snapshot": {"id":"JR-BAL","at":"2026-11-27T08:00:00+01:00","currency":"EUR","availableCents":221000,"accountAlias":"Operating EUR"},
+  "entries": [
+    {"id":"JR-11","bookedAt":"2026-11-26T15:40:00+01:00","status":"booked","currency":"EUR","amountCents":-75000,"payoutId":null,"memo":"Deposit on JR-700"},
+    {"id":"JR-12","bookedAt":"2026-11-27T08:16:00+01:00","status":"booked","currency":"EUR","amountCents":3850,"payoutId":null,"memo":"Courier refund"},
+    {"id":"JR-13","bookedAt":"2026-11-27T09:42:00+01:00","status":"booked","currency":"EUR","amountCents":-18600,"payoutId":null,"memo":"Paper shipment transport"},
+    {"id":"JR-14","bookedAt":"2026-11-27T09:55:00+01:00","status":"pending","currency":"EUR","amountCents":192500,"payoutId":"po_JR2711","memo":"Provisional incoming notice"},
+    {"id":"JR-15","bookedAt":"2026-11-27T09:58:00+01:00","status":"booked","currency":"EUR","amountCents":71500,"payoutId":null,"memo":"Wholesale collection"}
+  ]
+}

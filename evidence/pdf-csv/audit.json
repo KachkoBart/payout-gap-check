@@ -1,0 +1,539 @@
+{
+  "runId": "c87002b9-97ff-4cc6-af4e-66df31229d29",
+  "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+  "provider": "Polza AI",
+  "model": "openai/gpt-4.1-mini",
+  "mode": "parallel",
+  "status": "complete",
+  "startedAt": "2026-11-26T21:08:08.446Z",
+  "attempts": [
+    {
+      "role": "commitments",
+      "stage": "initial",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "loopId": "9d4c96c3-57b9-40cf-b3ca-00859a2581be",
+      "attemptId": "8c269de3-2d84-4af8-840e-6cd5bf0e48d4",
+      "attempt": 1,
+      "startMs": 3.737700000001496,
+      "endMs": 2167.5159999999996,
+      "firstTokenMs": 1168.039499999999,
+      "lastTokenMs": 2059.8951000000015,
+      "outputTokens": 109,
+      "providerRequestId": "gen_2237339438158974977",
+      "ok": true,
+      "error": null,
+      "answer": "{\"status\":\"known\",\"deadline\":\"2026-11-27T00:00:00+01:00\",\"deadlineSource\":\"PDF-P1-L6\",\"totalCents\":375000,\"invoiceSource\":\"PDF-P1-L10\",\"advanceCents\":0,\"advanceSource\":null,\"uncertainties\":[],\"memoSource\":null,\"challengedId\":null,\"reason\":\"Invoice total and payment deadline explicitly stated; no advance payment mentioned.\",\"supplierName\":\"Northstar Cartons\",\"supplierSource\":\"PDF-P1-L1\"}"
+    },
+    {
+      "role": "receipts",
+      "stage": "initial",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "loopId": "cd0a1a75-92df-4052-a1be-5130af9701f8",
+      "attemptId": "b7a011e1-af8a-4a33-98a6-f9eace290198",
+      "attempt": 1,
+      "startMs": 9.481400000000576,
+      "endMs": 2831.2371999999996,
+      "firstTokenMs": 1443.806199999999,
+      "lastTokenMs": 2763.140900000002,
+      "outputTokens": 146,
+      "providerRequestId": "gen_2237339438221758465",
+      "ok": true,
+      "error": null,
+      "answer": "{\"claimsById\":{},\"reason\":\"The opening balance is evidenced by the booked entry in CSV-R2 on 2026-11-25 with amount 780.00 EUR and running balance 2780.00 EUR, which is also cited as BANK-OPENING. Booked cash movements include CSV-R3 and CSV-R4 dated 2026-11-26 with amounts -150.00 EUR and -430.00 EUR respectively. The pending entry is CSV-R5 dated 2026-11-27 with amount 1500.00 EUR and no running balance.\",\"statementSources\":[\"BANK-OPENING\",\"CSV-R2\",\"CSV-R3\",\"CSV-R4\",\"CSV-R5\"]}"
+    },
+    {
+      "role": "receipts",
+      "stage": "verification",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "loopId": "c2e375a8-ca41-4cbf-8868-fcb4d9eb1913",
+      "attemptId": "bcc2e983-0d8a-4883-b6e7-1e783cfe04f1",
+      "attempt": 1,
+      "startMs": 2831.9439999999995,
+      "endMs": 5852.808700000001,
+      "firstTokenMs": 3886.0823999999993,
+      "lastTokenMs": 5760.0975,
+      "outputTokens": 227,
+      "providerRequestId": "gen_2237339448555212801",
+      "ok": true,
+      "error": null,
+      "answer": "{\"id\":null,\"conclusion\":\"statement_checked\",\"bankId\":null,\"sources\":[\"BANK-OPENING\",\"CSV-R2\",\"CSV-R3\",\"CSV-R4\",\"CSV-R5\"],\"reason\":\"The statement provides booked cash evidence up to and including 2026-11-26, which is before the supplier deadline of 2026-11-27T00:00:00+01:00. The opening balance is confirmed by CSV-R2 (2026-11-25) with 780.00 EUR and a running balance of 2780.00 EUR, also cited as BANK-OPENING. Booked cash movements on 2026-11-26 include CSV-R3 (-150.00 EUR) and CSV-R4 (-430.00 EUR), resulting in a running balance of 2200.00 EUR. The entry CSV-R5 dated 2026-11-27 for 1500.00 EUR is pending and thus not booked by the deadline. Therefore, the statement only provides an earlier observation and does not include the pending settlement on the supplier deadline date.\"}"
+    }
+  ],
+  "events": [
+    {
+      "event": "cash_gap.case_started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 0.708600000001752,
+      "wallTime": "2026-11-26T21:08:08.447Z",
+      "agentId": "e4cb8b91-ad88-4a98-9ad1-dfecf8082daa",
+      "role": null,
+      "stage": null,
+      "loopId": null
+    },
+    {
+      "event": "message_received.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2.0460999999995693,
+      "wallTime": "2026-11-26T21:08:08.448Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": "initial",
+      "loopId": "9d4c96c3-57b9-40cf-b3ca-00859a2581be"
+    },
+    {
+      "event": "message_received.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2.4717000000018743,
+      "wallTime": "2026-11-26T21:08:08.449Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "initial",
+      "loopId": "cd0a1a75-92df-4052-a1be-5130af9701f8"
+    },
+    {
+      "event": "inference.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2.8457999999991443,
+      "wallTime": "2026-11-26T21:08:08.449Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": "initial",
+      "loopId": "9d4c96c3-57b9-40cf-b3ca-00859a2581be"
+    },
+    {
+      "event": "inference.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 3.129800000002433,
+      "wallTime": "2026-11-26T21:08:08.450Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "initial",
+      "loopId": "cd0a1a75-92df-4052-a1be-5130af9701f8"
+    },
+    {
+      "event": "inference.completed",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 3.1595999999990454,
+      "wallTime": "2026-11-26T21:08:08.450Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": "initial",
+      "loopId": "9d4c96c3-57b9-40cf-b3ca-00859a2581be"
+    },
+    {
+      "event": "inference.completed",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 3.1687000000019907,
+      "wallTime": "2026-11-26T21:08:08.450Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "initial",
+      "loopId": "cd0a1a75-92df-4052-a1be-5130af9701f8"
+    },
+    {
+      "event": "function_call.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 3.2894999999989523,
+      "wallTime": "2026-11-26T21:08:08.450Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": "initial",
+      "loopId": "9d4c96c3-57b9-40cf-b3ca-00859a2581be"
+    },
+    {
+      "event": "function_call.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 3.398700000001554,
+      "wallTime": "2026-11-26T21:08:08.450Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "initial",
+      "loopId": "cd0a1a75-92df-4052-a1be-5130af9701f8"
+    },
+    {
+      "event": "function_call.completed",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 3.5151000000005297,
+      "wallTime": "2026-11-26T21:08:08.450Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": "initial",
+      "loopId": "9d4c96c3-57b9-40cf-b3ca-00859a2581be"
+    },
+    {
+      "event": "function_call.completed",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 3.5341000000007625,
+      "wallTime": "2026-11-26T21:08:08.450Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "initial",
+      "loopId": "cd0a1a75-92df-4052-a1be-5130af9701f8"
+    },
+    {
+      "event": "inference.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 3.5931000000018685,
+      "wallTime": "2026-11-26T21:08:08.450Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": "initial",
+      "loopId": "9d4c96c3-57b9-40cf-b3ca-00859a2581be"
+    },
+    {
+      "event": "cash_gap.evidence_loaded",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 3.617600000001403,
+      "wallTime": "2026-11-26T21:08:08.450Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": "initial",
+      "loopId": "9d4c96c3-57b9-40cf-b3ca-00859a2581be",
+      "detail": {
+        "tool": "read_supplier_documents",
+        "sourceIds": [
+          "PDF-P1-L1",
+          "PDF-P1-L2",
+          "PDF-P1-L3",
+          "PDF-P1-L4",
+          "PDF-P1-L5",
+          "PDF-P1-L6",
+          "PDF-P1-L7",
+          "PDF-P1-L8",
+          "PDF-P1-L9",
+          "PDF-P1-L10",
+          "PDF-P1-L11"
+        ]
+      }
+    },
+    {
+      "event": "inference.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 9.312200000000303,
+      "wallTime": "2026-11-26T21:08:08.456Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "initial",
+      "loopId": "cd0a1a75-92df-4052-a1be-5130af9701f8"
+    },
+    {
+      "event": "cash_gap.evidence_loaded",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 9.349300000001676,
+      "wallTime": "2026-11-26T21:08:08.456Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "initial",
+      "loopId": "cd0a1a75-92df-4052-a1be-5130af9701f8",
+      "detail": {
+        "tool": "read_bank_and_processor",
+        "sourceIds": [
+          "BANK-OPENING",
+          "CSV-R2",
+          "CSV-R3",
+          "CSV-R4",
+          "CSV-R5"
+        ]
+      }
+    },
+    {
+      "event": "inference.completed",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2167.6152,
+      "wallTime": "2026-11-26T21:08:10.614Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": "initial",
+      "loopId": "9d4c96c3-57b9-40cf-b3ca-00859a2581be"
+    },
+    {
+      "event": "model.answer",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2167.8087000000014,
+      "wallTime": "2026-11-26T21:08:10.614Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": "initial",
+      "loopId": "9d4c96c3-57b9-40cf-b3ca-00859a2581be"
+    },
+    {
+      "event": "cash_gap.commitments_published",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2171.776700000002,
+      "wallTime": "2026-11-26T21:08:10.618Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": null,
+      "loopId": null,
+      "detail": {
+        "obligation": {
+          "status": "known",
+          "due": "2026-11-27T00:00:00+01:00",
+          "payableCents": 375000,
+          "sources": [
+            "PDF-P1-L6",
+            "PDF-P1-L10"
+          ]
+        },
+        "grossCents": 375000,
+        "advanceCents": 0,
+        "deadlineSource": "PDF-P1-L6",
+        "invoiceSource": "PDF-P1-L10",
+        "advanceSource": null,
+        "memoSource": null,
+        "challengedId": null,
+        "reason": "Invoice total and payment deadline explicitly stated; no advance payment mentioned.",
+        "supplierName": "Northstar Cartons",
+        "dateOnly": true
+      }
+    },
+    {
+      "event": "inference.completed",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.2583000000013,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "initial",
+      "loopId": "cd0a1a75-92df-4052-a1be-5130af9701f8"
+    },
+    {
+      "event": "model.answer",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.2965000000004,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "initial",
+      "loopId": "cd0a1a75-92df-4052-a1be-5130af9701f8"
+    },
+    {
+      "event": "cash_gap.receipts_published",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.4444000000003,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": null,
+      "loopId": null,
+      "detail": {
+        "claims": [],
+        "statementSources": [
+          "BANK-OPENING",
+          "CSV-R2",
+          "CSV-R3",
+          "CSV-R4",
+          "CSV-R5"
+        ],
+        "reason": "The opening balance is evidenced by the booked entry in CSV-R2 on 2026-11-25 with amount 780.00 EUR and running balance 2780.00 EUR, which is also cited as BANK-OPENING. Booked cash movements include CSV-R3 and CSV-R4 dated 2026-11-26 with amounts -150.00 EUR and -430.00 EUR respectively. The pending entry is CSV-R5 dated 2026-11-27 with amount 1500.00 EUR and no running balance."
+      }
+    },
+    {
+      "event": "cash_gap.verify_receipt",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.460600000002,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "6a250de9-80a6-4758-998e-c6c74d99a755",
+      "role": "commitments",
+      "stage": null,
+      "loopId": null,
+      "detail": {
+        "due": "2026-11-27T00:00:00+01:00",
+        "id": null,
+        "memo": null,
+        "balance": true
+      }
+    },
+    {
+      "event": "message_received.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.7769000000008,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "verification",
+      "loopId": "c2e375a8-ca41-4cbf-8868-fcb4d9eb1913"
+    },
+    {
+      "event": "inference.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.8019999999997,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "verification",
+      "loopId": "c2e375a8-ca41-4cbf-8868-fcb4d9eb1913"
+    },
+    {
+      "event": "inference.completed",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.8199999999997,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "verification",
+      "loopId": "c2e375a8-ca41-4cbf-8868-fcb4d9eb1913"
+    },
+    {
+      "event": "function_call.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.8292,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "verification",
+      "loopId": "c2e375a8-ca41-4cbf-8868-fcb4d9eb1913"
+    },
+    {
+      "event": "function_call.completed",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.841800000002,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "verification",
+      "loopId": "c2e375a8-ca41-4cbf-8868-fcb4d9eb1913"
+    },
+    {
+      "event": "inference.started",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.848900000001,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "verification",
+      "loopId": "c2e375a8-ca41-4cbf-8868-fcb4d9eb1913"
+    },
+    {
+      "event": "cash_gap.evidence_loaded",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 2831.8595000000023,
+      "wallTime": "2026-11-26T21:08:11.278Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "verification",
+      "loopId": "c2e375a8-ca41-4cbf-8868-fcb4d9eb1913",
+      "detail": {
+        "tool": "read_bank_and_processor",
+        "sourceIds": [
+          "BANK-OPENING",
+          "CSV-R2",
+          "CSV-R3",
+          "CSV-R4",
+          "CSV-R5"
+        ]
+      }
+    },
+    {
+      "event": "inference.completed",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 5852.838299999999,
+      "wallTime": "2026-11-26T21:08:14.299Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "verification",
+      "loopId": "c2e375a8-ca41-4cbf-8868-fcb4d9eb1913"
+    },
+    {
+      "event": "model.answer",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 5852.879499999999,
+      "wallTime": "2026-11-26T21:08:14.299Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": "verification",
+      "loopId": "c2e375a8-ca41-4cbf-8868-fcb4d9eb1913"
+    },
+    {
+      "event": "cash_gap.verification_published",
+      "caseId": "payment-35bc527d-47c5-4203-b451-a855a4055377",
+      "atMs": 5853.092400000001,
+      "wallTime": "2026-11-26T21:08:14.300Z",
+      "agentId": "7451f5a3-9e79-4c71-97df-341c6191a0ee",
+      "role": "receipts",
+      "stage": null,
+      "loopId": null,
+      "detail": {
+        "id": null,
+        "conclusion": "statement_checked",
+        "bankId": null,
+        "sources": [
+          "BANK-OPENING",
+          "CSV-R2",
+          "CSV-R3",
+          "CSV-R4",
+          "CSV-R5"
+        ],
+        "reason": "The statement provides booked cash evidence up to and including 2026-11-26, which is before the supplier deadline of 2026-11-27T00:00:00+01:00. The opening balance is confirmed by CSV-R2 (2026-11-25) with 780.00 EUR and a running balance of 2780.00 EUR, also cited as BANK-OPENING. Booked cash movements on 2026-11-26 include CSV-R3 (-150.00 EUR) and CSV-R4 (-430.00 EUR), resulting in a running balance of 2200.00 EUR. The entry CSV-R5 dated 2026-11-27 for 1500.00 EUR is pending and thus not booked by the deadline. Therefore, the statement only provides an earlier observation and does not include the pending settlement on the supplier deadline date."
+      }
+    }
+  ],
+  "agents": {
+    "commitments": {
+      "obligation": {
+        "status": "known",
+        "due": "2026-11-27T00:00:00+01:00",
+        "payableCents": 375000,
+        "sources": [
+          "PDF-P1-L6",
+          "PDF-P1-L10"
+        ]
+      },
+      "grossCents": 375000,
+      "advanceCents": 0,
+      "deadlineSource": "PDF-P1-L6",
+      "invoiceSource": "PDF-P1-L10",
+      "advanceSource": null,
+      "memoSource": null,
+      "challengedId": null,
+      "reason": "Invoice total and payment deadline explicitly stated; no advance payment mentioned.",
+      "supplierName": "Northstar Cartons",
+      "dateOnly": true
+    },
+    "receipts": {
+      "claims": [],
+      "statementSources": [
+        "BANK-OPENING",
+        "CSV-R2",
+        "CSV-R3",
+        "CSV-R4",
+        "CSV-R5"
+      ],
+      "reason": "The opening balance is evidenced by the booked entry in CSV-R2 on 2026-11-25 with amount 780.00 EUR and running balance 2780.00 EUR, which is also cited as BANK-OPENING. Booked cash movements include CSV-R3 and CSV-R4 dated 2026-11-26 with amounts -150.00 EUR and -430.00 EUR respectively. The pending entry is CSV-R5 dated 2026-11-27 with amount 1500.00 EUR and no running balance."
+    },
+    "question": {
+      "due": "2026-11-27T00:00:00+01:00",
+      "id": null,
+      "memo": null,
+      "balance": true
+    },
+    "verification": {
+      "id": null,
+      "conclusion": "statement_checked",
+      "bankId": null,
+      "sources": [
+        "BANK-OPENING",
+        "CSV-R2",
+        "CSV-R3",
+        "CSV-R4",
+        "CSV-R5"
+      ],
+      "reason": "The statement provides booked cash evidence up to and including 2026-11-26, which is before the supplier deadline of 2026-11-27T00:00:00+01:00. The opening balance is confirmed by CSV-R2 (2026-11-25) with 780.00 EUR and a running balance of 2780.00 EUR, also cited as BANK-OPENING. Booked cash movements on 2026-11-26 include CSV-R3 (-150.00 EUR) and CSV-R4 (-430.00 EUR), resulting in a running balance of 2200.00 EUR. The entry CSV-R5 dated 2026-11-27 for 1500.00 EUR is pending and thus not booked by the deadline. Therefore, the statement only provides an earlier observation and does not include the pending settlement on the supplier deadline date."
+    },
+    "requestOverlapMs": 2158.034599999999,
+    "generationOverlapMs": 616.0889000000025
+  },
+  "assessment": {
+    "status": "gap",
+    "forecast": "no_indicated_credit_by_cutoff",
+    "cashCents": 220000,
+    "gapCents": 155000,
+    "receipts": [],
+    "bookedIds": [
+      "CSV-R2",
+      "CSV-R3",
+      "CSV-R4"
+    ],
+    "due": "2026-11-27T00:00:00+01:00"
+  }
+}

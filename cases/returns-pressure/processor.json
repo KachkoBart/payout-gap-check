@@ -1,0 +1,8 @@
+{
+  "payouts": [
+    {"id":"po_VT2701","object":"payout","amount":380000,"currency":"EUR","status":"paid","arrival_date":"2026-11-27","description":"Verified card batch"},
+    {"id":"po_VT2702","object":"payout","amount":99000,"currency":"EUR","status":"in_transit","arrival_date":"2026-11-27","description":"Second card batch with same-day date"},
+    {"id":"po_VT2804","object":"payout","amount":183500,"currency":"EUR","status":"pending","arrival_date":"2026-11-30","description":"Weekend sales"}
+  ],
+  "reserves": []
+}

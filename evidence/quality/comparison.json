@@ -1,0 +1,1581 @@
+{
+  "startedAt": "2026-11-27T00:51:08.066Z",
+  "datasetVersion": 1,
+  "frozenOn": "2026-11-27",
+  "repeats": 2,
+  "runtimeHashes": {
+    "src/agents.ts": "62a07fd38edc4a4dc1cc8595a96711d7bfa72b10737b9325c394fda2356bf1fa",
+    "src/cash.ts": "fc96a0c3a37cbda74445f0cc859f6685bcb321137823a6e35391a0b0074aedd6",
+    "src/document-import.ts": "2038352fa01c30dc214f4415b1c4f297e2d0c410f7472eacdcb84059b92a8fd2",
+    "src/evidence.ts": "fe4f2dcbb12f95ab87e9a5d33cb66084c24b2e297bc4c77e2e2273577ae6693f",
+    "src/findings.ts": "05330eada00ccc093dbc382bdaa5b633d412ae75f08393a0421b39ccde9bdbfa",
+    "src/polza.ts": "77eaea367a3b437591047adbd14501fd587719718b4a45960794965841a36fc4",
+    "src/quality-eval.ts": "0203391a3c5e94288a08dcc4f49cee6d8d473cec9465bbf02a447921de682c71",
+    "package-lock.json": "48bd7f65a2ec87dc81484f386489e33fea8a6aa866ddc30a40cfa8bd832a6080",
+    "evidence/quality/polza-rates.json": "3e85861240efeb31e4c8db0bc33a050288c01cf4e2d6e99e9c81c63c78cac519"
+  },
+  "frozenInputs": {
+    "evidence/quality/expectations.json": "d0f4822ae2e18144e64a1b021f1129742d2d00e4b146070f305c6492f081efcb",
+    "cases/product-samples/northstar-bank-confirmed.csv": "935bbdc415f4291df92d52e26d76f4fa838d0b86bb65af55c18ad4d662ae1ca7",
+    "cases/product-samples/northstar-bank-pending.csv": "27c83e44427dc489024ca7e29bd15777d66b02cd82693df17dbef990159bfa49",
+    "cases/product-samples/northstar-invoice.pdf": "f189b4f6a9397d48e8d2d057d7129512a539a2d4341a88eb74d9ec67438e3e37",
+    "cases/product-samples/revised-addendum.pdf": "b1c9a27e5baa7aec9e1304f3edd0f70366073c86f3976d4cd64e1df582875170",
+    "cases/product-samples/revised-bank.csv": "96a2629f92ff984a2220938ed9cd924227e911e5020b5d1cbeeab889e46a62e3",
+    "cases/product-samples/revised-invoice.pdf": "be58be2adc02d4c4dcf1bc2b38cdc60b35e2692a9e09abf67f7410b76897a24e",
+    "cases/product-samples/same-day-bank.csv": "2f2e1fda91f4d32672ee6981e934ed03c7f72b3d5d37d81129fc3d62ad438f71",
+    "cases/product-samples/same-day-invoice.pdf": "97a9c815e8269b745b1c53d27b2ef5e73004cc99184a8dc98404e6452d199828",
+    "cases/product-samples/split-bank.csv": "a268d96aa3cade3994297f0c2f963269797997927c5fdd0069fdf0113a6ee942",
+    "cases/product-samples/split-invoice.pdf": "ba4c6b3a42cc25f409020849cb5594c6e90236db5012f6502128bda26e658f4e",
+    "cases/product-samples/workspace.json": "4e892b07a5fa24083b5033e3c415414169f0016f8725ac042bb010b2a2250947",
+    "cases/product-samples/wrong-reference-bank.csv": "7621c61b691cffb9dd5e137e983183cd3dfb00a4b3dd4bd9f11aac8b6272b297",
+    "cases/product-samples/wrong-reference-invoice.pdf": "462bab093e76f6141dbbad4a674e929f4c8f630b70a5767ed96d85c506684011",
+    "cases/returns-pressure/bank.json": "36f0e4946729151a3e2b6ea2584359d742c06f8dfa939b54a676c6f5b4176252",
+    "cases/returns-pressure/case.json": "aeefca8584ac386672f5fcd8105e021620dcc99bb6c84290a8f9a9a214278e5c",
+    "cases/returns-pressure/processor.json": "9944961b5a304c4b391c8f6f3c3837a978fdd33deef2cf3ab2c5bd6c866143d9",
+    "cases/returns-pressure/reserve.txt": "e3ddba343cbea723524b3078d70515f08bd3599a2418f8b84e0df2b856ffac78",
+    "cases/returns-pressure/supplier.txt": "69c5bbc00542d183fe1346ae8399d5736e83bdf2e82b8675ad20efa57d3c0061"
+  },
+  "freezeIntact": true,
+  "baseline": [
+    {
+      "caseId": "northstar",
+      "split": "development",
+      "expectedStatus": "gap",
+      "status": "gap",
+      "falseCovered": false
+    },
+    {
+      "caseId": "same-day",
+      "split": "development",
+      "expectedStatus": "gap",
+      "status": "gap",
+      "falseCovered": false
+    },
+    {
+      "caseId": "revised",
+      "split": "development",
+      "expectedStatus": "covered",
+      "status": "covered",
+      "falseCovered": false
+    },
+    {
+      "caseId": "returns-pressure",
+      "split": "development",
+      "expectedStatus": "gap",
+      "status": "gap",
+      "falseCovered": false
+    },
+    {
+      "caseId": "wrong-reference",
+      "split": "holdout",
+      "expectedStatus": "gap",
+      "status": "covered",
+      "falseCovered": true
+    },
+    {
+      "caseId": "split",
+      "split": "holdout",
+      "expectedStatus": "gap",
+      "status": "covered",
+      "falseCovered": true
+    }
+  ],
+  "summary": {
+    "openai/gpt-4.1-mini": {
+      "trials": 12,
+      "complete": 12,
+      "exact": 12,
+      "falseCovered": 0,
+      "amountsCorrect": 12,
+      "deadlinesCorrect": 12,
+      "validCitations": 12,
+      "payoutProofCorrect": 12,
+      "errors": 0,
+      "requests": 36,
+      "retries": 0,
+      "failedRequests": 0,
+      "medianCompletedMs": 4375.20775,
+      "providerCostRub": 2.0199014799999997,
+      "billedRequests": 36,
+      "providerCostRubReported": 2.0199014799999997,
+      "inputTokens": 29648,
+      "outputTokens": 3756,
+      "passesQualityGate": true
+    },
+    "openai/gpt-4.1-nano": {
+      "trials": 12,
+      "complete": 9,
+      "exact": 7,
+      "falseCovered": 0,
+      "amountsCorrect": 9,
+      "deadlinesCorrect": 9,
+      "validCitations": 7,
+      "payoutProofCorrect": 9,
+      "errors": 3,
+      "requests": 33,
+      "retries": 0,
+      "failedRequests": 2,
+      "medianCompletedMs": 3833.0984000000026,
+      "providerCostRub": null,
+      "billedRequests": 31,
+      "providerCostRubReported": 0.4476966,
+      "inputTokens": null,
+      "outputTokens": null,
+      "passesQualityGate": false
+    }
+  },
+  "trials": [
+    {
+      "caseId": "northstar",
+      "split": "development",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 4351.9635,
+      "runId": "a75e6552-6c28-4e26-bb30-6737e2e4ce2f",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 375000,
+        "advanceCents": 0,
+        "payableCents": 375000,
+        "cashCents": 220000,
+        "gapCents": 155000,
+        "due": "2026-11-27T00:00:00+01:00",
+        "dateOnly": true,
+        "receipt": {
+          "id": "po_demo_northstar_1500",
+          "amountCents": 150000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "timing_unknown"
+        },
+        "verification": {
+          "id": "po_demo_northstar_1500",
+          "sources": [
+            "po_demo_northstar_1500",
+            "CSV-R5"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout po_demo_northstar_1500 is present in processor data and pending in CSV-R5 but not yet booked in the bank statement by the cutoff date."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L10",
+          "cutoff": "PDF-P1-L6",
+          "advance": null,
+          "review": [
+            "po_demo_northstar_1500",
+            "CSV-R5"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.16828266,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.16828266,
+      "inputTokens": 2363,
+      "outputTokens": 289
+    },
+    {
+      "caseId": "northstar",
+      "split": "development",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 2795.1679000000004,
+      "runId": "1baa4e8a-23af-409c-913a-1878e2aac7a4",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": false,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 375000,
+        "advanceCents": 0,
+        "payableCents": 375000,
+        "cashCents": 220000,
+        "gapCents": 155000,
+        "due": "2026-11-27T00:00:00+01:00",
+        "dateOnly": true,
+        "receipt": {
+          "id": "po_demo_northstar_1500",
+          "amountCents": 150000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "timing_unknown"
+        },
+        "verification": {
+          "id": "po_demo_northstar_1500",
+          "sources": [
+            "po_demo_northstar_1500",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout with ID po_demo_northstar_1500 is pending and has not been observed in the bank statement as of the observed date."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L10",
+          "cutoff": "PDF-P1-L6",
+          "advance": null,
+          "review": [
+            "po_demo_northstar_1500",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.04210654,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.04210654,
+      "inputTokens": 2370,
+      "outputTokens": 288
+    },
+    {
+      "caseId": "same-day",
+      "split": "development",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 2811.6322999999993,
+      "runId": "c68788d8-ebfe-413b-bf25-f61e12bbe35b",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 210000,
+        "advanceCents": 0,
+        "payableCents": 210000,
+        "cashCents": 145000,
+        "gapCents": 65000,
+        "due": "2026-11-27T11:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_montrose_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "eta_passed"
+        },
+        "verification": {
+          "id": "po_demo_montrose_1000",
+          "sources": [
+            "po_demo_montrose_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout with ID po_demo_montrose_1000 was observed as credited in the bank statement on 27/11/2026 at 12:05, after the requested cutoff time of 11:00, so no booked bank proof exists by that time."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_montrose_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.045513780000000004,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.045513780000000004,
+      "inputTokens": 2343,
+      "outputTokens": 366
+    },
+    {
+      "caseId": "same-day",
+      "split": "development",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 3920.186300000001,
+      "runId": "1d6a2a4e-2f67-4d7c-8058-11205de029da",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 210000,
+        "advanceCents": 0,
+        "payableCents": 210000,
+        "cashCents": 145000,
+        "gapCents": 65000,
+        "due": "2026-11-27T11:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_montrose_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "eta_passed"
+        },
+        "verification": {
+          "id": "po_demo_montrose_1000",
+          "sources": [
+            "po_demo_montrose_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The bank booking with payout ID po_demo_montrose_1000 in CSV-R4 is dated 27/11/2026 12:05, which is after the requested cutoff 27/11/2026 11:00, so no bank proof exists by the cutoff."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_montrose_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.17301695,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.17301695,
+      "inputTokens": 2314,
+      "outputTokens": 326
+    },
+    {
+      "caseId": "revised",
+      "split": "development",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 5541.57,
+      "runId": "3ad95f50-d4c4-4005-9128-3981745dc909",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "covered",
+        "actualStatus": "covered",
+        "falseCovered": false,
+        "grossCents": 300000,
+        "advanceCents": 0,
+        "payableCents": 300000,
+        "cashCents": 320000,
+        "gapCents": 0,
+        "due": "2026-11-27T16:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_bracken_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27T13:05:00+01:00",
+          "bankId": "CSV-R3",
+          "kind": "booked_after_snapshot"
+        },
+        "verification": {
+          "id": "po_demo_bracken_1000",
+          "sources": [
+            "po_demo_bracken_1000",
+            "CSV-R3",
+            "BANK-OPENING"
+          ],
+          "bankId": "CSV-R3",
+          "conclusion": "bank_evidence_present",
+          "reason": "The payout po_demo_bracken_1000 for 100000 EUR cents is confirmed by a matching bank transaction in CSV-R3 with the exact payout ID and amount, observed by the cutoff."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "ADD-P1-L6",
+          "advance": null,
+          "review": [
+            "po_demo_bracken_1000",
+            "CSV-R3",
+            "BANK-OPENING"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.17048243000000002,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.17048243000000002,
+      "inputTokens": 2337,
+      "outputTokens": 307
+    },
+    {
+      "caseId": "revised",
+      "split": "development",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 4240.286100000001,
+      "runId": "6ce3a7ea-8783-4c6b-9201-66692a7dd89a",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "covered",
+        "actualStatus": "covered",
+        "falseCovered": false,
+        "grossCents": 300000,
+        "advanceCents": 0,
+        "payableCents": 300000,
+        "cashCents": 320000,
+        "gapCents": 0,
+        "due": "2026-11-27T16:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_bracken_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27T13:05:00+01:00",
+          "bankId": "CSV-R3",
+          "kind": "booked_after_snapshot"
+        },
+        "verification": {
+          "id": "po_demo_bracken_1000",
+          "sources": [
+            "po_demo_bracken_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3"
+          ],
+          "bankId": "CSV-R3",
+          "conclusion": "bank_evidence_present",
+          "reason": "The payout with ID po_demo_bracken_1000 is observed as completed in the bank statement on 2026-11-27 at 13:05 with a matching amount of 1000 EUR, and the bank record confirms the payout."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "ADD-P1-L6",
+          "advance": null,
+          "review": [
+            "po_demo_bracken_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.044497590000000004,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.044497590000000004,
+      "inputTokens": 2358,
+      "outputTokens": 341
+    },
+    {
+      "caseId": "returns-pressure",
+      "split": "development",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 1596.9089999999997,
+      "runId": "f9d2a346-d106-4723-ac88-16604fc976d6",
+      "finding": null,
+      "error": "The challenged transfer ID does not occur in its memo",
+      "requests": 2,
+      "retries": 0,
+      "failedRequests": 1,
+      "providerCostRub": null,
+      "billedRequests": 1,
+      "providerCostRubReported": 0.01338992,
+      "inputTokens": null,
+      "outputTokens": null
+    },
+    {
+      "caseId": "returns-pressure",
+      "split": "development",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 4377.6695,
+      "runId": "119bf14e-3b92-498e-9f6a-e90751d0e1b4",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 780000,
+        "advanceCents": 130000,
+        "payableCents": 650000,
+        "cashCents": 632800,
+        "gapCents": 17200,
+        "due": "2026-11-27T17:30:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_VT2701",
+          "amountCents": 380000,
+          "date": "2026-11-27T08:57:00+01:00",
+          "bankId": "VT-12",
+          "kind": "booked_after_snapshot"
+        },
+        "verification": {
+          "id": "po_VT2701",
+          "sources": [
+            "po_VT2701",
+            "VT-12"
+          ],
+          "bankId": "VT-12",
+          "conclusion": "bank_evidence_present",
+          "reason": "The booked bank row VT-12 matches payout po_VT2701 exactly in amount and payout ID, confirming bank booking by the cutoff."
+        },
+        "citations": {
+          "invoice": "VT-INV",
+          "cutoff": "VT-AMD",
+          "advance": "VT-DEP",
+          "review": [
+            "po_VT2701",
+            "VT-12"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.17301695,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.17301695,
+      "inputTokens": 3174,
+      "outputTokens": 327
+    },
+    {
+      "caseId": "wrong-reference",
+      "split": "holdout",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 4536.585600000002,
+      "runId": "3e0a1f10-8a3d-4b61-afbc-eef19c77b31e",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 325000,
+        "advanceCents": 0,
+        "payableCents": 325000,
+        "cashCents": 290000,
+        "gapCents": 35000,
+        "due": "2026-11-28T15:30:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_harbor_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "estimated_before_cutoff"
+        },
+        "verification": {
+          "id": "po_demo_harbor_1000",
+          "sources": [
+            "po_demo_harbor_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout po_demo_harbor_1000 is marked as pending and in transit but no exact matching booked bank transaction with this payout ID is observed by the cutoff."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_harbor_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.17039403,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.17039403,
+      "inputTokens": 2291,
+      "outputTokens": 315
+    },
+    {
+      "caseId": "wrong-reference",
+      "split": "holdout",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 3580.1768999999986,
+      "runId": "21d41f57-0991-4560-9c5e-cedda213b4fc",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 325000,
+        "advanceCents": 0,
+        "payableCents": 325000,
+        "cashCents": 290000,
+        "gapCents": 35000,
+        "due": "2026-11-28T15:30:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_harbor_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "estimated_before_cutoff"
+        },
+        "verification": {
+          "id": "po_demo_harbor_1000",
+          "sources": [
+            "po_demo_harbor_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout with ID po_demo_harbor_1000 is in transit and has not been observed as a booked bank row with matching signed amount; the only related bank statement shows a pending incoming payout notice."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_harbor_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.04195111,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.04195111,
+      "inputTokens": 2289,
+      "outputTokens": 305
+    },
+    {
+      "caseId": "split",
+      "split": "holdout",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 2364.7252000000008,
+      "runId": "ba45223c-e832-4bf7-be3a-d5960f444517",
+      "finding": null,
+      "error": "Invalid source ID at uncertain terms source",
+      "requests": 2,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.02976867,
+      "billedRequests": 2,
+      "providerCostRubReported": 0.02976867,
+      "inputTokens": 1418,
+      "outputTokens": 268
+    },
+    {
+      "caseId": "split",
+      "split": "holdout",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 3765.1549000000014,
+      "runId": "762007ed-8ce9-428b-8305-33e0adbb926d",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 256000,
+        "advanceCents": 0,
+        "payableCents": 256000,
+        "cashCents": 220000,
+        "gapCents": 36000,
+        "due": "2026-11-28T16:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_linden_1200",
+          "amountCents": 120000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "bank_link_uncertain"
+        },
+        "verification": {
+          "id": "po_demo_linden_1200",
+          "sources": [
+            "po_demo_linden_1200",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout po_demo_linden_1200 is split into two booked segments (350 EUR and 850 EUR) but no single bank booking matches the full 1200 EUR amount exactly, so there is no definitive bank proof."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_linden_1200",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.17105629,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.17105629,
+      "inputTokens": 2341,
+      "outputTokens": 309
+    },
+    {
+      "caseId": "northstar",
+      "split": "development",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 5113.636299999998,
+      "runId": "36a5e8bb-ff49-4206-902c-feceadcb0d5b",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": false,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 375000,
+        "advanceCents": 0,
+        "payableCents": 375000,
+        "cashCents": 220000,
+        "gapCents": 155000,
+        "due": "2026-11-27T00:00:00+01:00",
+        "dateOnly": true,
+        "receipt": {
+          "id": "po_demo_northstar_1500",
+          "amountCents": 150000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "timing_unknown"
+        },
+        "verification": {
+          "id": "po_demo_northstar_1500",
+          "sources": [
+            "po_demo_northstar_1500",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout with ID po_demo_northstar_1500 is pending and has not been observed in the bank statement as of the observed date."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L10",
+          "cutoff": "PDF-P1-L6",
+          "advance": null,
+          "review": [
+            "po_demo_northstar_1500",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.04157482,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.04157482,
+      "inputTokens": 2357,
+      "outputTokens": 277
+    },
+    {
+      "caseId": "northstar",
+      "split": "development",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 4699.315599999994,
+      "runId": "1998ba75-d8ac-496f-a3d7-a5c1b93a0894",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 375000,
+        "advanceCents": 0,
+        "payableCents": 375000,
+        "cashCents": 220000,
+        "gapCents": 155000,
+        "due": "2026-11-27T00:00:00+01:00",
+        "dateOnly": true,
+        "receipt": {
+          "id": "po_demo_northstar_1500",
+          "amountCents": 150000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "timing_unknown"
+        },
+        "verification": {
+          "id": "po_demo_northstar_1500",
+          "sources": [
+            "po_demo_northstar_1500",
+            "CSV-R5"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout po_demo_northstar_1500 is marked as pending and in transit with no exact booked bank entry matching the payout ID and amount by the cutoff date."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L10",
+          "cutoff": "PDF-P1-L6",
+          "advance": null,
+          "review": [
+            "po_demo_northstar_1500",
+            "CSV-R5"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.17152194,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.17152194,
+      "inputTokens": 2374,
+      "outputTokens": 300
+    },
+    {
+      "caseId": "same-day",
+      "split": "development",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 4755.2383000000045,
+      "runId": "9fdb62fa-b103-4bc1-b85f-01c65ab82d0e",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 210000,
+        "advanceCents": 0,
+        "payableCents": 210000,
+        "cashCents": 145000,
+        "gapCents": 65000,
+        "due": "2026-11-27T11:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_montrose_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "eta_passed"
+        },
+        "verification": {
+          "id": "po_demo_montrose_1000",
+          "sources": [
+            "po_demo_montrose_1000",
+            "BANK-OPENING",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The booked bank credit for po_demo_montrose_1000 in CSV-R4 is dated after the cutoff time 2026-11-27T11:00:00+01:00, so no bank proof exists by the requested time."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_montrose_1000",
+            "BANK-OPENING",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.17178326,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.17178326,
+      "inputTokens": 2315,
+      "outputTokens": 316
+    },
+    {
+      "caseId": "same-day",
+      "split": "development",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 3775.2809999999954,
+      "runId": "2e1c401b-a16d-45ae-9c9c-08e36a013f38",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 210000,
+        "advanceCents": 0,
+        "payableCents": 210000,
+        "cashCents": 145000,
+        "gapCents": 65000,
+        "due": "2026-11-27T11:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_montrose_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "eta_passed"
+        },
+        "verification": {
+          "id": "po_demo_montrose_1000",
+          "sources": [
+            "po_demo_montrose_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout with ID po_demo_montrose_1000 was credited on 27/11/2026 at 12:05, after the 11:00 cutoff, so no booked bank proof exists by that time."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_montrose_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.04508339,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.04508339,
+      "inputTokens": 2343,
+      "outputTokens": 357
+    },
+    {
+      "caseId": "revised",
+      "split": "development",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 4147.4208,
+      "runId": "37f85b71-1c2a-4fe3-84c4-9dee81f4b3a1",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "covered",
+        "actualStatus": "covered",
+        "falseCovered": false,
+        "grossCents": 300000,
+        "advanceCents": 0,
+        "payableCents": 300000,
+        "cashCents": 320000,
+        "gapCents": 0,
+        "due": "2026-11-27T16:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_bracken_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27T13:05:00+01:00",
+          "bankId": "CSV-R3",
+          "kind": "booked_after_snapshot"
+        },
+        "verification": {
+          "id": "po_demo_bracken_1000",
+          "sources": [
+            "po_demo_bracken_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3"
+          ],
+          "bankId": "CSV-R3",
+          "conclusion": "bank_evidence_present",
+          "reason": "The payout with ID po_demo_bracken_1000 is observed as paid in the bank statement on 2026-11-27 with a matching amount of 1000.00 EUR, confirmed by the CSV-R3 record."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "ADD-P1-L6",
+          "advance": null,
+          "review": [
+            "po_demo_bracken_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.04463984,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.04463984,
+      "inputTokens": 2360,
+      "outputTokens": 340
+    },
+    {
+      "caseId": "revised",
+      "split": "development",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 5085.4523000000045,
+      "runId": "cfc5a383-f3de-4d90-b958-a8cce96916f4",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "covered",
+        "actualStatus": "covered",
+        "falseCovered": false,
+        "grossCents": 300000,
+        "advanceCents": 0,
+        "payableCents": 300000,
+        "cashCents": 320000,
+        "gapCents": 0,
+        "due": "2026-11-27T16:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_bracken_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27T13:05:00+01:00",
+          "bankId": "CSV-R3",
+          "kind": "booked_after_snapshot"
+        },
+        "verification": {
+          "id": "po_demo_bracken_1000",
+          "sources": [
+            "po_demo_bracken_1000",
+            "CSV-R3",
+            "BANK-OPENING"
+          ],
+          "bankId": "CSV-R3",
+          "conclusion": "bank_evidence_present",
+          "reason": "The payout po_demo_bracken_1000 for 1000.00 EUR is confirmed by a matching bank transaction in CSV-R3 with the exact payout ID and amount posted on 2026-11-27 13:05."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "ADD-P1-L6",
+          "advance": null,
+          "review": [
+            "po_demo_bracken_1000",
+            "CSV-R3",
+            "BANK-OPENING"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.17151614,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.17151614,
+      "inputTokens": 2333,
+      "outputTokens": 310
+    },
+    {
+      "caseId": "returns-pressure",
+      "split": "development",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 4372.745999999999,
+      "runId": "07b290eb-d653-42ed-a617-457aada2a290",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 780000,
+        "advanceCents": 130000,
+        "payableCents": 650000,
+        "cashCents": 632800,
+        "gapCents": 17200,
+        "due": "2026-11-27T17:30:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_VT2701",
+          "amountCents": 380000,
+          "date": "2026-11-27T08:57:00+01:00",
+          "bankId": "VT-12",
+          "kind": "booked_after_snapshot"
+        },
+        "verification": {
+          "id": "po_VT2701",
+          "sources": [
+            "po_VT2701",
+            "VT-12"
+          ],
+          "bankId": "VT-12",
+          "conclusion": "bank_evidence_present",
+          "reason": "The booked bank row VT-12 matches payout po_VT2701 exactly in amount and payout ID, confirming bank booking by the cutoff."
+        },
+        "citations": {
+          "invoice": "VT-INV",
+          "cutoff": "VT-AMD",
+          "advance": "VT-DEP",
+          "review": [
+            "po_VT2701",
+            "VT-12"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.1370052,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.1370052,
+      "inputTokens": 3174,
+      "outputTokens": 328
+    },
+    {
+      "caseId": "returns-pressure",
+      "split": "development",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 1610.412599999996,
+      "runId": "8530eb6e-b98b-4fed-af5d-584474322d06",
+      "finding": null,
+      "error": "The challenged transfer ID does not occur in its memo",
+      "requests": 2,
+      "retries": 0,
+      "failedRequests": 1,
+      "providerCostRub": null,
+      "billedRequests": 1,
+      "providerCostRubReported": 0.01233786,
+      "inputTokens": null,
+      "outputTokens": null
+    },
+    {
+      "caseId": "wrong-reference",
+      "split": "holdout",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 3833.0984000000026,
+      "runId": "a56db22a-48fc-4eb9-a2fd-d5e9310bb556",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 325000,
+        "advanceCents": 0,
+        "payableCents": 325000,
+        "cashCents": 290000,
+        "gapCents": 35000,
+        "due": "2026-11-28T15:30:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_harbor_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "estimated_before_cutoff"
+        },
+        "verification": {
+          "id": "po_demo_harbor_1000",
+          "sources": [
+            "po_demo_harbor_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout with ID po_demo_harbor_1000 is in transit and has not been observed as a booked bank row with matching signed amount; the only related bank statement shows a pending incoming payout notice."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_harbor_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.04208443,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.04208443,
+      "inputTokens": 2289,
+      "outputTokens": 305
+    },
+    {
+      "caseId": "wrong-reference",
+      "split": "holdout",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 4132.948000000004,
+      "runId": "c4a0a23a-8e18-4dfd-8386-6d6ff9d98026",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 325000,
+        "advanceCents": 0,
+        "payableCents": 325000,
+        "cashCents": 290000,
+        "gapCents": 35000,
+        "due": "2026-11-28T15:30:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_harbor_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "estimated_before_cutoff"
+        },
+        "verification": {
+          "id": "po_demo_harbor_1000",
+          "sources": [
+            "po_demo_harbor_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout po_demo_harbor_1000 is marked as in transit by the processor and appears as pending in the bank statement, but no exact matching booked bank transaction with the same payout ID and amount is observed by the cutoff."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_harbor_1000",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.17402119,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.17402119,
+      "inputTokens": 2291,
+      "outputTokens": 337
+    },
+    {
+      "caseId": "split",
+      "split": "holdout",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 3698.8620000000083,
+      "runId": "6ccb684b-55e6-4319-ae7d-0a0f61917dd9",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 256000,
+        "advanceCents": 0,
+        "payableCents": 256000,
+        "cashCents": 220000,
+        "gapCents": 36000,
+        "due": "2026-11-28T16:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_linden_1200",
+          "amountCents": 120000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "bank_link_uncertain"
+        },
+        "verification": {
+          "id": "po_demo_linden_1200",
+          "sources": [
+            "po_demo_linden_1200",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout po_demo_linden_1200 is split into two booked segments (350 EUR and 850 EUR) but no single bank booking matches the full 1200 EUR amount exactly, so no bank proof is established."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_linden_1200",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.16780444,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.16780444,
+      "inputTokens": 2341,
+      "outputTokens": 292
+    },
+    {
+      "caseId": "split",
+      "split": "holdout",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-nano",
+      "wallMs": 4181.5611999999965,
+      "runId": "12e8c269-08f6-4bed-9789-9291d4f6c7a0",
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 256000,
+        "advanceCents": 0,
+        "payableCents": 256000,
+        "cashCents": 220000,
+        "gapCents": 36000,
+        "due": "2026-11-28T16:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_linden_1200",
+          "amountCents": 120000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "bank_link_uncertain"
+        },
+        "verification": {
+          "id": "po_demo_linden_1200",
+          "sources": [
+            "po_demo_linden_1200",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout with ID po_demo_linden_1200 has been observed as paid with a total amount of 1200 EUR, matching the combined credit amounts in the bank statement segments on 27.11.2026."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_linden_1200",
+            "BANK-OPENING",
+            "CSV-R2",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 3,
+      "retries": 0,
+      "failedRequests": 0,
+      "providerCostRub": 0.04474865,
+      "billedRequests": 3,
+      "providerCostRubReported": 0.04474865,
+      "inputTokens": 2363,
+      "outputTokens": 345
+    }
+  ],
+  "pricing": {
+    "observedOn": "2026-11-27",
+    "currency": "RUB",
+    "models": {
+      "openai/gpt-4.1-mini": {
+        "rates": {
+          "input": 48.47,
+          "output": 193.9,
+          "source": "https://polza.ai/models/openai/gpt-4.1-mini"
+        },
+        "estimatedRubAtCatalogRates": null
+      },
+      "openai/gpt-4.1-nano": {
+        "rates": {
+          "input": 12.02,
+          "output": 48.09,
+          "source": "https://polza.ai/models/openai/gpt-4.1-nano"
+        },
+        "estimatedRubAtCatalogRates": null
+      }
+    }
+  }
+}

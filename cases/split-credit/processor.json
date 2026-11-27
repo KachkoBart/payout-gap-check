@@ -1,0 +1,8 @@
+{
+  "payouts": [
+    {"id":"po_LC2715","object":"payout","amount":240000,"currency":"EUR","status":"paid","arrival_date":"2026-11-27","description":"Two internal settlement legs"},
+    {"id":"po_LC2810","object":"payout","amount":72000,"currency":"EUR","status":"pending","arrival_date":"2026-11-30","description":"Weekend candle bundle"},
+    {"id":"po_LC2612","object":"payout","amount":9900,"currency":"EUR","status":"canceled","arrival_date":null,"description":"Canceled micro settlement"}
+  ],
+  "reserves": [{"id":"LC-R90","amount":23000,"available_on":"2026-12-03","currency":"EUR"}]
+}

@@ -1,0 +1,10 @@
+{
+  "snapshot": {"id":"NA-BAL","at":"2026-11-27T08:00:00+01:00","currency":"EUR","availableCents":560000,"accountAlias":"Operating EUR"},
+  "entries": [
+    {"id":"NA-11","bookedAt":"2026-11-26T09:24:00+01:00","status":"booked","currency":"EUR","amountCents":-95000,"payoutId":null,"memo":"Advance on NA-216"},
+    {"id":"NA-12","bookedAt":"2026-11-27T08:52:00+01:00","status":"booked","currency":"EUR","amountCents":204000,"payoutId":"po_NA2705","memo":"Marketplace payout with exact reference"},
+    {"id":"NA-13","bookedAt":"2026-11-27T10:38:00+01:00","status":"booked","currency":"EUR","amountCents":-61000,"payoutId":null,"memo":"Print shop operating expenses"},
+    {"id":"NA-14","bookedAt":"2026-11-27T12:12:00+01:00","status":"booked","currency":"EUR","amountCents":25000,"payoutId":null,"memo":"Wholesale cash receipt"},
+    {"id":"NA-15","bookedAt":"2026-11-27T12:45:00+01:00","status":"pending","currency":"EUR","amountCents":30000,"payoutId":"po_NA2710","memo":"Processor credit pending"}
+  ]
+}

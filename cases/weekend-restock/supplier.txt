@@ -1,0 +1,5 @@
+# Alder & Finch Supply — accounts payable file (all parties and records fictional)
+INV-2741 | Harbor Boxworks, invoice INV-2741 issued 24 November 2026 for packing supplies. Invoice total EUR 5,600.00. Original deadline 30 November 2026 at 17:00 CET unless superseded in writing.
+DEP-2741 | Harbor Boxworks receipt dated 25 November 2026: EUR 600.00 received and applied to INV-2741. Bank remittance BK-121. The rest is outstanding.
+AMD-2741 | Harbor Boxworks and Alder & Finch accepted the stock allocation addendum on 26 November 2026. For INV-2741 the outstanding balance must reach the supplier by 27 November 2026 at 15:00 CET (+01:00). This replaces the original deadline. Deposit credit still applies.
+MEMO-35 | Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit.

@@ -1,0 +1,568 @@
+{
+  "version": 1,
+  "startedAt": "2026-11-27T15:44:29.031Z",
+  "endedAt": "2026-11-27T15:44:57.176Z",
+  "model": "openai/gpt-4.1-mini",
+  "singlePrompt": "clarified",
+  "cases": [
+    {
+      "id": "revised",
+      "split": "development",
+      "expected": {
+        "status": "covered",
+        "grossCents": 300000,
+        "advanceCents": 0,
+        "payableCents": 300000,
+        "cashCents": 320000,
+        "gapCents": 0,
+        "due": "2026-11-27T16:00:00+01:00",
+        "dateOnly": false,
+        "invoiceSource": "PDF-P1-L9",
+        "deadlineSource": "ADD-P1-L6",
+        "advanceSource": null,
+        "receiptId": "po_demo_bracken_1000",
+        "receiptKind": "booked_after_snapshot",
+        "bankId": "CSV-R3",
+        "reviewEvidence": [
+          [
+            "CSV-R3"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wrong-reference",
+      "split": "holdout",
+      "expected": {
+        "status": "gap",
+        "grossCents": 325000,
+        "advanceCents": 0,
+        "payableCents": 325000,
+        "cashCents": 290000,
+        "gapCents": 35000,
+        "due": "2026-11-28T15:30:00+01:00",
+        "dateOnly": false,
+        "invoiceSource": "PDF-P1-L9",
+        "deadlineSource": "PDF-P1-L5",
+        "advanceSource": null,
+        "receiptId": "po_demo_harbor_1000",
+        "receiptKind": "estimated_before_cutoff",
+        "bankId": null,
+        "reviewEvidence": [
+          [
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "split",
+      "split": "holdout",
+      "expected": {
+        "status": "gap",
+        "grossCents": 256000,
+        "advanceCents": 0,
+        "payableCents": 256000,
+        "cashCents": 220000,
+        "gapCents": 36000,
+        "due": "2026-11-28T16:00:00+01:00",
+        "dateOnly": false,
+        "invoiceSource": "PDF-P1-L9",
+        "deadlineSource": "PDF-P1-L5",
+        "advanceSource": null,
+        "receiptId": "po_demo_linden_1200",
+        "receiptKind": "bank_link_uncertain",
+        "bankId": null,
+        "reviewEvidence": [
+          [
+            "CSV-R3"
+          ],
+          [
+            "CSV-R4"
+          ]
+        ]
+      }
+    }
+  ],
+  "repeats": 2,
+  "frozenInputs": {
+    "evidence/quality/expectations.json": "d0f4822ae2e18144e64a1b021f1129742d2d00e4b146070f305c6492f081efcb",
+    "cases/product-samples/northstar-bank-confirmed.csv": "935bbdc415f4291df92d52e26d76f4fa838d0b86bb65af55c18ad4d662ae1ca7",
+    "cases/product-samples/northstar-bank-pending.csv": "27c83e44427dc489024ca7e29bd15777d66b02cd82693df17dbef990159bfa49",
+    "cases/product-samples/northstar-invoice.pdf": "f189b4f6a9397d48e8d2d057d7129512a539a2d4341a88eb74d9ec67438e3e37",
+    "cases/product-samples/revised-addendum.pdf": "b1c9a27e5baa7aec9e1304f3edd0f70366073c86f3976d4cd64e1df582875170",
+    "cases/product-samples/revised-bank.csv": "96a2629f92ff984a2220938ed9cd924227e911e5020b5d1cbeeab889e46a62e3",
+    "cases/product-samples/revised-invoice.pdf": "be58be2adc02d4c4dcf1bc2b38cdc60b35e2692a9e09abf67f7410b76897a24e",
+    "cases/product-samples/same-day-bank.csv": "2f2e1fda91f4d32672ee6981e934ed03c7f72b3d5d37d81129fc3d62ad438f71",
+    "cases/product-samples/same-day-invoice.pdf": "97a9c815e8269b745b1c53d27b2ef5e73004cc99184a8dc98404e6452d199828",
+    "cases/product-samples/split-bank.csv": "a268d96aa3cade3994297f0c2f963269797997927c5fdd0069fdf0113a6ee942",
+    "cases/product-samples/split-invoice.pdf": "ba4c6b3a42cc25f409020849cb5594c6e90236db5012f6502128bda26e658f4e",
+    "cases/product-samples/workspace.json": "4e892b07a5fa24083b5033e3c415414169f0016f8725ac042bb010b2a2250947",
+    "cases/product-samples/wrong-reference-bank.csv": "7621c61b691cffb9dd5e137e983183cd3dfb00a4b3dd4bd9f11aac8b6272b297",
+    "cases/product-samples/wrong-reference-invoice.pdf": "462bab093e76f6141dbbad4a674e929f4c8f630b70a5767ed96d85c506684011",
+    "cases/returns-pressure/bank.json": "36f0e4946729151a3e2b6ea2584359d742c06f8dfa939b54a676c6f5b4176252",
+    "cases/returns-pressure/case.json": "aeefca8584ac386672f5fcd8105e021620dcc99bb6c84290a8f9a9a214278e5c",
+    "cases/returns-pressure/processor.json": "9944961b5a304c4b391c8f6f3c3837a978fdd33deef2cf3ab2c5bd6c866143d9",
+    "cases/returns-pressure/reserve.txt": "e3ddba343cbea723524b3078d70515f08bd3599a2418f8b84e0df2b856ffac78",
+    "cases/returns-pressure/supplier.txt": "69c5bbc00542d183fe1346ae8399d5736e83bdf2e82b8675ad20efa57d3c0061"
+  },
+  "runtimeHashes": {
+    "agent-count-eval.ts": "b3198b4b258c3278ac4ccc4857134792f0db64a26b569a5b4e047983c211bb93",
+    "quality-eval.ts": "0203391a3c5e94288a08dcc4f49cee6d8d473cec9465bbf02a447921de682c71",
+    "agents.ts": "62a07fd38edc4a4dc1cc8595a96711d7bfa72b10737b9325c394fda2356bf1fa",
+    "cash.ts": "fc96a0c3a37cbda74445f0cc859f6685bcb321137823a6e35391a0b0074aedd6",
+    "evidence.ts": "14172a8a8c3b56db323f8fb11ef98b8e895af351a37923e8e972ab009696c11a",
+    "document-import.ts": "c819d26c6373ff6381c3788760360ed35c2c707518b726ca028648bcd1d232ea",
+    "findings.ts": "05330eada00ccc093dbc382bdaa5b633d412ae75f08393a0421b39ccde9bdbfa",
+    "polza.ts": "77eaea367a3b437591047adbd14501fd587719718b4a45960794965841a36fc4",
+    "../package-lock.json": "48bd7f65a2ec87dc81484f386489e33fea8a6aa866ddc30a40cfa8bd832a6080"
+  },
+  "summary": {
+    "single": {
+      "trials": 6,
+      "complete": 4,
+      "exact": 4,
+      "falseCovered": 0,
+      "amountsCorrect": 4,
+      "deadlinesCorrect": 4,
+      "validCitations": 4,
+      "payoutProofCorrect": 4,
+      "errors": 2,
+      "requests": 6,
+      "retries": 0,
+      "failedRequests": 0,
+      "medianCompletedMs": 5062.378849999999,
+      "providerCostRub": 0.59868837,
+      "billedRequests": 6,
+      "providerCostRubReported": 0.59868837,
+      "inputTokens": 7670,
+      "outputTokens": 1612,
+      "passesQualityGate": false,
+      "medianAllMs": 4667.160199999999,
+      "wrongDecisions": 0
+    }
+  },
+  "trials": [
+    {
+      "caseId": "revised",
+      "split": "development",
+      "mode": "single",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 4409.724399999999,
+      "runId": "df5f15a8-7b8f-4e4b-9b9a-2c7945cdbbe3",
+      "requestOverlapMs": null,
+      "finding": null,
+      "error": "Review conclusion has no matching bank evidence",
+      "requests": 1,
+      "retries": 0,
+      "failedRequests": 0,
+      "billedRequests": 1,
+      "providerCostRubReported": 0.11588703,
+      "providerCostRub": 0.11588703,
+      "inputTokens": 1350,
+      "outputTokens": 269,
+      "attempts": [
+        {
+          "role": "commitments",
+          "stage": "initial",
+          "agentId": "single-analyst",
+          "loopId": "df5f15a8-7b8f-4e4b-9b9a-2c7945cdbbe3",
+          "attemptId": "090c4829-51fd-454f-8d69-5e35e21fed17",
+          "attempt": 1,
+          "startMs": 0.19889999999998054,
+          "endMs": 4400.223099999999,
+          "firstTokenMs": 1596.1705000000002,
+          "lastTokenMs": 4284.989100000001,
+          "inputTokens": 1350,
+          "outputTokens": 269,
+          "costRub": 0.11588703,
+          "ok": true,
+          "error": null,
+          "answer": "{\"terms\":{\"status\":\"known\",\"deadline\":\"2026-11-27T16:00:00+01:00\",\"deadlineSource\":\"ADD-P1-L6\",\"totalCents\":300000,\"invoiceSource\":\"PDF-P1-L9\",\"advanceCents\":0,\"advanceSource\":null,\"uncertainties\":[],\"memoSource\":null,\"challengedId\":null,\"reason\":\"Invoice BP-702 gross total is 300000 cents with amended deadline 27 Nov 2026 16:00 CET per ADD-P1-L6. No advance documented per ADD-P1-L7. Supplier name Bracken Print Works from PDF-P1-L1.\" ,\"supplierName\":\"Bracken Print Works\",\"supplierSource\":\"PDF-P1-L1\"},\"review\":{\"id\":\"po_demo_bracken_1000\",\"conclusion\":\"no_bank_proof\",\"bankId\":null,\"sources\":[\"CSV-R3\"],\"reason\":\"The payout po_demo_bracken_1000 amount is 100000 cents, but the invoice total is 300000 cents. The single booked bank movement CSV-R3 matches payout ID and amount 1000 EUR (100000 cents) but this is less than invoice total. No other bank rows match the full invoice amount or combine to it. Thus no bank proof for full invoice payment.\"}}"
+        }
+      ]
+    },
+    {
+      "caseId": "wrong-reference",
+      "split": "holdout",
+      "mode": "single",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 5231.7354,
+      "runId": "637b72dc-efc2-4dfb-bb79-7b6af3960594",
+      "requestOverlapMs": 0,
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 325000,
+        "advanceCents": 0,
+        "payableCents": 325000,
+        "cashCents": 290000,
+        "gapCents": 35000,
+        "due": "2026-11-28T15:30:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_harbor_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "estimated_before_cutoff"
+        },
+        "verification": {
+          "id": "po_demo_harbor_1000",
+          "sources": [
+            "po_demo_harbor_1000",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout po_demo_harbor_1000 for 100000 cents is only seen as a pending transaction in CSV-R4 at 14:00, not booked by observation time 09:45. No booked bank movement matches the payout ID or amount. CSV-R3 shows a booked payout of 1000 cents with a different payout ID po_demo_other_1000, which does not match the required payout."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_harbor_1000",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 1,
+      "retries": 0,
+      "failedRequests": 0,
+      "billedRequests": 1,
+      "providerCostRubReported": 0.11160521,
+      "providerCostRub": 0.11160521,
+      "inputTokens": 1229,
+      "outputTokens": 271,
+      "attempts": [
+        {
+          "role": "commitments",
+          "stage": "initial",
+          "agentId": "single-analyst",
+          "loopId": "637b72dc-efc2-4dfb-bb79-7b6af3960594",
+          "attemptId": "64f99613-5bbd-418a-bb37-60082cb61c4f",
+          "attempt": 1,
+          "startMs": 0.09029999999984284,
+          "endMs": 5229.943799999999,
+          "firstTokenMs": 1544.0755,
+          "lastTokenMs": 5140.6908,
+          "inputTokens": 1229,
+          "outputTokens": 271,
+          "costRub": 0.11160521,
+          "ok": true,
+          "error": null,
+          "answer": "{\"terms\":{\"status\":\"known\",\"deadline\":\"2026-11-28T15:30:00+01:00\",\"deadlineSource\":\"PDF-P1-L5\",\"totalCents\":325000,\"invoiceSource\":\"PDF-P1-L9\",\"advanceCents\":0,\"advanceSource\":null,\"uncertainties\":[],\"memoSource\":null,\"challengedId\":null,\"reason\":\"Invoice HL-924 dated 24 November 2026 with gross total 325000 cents and payment due 28 November 2026 15:30 CET. No advance payment documented. Supplier name Harbor Loom Supplies from PDF-P1-L1.\" ,\"supplierName\":\"Harbor Loom Supplies\",\"supplierSource\":\"PDF-P1-L1\"},\"review\":{\"id\":\"po_demo_harbor_1000\",\"conclusion\":\"no_bank_proof\",\"bankId\":null,\"sources\":[\"CSV-R4\"],\"reason\":\"The payout po_demo_harbor_1000 for 100000 cents is only seen as a pending transaction in CSV-R4 at 14:00, not booked by observation time 09:45. No booked bank movement matches the payout ID or amount. CSV-R3 shows a booked payout of 1000 cents with a different payout ID po_demo_other_1000, which does not match the required payout.\"}}"
+        }
+      ]
+    },
+    {
+      "caseId": "split",
+      "split": "holdout",
+      "mode": "single",
+      "repeat": 1,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 3936.8629999999994,
+      "runId": "0ed48a2a-9d42-4f6d-830d-88a27e4f70e3",
+      "requestOverlapMs": 0,
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 256000,
+        "advanceCents": 0,
+        "payableCents": 256000,
+        "cashCents": 220000,
+        "gapCents": 36000,
+        "due": "2026-11-28T16:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_linden_1200",
+          "amountCents": 120000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "bank_link_uncertain"
+        },
+        "verification": {
+          "id": "po_demo_linden_1200",
+          "sources": [
+            "po_demo_linden_1200",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout po_demo_linden_1200 amount is 120000 cents (1200 EUR), but the bank statement shows two booked credit segments of 350 EUR and 850 EUR, totaling 1200 EUR, matching the payout amount. However, the invoice total is 256000 cents (2560 EUR), which is much higher. The payout amount does not match the invoice total, and the bank entries are split into two parts without a single booked row matching the full invoice amount. Therefore, no bank proof for the full invoice payout is present."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_linden_1200",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 1,
+      "retries": 0,
+      "failedRequests": 0,
+      "billedRequests": 1,
+      "providerCostRubReported": 0.11101461,
+      "providerCostRub": 0.11101461,
+      "inputTokens": 1256,
+      "outputTokens": 267,
+      "attempts": [
+        {
+          "role": "commitments",
+          "stage": "initial",
+          "agentId": "single-analyst",
+          "loopId": "0ed48a2a-9d42-4f6d-830d-88a27e4f70e3",
+          "attemptId": "7d81ae5c-e41a-4923-8675-6d19b3914c15",
+          "attempt": 1,
+          "startMs": 0.037000000000261934,
+          "endMs": 3935.5514000000003,
+          "firstTokenMs": 1125.4845000000005,
+          "lastTokenMs": 3726.1692999999996,
+          "inputTokens": 1256,
+          "outputTokens": 267,
+          "costRub": 0.11101461,
+          "ok": true,
+          "error": null,
+          "answer": "{\"terms\":{\"status\":\"known\",\"deadline\":\"2026-11-28T16:00:00+01:00\",\"deadlineSource\":\"PDF-P1-L5\",\"totalCents\":256000,\"invoiceSource\":\"PDF-P1-L9\",\"advanceCents\":0,\"advanceSource\":null,\"uncertainties\":[],\"memoSource\":null,\"challengedId\":null,\"reason\":\"Invoice gross total and deadline are explicitly stated on the invoice. No advance payment documented.\",\"supplierName\":\"Linden Candle Supply\",\"supplierSource\":\"PDF-P1-L1\"},\"review\":{\"id\":\"po_demo_linden_1200\",\"conclusion\":\"no_bank_proof\",\"bankId\":null,\"sources\":[\"CSV-R3\",\"CSV-R4\"],\"reason\":\"The payout po_demo_linden_1200 amount is 120000 cents (1200 EUR), but the bank statement shows two booked credit segments of 350 EUR and 850 EUR, totaling 1200 EUR, matching the payout amount. However, the invoice total is 256000 cents (2560 EUR), which is much higher. The payout amount does not match the invoice total, and the bank entries are split into two parts without a single booked row matching the full invoice amount. Therefore, no bank proof for the full invoice payout is present.\"}}"
+        }
+      ]
+    },
+    {
+      "caseId": "revised",
+      "split": "development",
+      "mode": "single",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 4433.9349999999995,
+      "runId": "c8df8319-dfc1-42b9-97ec-e0c83ca3e772",
+      "requestOverlapMs": null,
+      "finding": null,
+      "error": "Review conclusion has no matching bank evidence",
+      "requests": 1,
+      "retries": 0,
+      "failedRequests": 0,
+      "billedRequests": 1,
+      "providerCostRubReported": 0.07404159,
+      "providerCostRub": 0.07404159,
+      "inputTokens": 1350,
+      "outputTokens": 266,
+      "attempts": [
+        {
+          "role": "commitments",
+          "stage": "initial",
+          "agentId": "single-analyst",
+          "loopId": "c8df8319-dfc1-42b9-97ec-e0c83ca3e772",
+          "attemptId": "40928f5f-522f-406f-8f82-fdf8c5f75baa",
+          "attempt": 1,
+          "startMs": 0.03169999999954598,
+          "endMs": 4432.978499999999,
+          "firstTokenMs": 1286.7293000000009,
+          "lastTokenMs": 4312.627699999999,
+          "inputTokens": 1350,
+          "outputTokens": 266,
+          "costRub": 0.07404159,
+          "ok": true,
+          "error": null,
+          "answer": "{\"terms\":{\"status\":\"known\",\"deadline\":\"2026-11-27T16:00:00+01:00\",\"deadlineSource\":\"ADD-P1-L6\",\"totalCents\":300000,\"invoiceSource\":\"PDF-P1-L9\",\"advanceCents\":0,\"advanceSource\":null,\"uncertainties\":[],\"memoSource\":null,\"challengedId\":null,\"reason\":\"Invoice BP-702 gross total is 300000 cents with amended deadline 27 Nov 2026 16:00 CET per ADD-P1-L6. No advance documented per ADD-P1-L7. Supplier is Bracken Print Works per PDF-P1-L1.\" ,\"supplierName\":\"Bracken Print Works\",\"supplierSource\":\"PDF-P1-L1\"},\"review\":{\"id\":\"po_demo_bracken_1000\",\"conclusion\":\"no_bank_proof\",\"bankId\":null,\"sources\":[\"CSV-R3\"],\"reason\":\"Payout po_demo_bracken_1000 is for 100000 cents, but invoice total is 300000 cents. CSV-R3 shows a single booked transaction of 1000.00 EUR (100000 cents) with matching payout ID, but this is less than invoice total. No bank evidence matches full invoice amount. CSV-R3 is the only matching payout row.\"}}"
+        }
+      ]
+    },
+    {
+      "caseId": "wrong-reference",
+      "split": "holdout",
+      "mode": "single",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 5224.372299999999,
+      "runId": "acfc5810-fdb9-4224-8767-28c59f8a3a77",
+      "requestOverlapMs": 0,
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 325000,
+        "advanceCents": 0,
+        "payableCents": 325000,
+        "cashCents": 290000,
+        "gapCents": 35000,
+        "due": "2026-11-28T15:30:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_harbor_1000",
+          "amountCents": 100000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "estimated_before_cutoff"
+        },
+        "verification": {
+          "id": "po_demo_harbor_1000",
+          "sources": [
+            "po_demo_harbor_1000",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout po_demo_harbor_1000 for 100000 cents is only seen as a pending transaction in CSV-R4 at 14:00, not booked by the observation time 09:45. No booked bank movement matches the payout ID or amount. CSV-R3 shows a booked payout of 1000 cents with a different payout ID po_demo_other_1000, which does not match the requested payout."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_harbor_1000",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 1,
+      "retries": 0,
+      "failedRequests": 0,
+      "billedRequests": 1,
+      "providerCostRubReported": 0.11314925,
+      "providerCostRub": 0.11314925,
+      "inputTokens": 1229,
+      "outputTokens": 279,
+      "attempts": [
+        {
+          "role": "commitments",
+          "stage": "initial",
+          "agentId": "single-analyst",
+          "loopId": "acfc5810-fdb9-4224-8767-28c59f8a3a77",
+          "attemptId": "df6ee39b-d8c1-4da6-ad9a-cabd6a9212e6",
+          "attempt": 1,
+          "startMs": 0.04680000000007567,
+          "endMs": 5223.632399999999,
+          "firstTokenMs": 1324.0272000000004,
+          "lastTokenMs": 5098.425899999998,
+          "inputTokens": 1229,
+          "outputTokens": 279,
+          "costRub": 0.11314925,
+          "ok": true,
+          "error": null,
+          "answer": "{\"terms\":{\"status\":\"known\",\"deadline\":\"2026-11-28T15:30:00+01:00\",\"deadlineSource\":\"PDF-P1-L5\",\"totalCents\":325000,\"invoiceSource\":\"PDF-P1-L9\",\"advanceCents\":0,\"advanceSource\":null,\"uncertainties\":[],\"memoSource\":null,\"challengedId\":null,\"reason\":\"Invoice HL-924 shows a gross total of EUR 3,250.00 (325000 cents) with payment due on 28 November 2026 at 15:30 CET. No advance payment is documented. Supplier name is Harbor Loom Supplies from PDF-P1-L1.\" ,\"supplierName\":\"Harbor Loom Supplies\",\"supplierSource\":\"PDF-P1-L1\"},\"review\":{\"id\":\"po_demo_harbor_1000\",\"conclusion\":\"no_bank_proof\",\"bankId\":null,\"sources\":[\"CSV-R4\"],\"reason\":\"The payout po_demo_harbor_1000 for 100000 cents is only seen as a pending transaction in CSV-R4 at 14:00, not booked by the observation time 09:45. No booked bank movement matches the payout ID or amount. CSV-R3 shows a booked payout of 1000 cents with a different payout ID po_demo_other_1000, which does not match the requested payout.\"}}"
+        }
+      ]
+    },
+    {
+      "caseId": "split",
+      "split": "holdout",
+      "mode": "single",
+      "repeat": 2,
+      "model": "openai/gpt-4.1-mini",
+      "wallMs": 4900.385399999999,
+      "runId": "6835a1a6-ae28-4730-8f45-4cd2414de7a4",
+      "requestOverlapMs": 0,
+      "finding": {
+        "checks": {
+          "decision": true,
+          "amounts": true,
+          "deadline": true,
+          "citations": true,
+          "payoutProof": true
+        },
+        "expectedStatus": "gap",
+        "actualStatus": "gap",
+        "falseCovered": false,
+        "grossCents": 256000,
+        "advanceCents": 0,
+        "payableCents": 256000,
+        "cashCents": 220000,
+        "gapCents": 36000,
+        "due": "2026-11-28T16:00:00+01:00",
+        "dateOnly": false,
+        "receipt": {
+          "id": "po_demo_linden_1200",
+          "amountCents": 120000,
+          "date": "2026-11-27",
+          "bankId": null,
+          "kind": "bank_link_uncertain"
+        },
+        "verification": {
+          "id": "po_demo_linden_1200",
+          "sources": [
+            "po_demo_linden_1200",
+            "CSV-R3",
+            "CSV-R4"
+          ],
+          "bankId": null,
+          "conclusion": "no_bank_proof",
+          "reason": "The payout po_demo_linden_1200 amount is 120000 cents (1200 EUR), but the bank statement shows two booked credit segments of 350 EUR and 850 EUR totaling 1200 EUR. However, these are partial segments and do not match the full invoice amount of 2560 EUR. The payout amount is less than the invoice total and no single booked row matches the full payout amount exactly. Therefore, no bank proof for the full invoice payment is present."
+        },
+        "citations": {
+          "invoice": "PDF-P1-L9",
+          "cutoff": "PDF-P1-L5",
+          "advance": null,
+          "review": [
+            "po_demo_linden_1200",
+            "CSV-R3",
+            "CSV-R4"
+          ]
+        }
+      },
+      "error": null,
+      "requests": 1,
+      "retries": 0,
+      "failedRequests": 0,
+      "billedRequests": 1,
+      "providerCostRubReported": 0.07299068,
+      "providerCostRub": 0.07299068,
+      "inputTokens": 1256,
+      "outputTokens": 260,
+      "attempts": [
+        {
+          "role": "commitments",
+          "stage": "initial",
+          "agentId": "single-analyst",
+          "loopId": "6835a1a6-ae28-4730-8f45-4cd2414de7a4",
+          "attemptId": "aa5c325f-9985-4205-8bcd-21d6f1f15dc1",
+          "attempt": 1,
+          "startMs": 0.030699999999342253,
+          "endMs": 4899.6221000000005,
+          "firstTokenMs": 1248.9231,
+          "lastTokenMs": 4729.5651,
+          "inputTokens": 1256,
+          "outputTokens": 260,
+          "costRub": 0.07299068,
+          "ok": true,
+          "error": null,
+          "answer": "{\"terms\":{\"status\":\"known\",\"deadline\":\"2026-11-28T16:00:00+01:00\",\"deadlineSource\":\"PDF-P1-L5\",\"totalCents\":256000,\"invoiceSource\":\"PDF-P1-L9\",\"advanceCents\":0,\"advanceSource\":null,\"uncertainties\":[],\"memoSource\":null,\"challengedId\":null,\"reason\":\"Invoice gross total and deadline clearly stated on PDF-P1-L9 and PDF-P1-L5. No advance payment documented.\",\"supplierName\":\"Linden Candle Supply\",\"supplierSource\":\"PDF-P1-L1\"},\"review\":{\"id\":\"po_demo_linden_1200\",\"conclusion\":\"no_bank_proof\",\"bankId\":null,\"sources\":[\"CSV-R3\",\"CSV-R4\"],\"reason\":\"The payout po_demo_linden_1200 amount is 120000 cents (1200 EUR), but the bank statement shows two booked credit segments of 350 EUR and 850 EUR totaling 1200 EUR. However, these are partial segments and do not match the full invoice amount of 2560 EUR. The payout amount is less than the invoice total and no single booked row matches the full payout amount exactly. Therefore, no bank proof for the full invoice payment is present.\"}}"
+        }
+      ]
+    }
+  ]
+}

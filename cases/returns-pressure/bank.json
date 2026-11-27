@@ -1,0 +1,11 @@
+{
+  "snapshot": {"id":"VT-BAL","at":"2026-11-27T08:00:00+01:00","currency":"EUR","availableCents":385000,"accountAlias":"Operating EUR"},
+  "entries": [
+    {"id":"VT-11","bookedAt":"2026-11-26T10:14:00+01:00","status":"booked","currency":"EUR","amountCents":-130000,"payoutId":null,"memo":"Advance on VT-810"},
+    {"id":"VT-12","bookedAt":"2026-11-27T08:57:00+01:00","status":"booked","currency":"EUR","amountCents":380000,"payoutId":"po_VT2701","memo":"Marketplace card batch with reference"},
+    {"id":"VT-13","bookedAt":"2026-11-27T10:35:00+01:00","status":"booked","currency":"EUR","amountCents":-96000,"payoutId":null,"memo":"Holiday return refunds"},
+    {"id":"VT-14","bookedAt":"2026-11-27T11:21:00+01:00","status":"booked","currency":"EUR","amountCents":-48800,"payoutId":null,"memo":"Courier prepayment"},
+    {"id":"VT-15","bookedAt":"2026-11-27T14:30:00+01:00","status":"booked","currency":"EUR","amountCents":12600,"payoutId":null,"memo":"Wholesale shipping reimbursement"},
+    {"id":"VT-16","bookedAt":"2026-11-27T16:55:00+01:00","status":"pending","currency":"EUR","amountCents":99000,"payoutId":"po_VT2702","memo":"Incoming notification after observation"}
+  ]
+}

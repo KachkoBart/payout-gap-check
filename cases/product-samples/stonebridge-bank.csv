@@ -1,0 +1,4 @@
+Booking date,Description,Amount,Currency,Running balance,Status,Payout reference,Transaction ID
+2026-12-02 08:30,Studio retail receipts,290.00,EUR,1720.00,Booked,,demo-kiln-01
+2026-12-02 10:20,Returned workshop booking,-110.00,EUR,1610.00,Booked,,demo-kiln-02
+2026-12-02 14:30,Late transfer after supplier cutoff,400.00,EUR,2010.00,Booked,,demo-kiln-03

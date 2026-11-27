@@ -1,0 +1,15 @@
+{
+  "observedOn": "2026-11-27",
+  "rubPerMillion": {
+    "openai/gpt-4.1-mini": {
+      "input": 48.47,
+      "output": 193.90,
+      "source": "https://polza.ai/models/openai/gpt-4.1-mini"
+    },
+    "openai/gpt-4.1-nano": {
+      "input": 12.02,
+      "output": 48.09,
+      "source": "https://polza.ai/models/openai/gpt-4.1-nano"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+name: Report a bug
+description: Report an incorrect result, broken demo or setup problem.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use a bundled case or describe a synthetic example. Include the OS, Node version and affected page or command.
+      placeholder: "Windows, Node 24, Northstar · Payout booked. Open the replay and select the bank row."
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual result
+      description: Share the exact error or a sanitized screenshot. Keep API keys, personal data and real financial documents private.
+    validations:
+      required: true

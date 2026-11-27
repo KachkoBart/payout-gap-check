@@ -1,0 +1,5 @@
+# Synthetic supplier file
+JR-INV | Montrose Papers issued invoice JR-700 for packaging rolls. Invoice total EUR 4,250.00. The balance is due 30 November 2026 at 17:00 CET.
+JR-DEP | Montrose Papers received EUR 750.00 and applied it to JR-700. Bank remittance JR-11.
+JR-AMD | The parties accepted a revised pickup slot. The outstanding balance for JR-700 is due 27 November 2026 at 11:00 CET (+01:00), replacing the original deadline.
+JR-MEMO | Internal treasury handoff: staff expect po_JR2711 to reach the bank before pickup. The processor shows a 27 November arrival date; confirm actual bank cash.

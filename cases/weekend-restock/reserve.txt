@@ -1,0 +1,2 @@
+# Processor correspondence copied to finance (fictional)
+RSV-614 | 26 November 2026, Merchant Risk: EUR 2,000.00 becomes available in your processor balance on 27 November 2026. This notice does not issue a payout or confirm a bank credit. A later bank transfer has its own reference.

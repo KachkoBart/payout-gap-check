@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alder &amp; Finch Supply · Payout Gap Check</title>
+<style>
+:root{color-scheme:light;--ink:#172c3c;--muted:#405966;--paper:#f0f6f6;--line:#c6d6d8;--blue:#174d64;--accent:#983b29;--teal:#006d64}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Segoe UI Variable Text",system-ui,sans-serif;--display:Bahnschrift,"Segoe UI Variable Display",system-ui,sans-serif}
+header,main,footer{width:min(1120px,calc(100% - 40px));margin:auto}header{padding:24px 0 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header strong{letter-spacing:.02em}header span,.sub,.ids,.record span,small{color:var(--muted)}main{padding:24px 0 12px}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--display);font-weight:650}
+.lead{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid var(--line);border-top:5px solid var(--blue)}
+.lead>div{min-width:0;padding:clamp(16px,3vw,30px)}
+.lead>div+div{border-left:1px solid var(--line);background:#f8fbfb}
+.lead h1{font-size:clamp(2.35rem,6vw,4.75rem);line-height:1.03;letter-spacing:-.04em;margin:5px 0 8px}
+.lead.gap h1{color:var(--accent)}
+.cover-bar{display:flex;height:10px;background:#eed8d1;border-radius:8px;overflow:hidden;margin:13px 0 7px}
+.cover-bar span{width:var(--coverage);background:var(--teal)}
+.cover-labels,.section-heading{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px 16px;align-items:baseline}
+.cover-labels strong{font-variant-numeric:tabular-nums}
+.hero-actions,.replay-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px 13px;margin-top:13px}
+.primary-button,.text-button{padding:7px 12px;border:1px solid var(--blue);border-radius:5px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.primary-button{color:#fff;background:var(--blue)}
+.primary-button:hover{background:var(--ink);color:#fff}
+.text-button{color:var(--blue);background:transparent}
+.text-button:hover{background:#e4eeee}
+.proof-step{padding:7px 0 7px 12px;border-left:2px solid var(--line)}
+.proof-step+.proof-step{border-left-color:var(--teal);margin-top:6px}
+.proof-step p{margin:2px 0}
+.proof-step h3{font-size:.88rem;color:var(--blue)}
+.hero-evidence{margin:13px 0 9px}
+.evidence-excerpt{margin:7px 0 0;padding:4px 0 4px 10px;border-left:2px solid #adbaad;min-width:0}
+.evidence-excerpt figcaption{font-size:.79rem;color:var(--muted);margin:0 0 3px}
+.evidence-excerpt blockquote{margin:0;font-size:.94rem;color:var(--ink);overflow-wrap:anywhere}
+.evidence-excerpt blockquote p{margin:2px 0}
+.evidence-excerpt mark{background:#f8e7a0;color:#292512;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 .1em}
+.caption,.result-label{font-size:.88rem;color:var(--muted)}
+.result-label{font-weight:600}
+.comparison-table{font-variant-numeric:tabular-nums}
+.sub{font-size:.92rem}.forecast{margin-top:8px;max-width:48ch}.grid{display:grid;grid-template-columns:1.08fr 1fr;gap:16px;margin:16px 0}
+.card{background:#fff;border:1px solid var(--line);padding:clamp(15px,2.5vw,25px);min-width:0}.wide{margin:16px 0}h2{font-size:1.65rem;margin:0 0 12px}h3{font-size:1rem}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-size:.92rem}th,td{padding:9px 6px;border-bottom:1px solid #deeaec;vertical-align:top}thead th{color:var(--muted);font-size:.8rem}tbody th{font-weight:500}
+.money,.tl-value span{font-weight:650;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+a.ref{display:inline-block;color:#104c68;font:12px/1.4 Consolas,monospace;text-decoration:underline;text-underline-offset:3px;margin:2px 4px 2px 0;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.timeline{margin:0;padding:0 0 0 15px;list-style:none;border-left:2px solid var(--line)}.timeline li{position:relative;display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 0 12px}
+.timeline li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue);position:absolute;left:-20px;top:16px}.timeline time,.timeline strong,.tl-value span{display:block}.timeline time{color:var(--muted);font-size:.82rem}
+.timeline .deadline{border-top:2px dashed var(--accent);border-bottom:2px dashed var(--accent)}.timeline .deadline::before{background:var(--accent)}.timeline .deadline strong{color:var(--accent)}.tl-value{text-align:right}
+.replay{margin:6px 0 14px}
+.replay-controls{justify-content:space-between;margin:0 0 14px}
+.replay-controls[hidden],.scene[hidden]{display:none}
+.scene-buttons{display:flex;gap:6px;flex-wrap:wrap}
+.scene-button{border:1px solid var(--line);padding:7px 12px;background:#fff;color:var(--ink);font:inherit;cursor:pointer;border-radius:5px}
+.scene-button[aria-pressed=true]{background:#e4eef3;border-color:#55798a;font-weight:600}
+.scene-button:hover{border-color:var(--blue)}
+.scene-button span{font:500 .74rem Consolas,monospace;color:var(--muted)}
+.activity[hidden]{display:none}
+.activity{margin-bottom:10px;background:#edf5f6;border:1px solid #c7dbe2;padding:10px 12px;border-radius:6px}
+.activity-header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:7px}
+.activity-header time,.message-heading time{font:600 .81rem Consolas,monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
+.activity-agents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.activity-agent{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;border:1px solid #c7dbe2;background:#fff;padding:5px 8px;border-radius:4px}
+.activity-agent strong{font-size:.82rem}
+.activity-agent span{display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:.78rem}
+.activity-agent span::before{content:"";width:7px;height:7px;border-radius:50%;background:#7d929b}
+.activity-agent.is-active{background:#e1f5ec;border-color:#86b9ac}
+.activity-agent.is-active span::before{background:#007762;box-shadow:0 0 0 2px #c2e4d7}
+.activity p{margin:5px 0 0;font-size:.79rem;color:var(--muted)}
+.scene{background:#132e40;padding:clamp(13px,2.4vw,25px);color:#f5f9fb;border-radius:7px}
+.scene h3{font:650 clamp(1.15rem,2.2vw,1.7rem)/1.22 var(--display);margin:0 0 12px}
+.dossier-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dossier{min-width:0;background:#fafdfd;color:var(--ink);border-radius:5px;border-top:4px solid #6f9caf;padding:12px 15px}
+.dossier.bank{border-color:#4eaaa0}
+.dossier h4{font-size:.89rem;color:var(--blue);margin:0 0 7px}
+.dossier-record{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:3px 9px;padding:5px 0;border-bottom:1px solid #d8e5e8}
+.dossier-record strong,.dossier-record p,.dossier-result,.agent-message{font-size:.9rem}
+.dossier-record p{grid-column:1/-1;color:var(--muted);overflow-wrap:anywhere}
+.dossier-result{margin:7px 0 0}
+.decision-amount{font:650 clamp(2rem,5vw,3.8rem)/1.08 var(--display);font-variant-numeric:tabular-nums;margin:3px 0 7px}
+.agent-message{margin-top:11px;border-left:3px solid #76c9bb;background:#22475b;padding:9px 12px}
+.agent-message div{font-weight:650;color:#d6efe9}
+.message-heading{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.message-arrow{display:inline-block}
+.scene:not([hidden]) .message-arrow{animation:sent .48s ease-out}
+@keyframes sent{from{transform:translateX(-6px);opacity:.4}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.scene:not([hidden]) .message-arrow{animation:none}}
+.agent-message blockquote{margin:4px 0 0}
+.agent-message span{padding:0 4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:8px;transform:translateY(-180%);z-index:3}
+.skip:focus{transform:none}
+button:focus-visible,input:focus-visible,.scroll:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+[id]{scroll-margin-top:12px}
+.loop-ids{margin:8px 0;padding-inline-start:20px}
+.loop-ids li+li{margin-top:7px}
+.ids{font-size:.75rem;overflow-wrap:anywhere}hr{border:0;border-bottom:1px solid var(--line);margin:16px 0}summary{cursor:pointer;font-weight:600;color:var(--blue)}details{border-top:1px solid var(--line);padding-top:10px}
+.record{border:1px solid var(--line);border-left:3px solid var(--blue);margin-top:12px;padding:12px 15px;scroll-margin-top:16px;min-width:0;background:#f8fbfb}
+.record:target{outline:2px solid var(--teal);outline-offset:4px}
+.record h3 code{font-size:.79rem;font-weight:500;color:var(--muted);margin-left:4px;overflow-wrap:anywhere}
+.record-letter{margin:7px 0 0;max-width:80ch;overflow-wrap:anywhere}
+.record-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:7px 12px;margin:7px 0 9px}
+.record-fields dt{font-size:.81rem;color:var(--muted)}
+.record-fields dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.82rem;margin:6px 0 0}footer{border-top:1px solid var(--line);padding:12px 0 24px;overflow-wrap:anywhere}
+@media(max-width:770px){.lead,.grid{grid-template-columns:1fr}.lead>div+div{border-left:0;border-top:1px solid var(--line)}header,main,footer{width:calc(100% - 24px)}}
+@media(max-width:460px){header{padding-top:12px}main{padding-top:12px}.lead>div{padding:14px}.lead h2{font-size:1.4rem;margin-bottom:4px}.proof-step{padding-block:4px}.cover-labels{font-size:.82rem}.hero-actions a{padding:5px 8px;font-size:.85rem}.caption{font-size:.81rem}}
+@media(max-width:630px){.dossier-grid{grid-template-columns:1fr}.scene-button{font-size:.88rem;padding:6px 8px}}
+</style></head>
+<body>
+<a class="skip primary-button" href="#main">Skip to report</a>
+<header><strong>Payout Gap Check</strong><span>Alder &amp; Finch Supply · Synthetic case</span></header>
+<main id="main">
+  <section class="lead gap">
+    <div>
+      <p class="sub">Short on observed bank funds</p><h1>€2,000.00</h1>
+      <p>Due <strong>Fri 27 Nov, 15:00</strong> · Europe/Belgrade</p>
+      <div class="cover-bar" style="--coverage:60.00%" aria-hidden="true"><span></span></div>
+      <div class="cover-labels"><span><strong>€3,000.00</strong> in bank</span><span><strong>€5,000.00</strong> due</span></div>
+      <div class="hero-evidence" aria-label="Highlighted supplier evidence"><figure class="evidence-excerpt">
+    <figcaption><strong>Invoice total</strong> <a class="ref" href="#record-INV-2741">INV-2741</a></figcaption>
+    <blockquote><p>Invoice total <mark>EUR 5,600.00</mark>.</p></blockquote>
+  </figure><figure class="evidence-excerpt">
+    <figcaption><strong>Supplier advance</strong> <a class="ref" href="#record-DEP-2741">DEP-2741</a></figcaption>
+    <blockquote><p>Harbor Boxworks receipt dated 25 November 2026: <mark>EUR 600.00</mark> received and applied to INV-2741.</p></blockquote>
+  </figure><figure class="evidence-excerpt">
+    <figcaption><strong>Effective deadline</strong> <a class="ref" href="#record-AMD-2741">AMD-2741</a></figcaption>
+    <blockquote><p>For INV-2741 the outstanding balance must reach the supplier by <mark>27 November 2026</mark> at <mark>15:00</mark> CET (+01:00).</p></blockquote>
+  </figure></div>
+      <div class="hero-actions"><a class="primary-button" href="#agent-run">See the agents at work</a><a class="text-button" href="#source-records">Open documents</a><a class="text-button" href="http://127.0.0.1:4317/" title="Start the local server with npm.cmd run live">Open live agent desk</a></div>
+    </div>
+    <div>
+      <h2>Can the shop count the reserve?</h2>
+      <div class="proof-step"><h3>Supplier commitments asks</h3><p>Can RSV-614 be verified in the bank by the supplier cutoff?</p>
+        <p class="caption">Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due.</p><a class="ref" href="#record-MEMO-35" title="supplier.txt">MEMO-35</a></div>
+      <div class="proof-step"><h3>Bank receipts checks the source</h3><p><strong>Reserve remains with the processor</strong></p>
+        <figure class="evidence-excerpt">
+    <figcaption><strong>Processor reserve</strong> <a class="ref" href="#record-RSV-614:notice">RSV-614:notice</a></figcaption>
+    <blockquote><p><mark>26 November 2026, Merchant Risk: EUR 2,000.00 becomes available in your processor balance on 27 November 2026.</mark></p><p><mark>This notice does not issue a payout or confirm a bank credit.</mark></p></blockquote>
+  </figure>
+      </div>
+    </div>
+  </section>
+  <section class="card wide" id="agent-run">
+    <div class="section-heading"><h2>How the two agents worked</h2><p class="caption">Recorded Polza run · openai/gpt-4.1-mini</p></div>
+    <div class="replay" data-replay data-preview="1523.2912000000001" data-handoff="3292.5211000000004" data-finished="8250.0015">
+    <div class="replay-controls" data-controls hidden>
+      <div class="scene-buttons" role="group" aria-label="Replay steps"><button class="scene-button" type="button" data-scene-button
+      aria-pressed="true">Parallel review</button><button class="scene-button" type="button" data-scene-button
+      aria-pressed="false">Question sent <span>+3.293 s</span></button><button class="scene-button" type="button" data-scene-button
+      aria-pressed="false">Result confirmed <span>+8.250 s</span></button></div>
+      <button class="primary-button" type="button" data-play>Play through</button>
+    </div>
+    <div class="activity" data-activity hidden>
+      <div class="activity-header"><strong data-run-status></strong><time data-run-time></time></div>
+      <div class="activity-agents">
+        <div class="activity-agent" data-agent="commitments"><strong>Supplier commitments</strong><span data-agent-status></span></div>
+        <div class="activity-agent" data-agent="receipts"><strong>Bank receipts</strong><span data-agent-status></span></div>
+      </div>
+      <p>Measured HTTP overlap <strong>3.004 s</strong></p>
+    </div>
+    <span hidden data-call="commitments" data-stage="initial" data-start="3.86629999999991" data-end="3025.2651"></span><span hidden data-call="receipts" data-stage="initial" data-start="21.317299999999932" data-end="3291.9606"></span><span hidden data-call="receipts" data-stage="verification" data-start="3293.5108999999998" data-end="8249.5619"></span>
+    <div data-scenes aria-live="polite"><section class="scene" data-scene data-at="0">
+      <h3 tabindex="-1">Each agent gets a different set of documents</h3><div class="dossier-grid">
+        <article class="dossier supplier"><h4>Supplier commitments</h4>
+          <figure class="evidence-excerpt">
+    <figcaption><strong>Invoice total</strong> <a class="ref" href="#record-INV-2741">INV-2741</a></figcaption>
+    <blockquote><p>Invoice total <mark>EUR 5,600.00</mark>.</p></blockquote>
+  </figure><figure class="evidence-excerpt">
+    <figcaption><strong>Supplier advance</strong> <a class="ref" href="#record-DEP-2741">DEP-2741</a></figcaption>
+    <blockquote><p>Harbor Boxworks receipt dated 25 November 2026: <mark>EUR 600.00</mark> received and applied to INV-2741.</p></blockquote>
+  </figure><figure class="evidence-excerpt">
+    <figcaption><strong>Effective deadline</strong> <a class="ref" href="#record-AMD-2741">AMD-2741</a></figcaption>
+    <blockquote><p>For INV-2741 the outstanding balance must reach the supplier by <mark>27 November 2026</mark> at <mark>15:00</mark> CET (+01:00).</p></blockquote>
+  </figure>
+          <p class="dossier-result"><strong>€5,000.00</strong> due Fri 27 Nov, 15:00</p></article>
+        <article class="dossier bank"><h4>Bank receipts</h4>
+          <div class="dossier-record"><a class="ref" href="#record-BAL-2611">BAL-2611 <span>↗</span></a>
+            <strong>Bank statement</strong></div>
+          <figure class="evidence-excerpt">
+    <figcaption><strong>Processor reserve</strong> <a class="ref" href="#record-RSV-614:notice">RSV-614:notice</a></figcaption>
+    <blockquote><p><mark>26 November 2026, Merchant Risk: EUR 2,000.00 becomes available in your processor balance on 27 November 2026.</mark></p><p><mark>This notice does not issue a payout or confirm a bank credit.</mark></p></blockquote>
+  </figure>
+          <p class="dossier-result">Looks for the matching booked bank credit.</p></article>
+      </div>
+    </section><section class="scene" data-scene data-at="3292.5211000000004" hidden>
+      <h3 tabindex="-1">The supplier agent asks for bank proof</h3><div class="dossier-grid">
+        <article class="dossier supplier"><h4>Supplier commitments</h4><div class="dossier-record"><a class="ref" href="#record-MEMO-35">MEMO-35 <span>↗</span></a>
+            <strong>Internal handover</strong><p>Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit.</p></div></article>
+        <article class="dossier bank"><h4>Bank receipts</h4><div class="dossier-record"><a class="ref" href="#record-BAL-2611">BAL-2611 <span>↗</span></a>
+            <strong>Bank evidence to reconcile</strong></div></article>
+      </div><div class="agent-message"><div class="message-heading"><span>Supplier commitments <span class="message-arrow" aria-hidden="true">→</span><span class="sr-only"> to </span> Bank receipts</span><time>+3.293 s</time></div>
+        <blockquote>Can RSV-614 be verified in the bank by the supplier cutoff?</blockquote></div>
+    </section><section class="scene" data-scene data-at="8250.0015" hidden>
+      <h3 tabindex="-1">Reserve remains with the processor</h3><div class="dossier-grid">
+        <article class="dossier bank"><h4>Bank receipts replies</h4>
+          <figure class="evidence-excerpt">
+    <figcaption><strong>Processor reserve</strong> <a class="ref" href="#record-RSV-614:notice">RSV-614:notice</a></figcaption>
+    <blockquote><p><mark>26 November 2026, Merchant Risk: EUR 2,000.00 becomes available in your processor balance on 27 November 2026.</mark></p><p><mark>This notice does not issue a payout or confirm a bank credit.</mark></p></blockquote>
+  </figure>
+          <p class="dossier-result">RSV-614 is a reserve that increases the processor balance on 2026-11-27 without any confirmed bank credit by 2026-11-27T15:00:00.</p></article>
+        <article class="dossier supplier"><h4>Payment assessment</h4>
+          <p class="decision-amount">€2,000.00</p>
+          <p>Shortfall based on observed bank funds</p>
+          <div class="dossier-record"><a class="ref" href="#record-AMD-2741">AMD-2741 <span>↗</span></a>
+            <strong>Supplier cutoff</strong></div></article>
+      </div>
+    </section></div>
+  </div>
+    <details><summary>Recorded timings, loop IDs and events</summary>
+      <p>Initial requests overlapped by <strong>3.004 s</strong>.
+        The response streams overlapped by <strong>0.928 s</strong>.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Recorded request times">
+    <table><thead><tr><th scope="col">Agent</th><th scope="col">HTTP request</th><th scope="col">Response tokens</th></tr></thead>
+    <tbody><tr><th scope="row">Supplier commitments · initial</th>
+        <td>0.004 s – 3.025 s</td><td>1.766 s – 2.901 s</td></tr><tr><th scope="row">Bank receipts · initial</th>
+        <td>0.021 s – 3.292 s</td><td>1.492 s – 2.694 s</td></tr><tr><th scope="row">Bank receipts · verification</th>
+        <td>3.294 s – 8.250 s</td><td>7.088 s – 7.189 s</td></tr></tbody></table></div>
+      <ul class="ids loop-ids"><li>commitments · initial
+    <br>agent <code>a0a59719-c665-48c3-acbc-fe3c7291461e</code><br>loop <code>bd4ebee5-d1df-4c5a-a9db-32f5325a4b3a</code></li><li>receipts · initial
+    <br>agent <code>ae370083-7fb7-48e3-8468-5569c8bd4464</code><br>loop <code>d296638c-05e4-4303-b830-1553e89125a3</code></li><li>receipts · verification
+    <br>agent <code>ae370083-7fb7-48e3-8468-5569c8bd4464</code><br>loop <code>211011ab-fd7e-4666-81f0-fa94b893607d</code></li></ul>
+      <div class="scroll" tabindex="0" role="region" aria-label="Mozaik event chronology"><table><thead><tr><th scope="col">Elapsed</th><th scope="col">Event</th><th scope="col">Agent</th></tr></thead><tbody><tr><td>0.001 s</td><td>cash_gap.case_started</td>
+    <td>coordinator</td></tr><tr><td>0.003 s</td><td>message_received.started</td>
+    <td>commitments · initial</td></tr><tr><td>0.003 s</td><td>message_received.started</td>
+    <td>receipts · initial</td></tr><tr><td>0.003 s</td><td>inference.started</td>
+    <td>commitments · initial</td></tr><tr><td>0.003 s</td><td>inference.started</td>
+    <td>receipts · initial</td></tr><tr><td>0.003 s</td><td>inference.completed</td>
+    <td>commitments · initial</td></tr><tr><td>0.003 s</td><td>inference.completed</td>
+    <td>receipts · initial</td></tr><tr><td>0.004 s</td><td>function_call.started</td>
+    <td>commitments · initial</td></tr><tr><td>0.004 s</td><td>function_call.started</td>
+    <td>receipts · initial</td></tr><tr><td>0.004 s</td><td>function_call.completed</td>
+    <td>commitments · initial</td></tr><tr><td>0.004 s</td><td>function_call.completed</td>
+    <td>receipts · initial</td></tr><tr><td>0.004 s</td><td>inference.started</td>
+    <td>commitments · initial</td></tr><tr><td>0.021 s</td><td>inference.started</td>
+    <td>receipts · initial</td></tr><tr><td>3.025 s</td><td>inference.completed</td>
+    <td>commitments · initial</td></tr><tr><td>3.026 s</td><td>model.answer</td>
+    <td>commitments · initial</td></tr><tr><td>3.029 s</td><td>cash_gap.commitments_published</td>
+    <td>commitments</td></tr><tr><td>3.292 s</td><td>inference.completed</td>
+    <td>receipts · initial</td></tr><tr><td>3.292 s</td><td>model.answer</td>
+    <td>receipts · initial</td></tr><tr><td>3.293 s</td><td>cash_gap.receipts_published</td>
+    <td>receipts</td></tr><tr><td>3.293 s</td><td>cash_gap.verify_receipt</td>
+    <td>commitments</td></tr><tr><td>3.293 s</td><td>message_received.started</td>
+    <td>receipts · verification</td></tr><tr><td>3.293 s</td><td>inference.started</td>
+    <td>receipts · verification</td></tr><tr><td>3.293 s</td><td>inference.completed</td>
+    <td>receipts · verification</td></tr><tr><td>3.293 s</td><td>function_call.started</td>
+    <td>receipts · verification</td></tr><tr><td>3.293 s</td><td>function_call.completed</td>
+    <td>receipts · verification</td></tr><tr><td>3.293 s</td><td>inference.started</td>
+    <td>receipts · verification</td></tr><tr><td>8.250 s</td><td>inference.completed</td>
+    <td>receipts · verification</td></tr><tr><td>8.250 s</td><td>model.answer</td>
+    <td>receipts · verification</td></tr><tr><td>8.250 s</td><td>cash_gap.verification_published</td>
+    <td>receipts</td></tr></tbody></table></div></details>
+    <p class="caption"><a href="audit.json">Open the run audit</a></p>
+  </section>
+  <div class="grid"><section class="card" id="cash-and-invoice"><h2>Cash and invoice</h2><div class="scroll"><table>
+    <thead><tr><th scope="col">Item</th><th scope="col">Evidence</th><th scope="col" class="money">Amount</th></tr></thead>
+    <tbody><tr><th scope="row">Bank available · 2026-11-26 09:00+01:00</th><td><a class="ref" href="#record-BAL-2611" title="bank.json">BAL-2611</a></td><td class="money">€3,000.00</td></tr><tr><th scope="row">Booked movement · 2026-11-26 10:21+01:00</th><td><a class="ref" href="#record-BK-124" title="bank.json">BK-124</a></td><td class="money">€84.60</td></tr><tr><th scope="row">Booked movement · 2026-11-26 14:46+01:00</th><td><a class="ref" href="#record-BK-125" title="bank.json">BK-125</a></td><td class="money">-€84.60</td></tr><tr><th scope="row">Observed bank funds</th><td><a class="ref" href="#record-BAL-2611" title="bank.json">BAL-2611</a> <a class="ref" href="#record-BK-124" title="bank.json">BK-124</a> <a class="ref" href="#record-BK-125" title="bank.json">BK-125</a></td><td class="money">€3,000.00</td></tr><tr><th scope="row">Original invoice total</th><td><a class="ref" href="#record-INV-2741" title="supplier.txt">INV-2741</a></td><td class="money">€5,600.00</td></tr><tr><th scope="row">Less supplier advance</th><td><a class="ref" href="#record-DEP-2741" title="supplier.txt">DEP-2741</a></td><td class="money">-€600.00</td></tr><tr><th scope="row">Net amount due</th><td><a class="ref" href="#record-AMD-2741" title="supplier.txt">AMD-2741</a> <a class="ref" href="#record-INV-2741" title="supplier.txt">INV-2741</a> <a class="ref" href="#record-DEP-2741" title="supplier.txt">DEP-2741</a></td><td class="money">€5,000.00</td></tr></tbody></table></div><p class="sub">The latest addendum AMD-2741 sets the effective deadline and confirms the advance deposit; the internal memo MEMO-35 mentions an unverified bank reserve transfer.</p></section>
+  <section class="card"><h2>Settlement calendar</h2><ol class="timeline"><li class=""><div><time>2026-11-24 10:14+01:00</time>
+    <strong>Already in bank balance</strong></div><div class="tl-value"><span>€1,842.50</span><a class="ref" href="#record-po_AF2411" title="processor.json">po_AF2411</a> <a class="ref" href="#record-BK-116" title="bank.json">BK-116</a></div></li><li class=""><div><time>2026-11-27</time>
+    <strong>Available at processor only</strong></div><div class="tl-value"><span>€2,000.00</span><a class="ref" href="#record-RSV-614" title="processor.json">RSV-614</a> <a class="ref" href="#record-RSV-614:notice" title="reserve.txt">RSV-614:notice</a></div></li><li class="deadline"><div><time>2026-11-27 15:00+01:00</time>
+    <strong>Supplier payment cutoff</strong></div><div class="tl-value"><span>€5,000.00</span><a class="ref" href="#record-AMD-2741" title="supplier.txt">AMD-2741</a> <a class="ref" href="#record-INV-2741" title="supplier.txt">INV-2741</a> <a class="ref" href="#record-DEP-2741" title="supplier.txt">DEP-2741</a></div></li><li class=""><div><time>2026-11-30</time>
+    <strong>ETA after supplier cutoff</strong></div><div class="tl-value"><span>€6,000.00</span><a class="ref" href="#record-po_AF2711" title="processor.json">po_AF2711</a></div></li></ol>
+    <p class="forecast">No payout in this export is shown as reaching the bank by the supplier cutoff. Verify with your bank before committing the payment.</p>
+    <p class="caption">Observed through 2026-11-26 17:00+01:00 · EUR</p></section></div>
+<section class="card wide" id="manual-review"><div class="section-heading"><h2>Independent document review</h2>
+      <p class="result-label">Same cutoff, amounts and bank-proof conclusion</p></div>
+      <div class="scroll" tabindex="0" role="region" aria-label="Document review results"><table class="comparison-table"><thead><tr>
+      <th scope="col">Check</th><th scope="col">AI reviewer, manual reading</th><th scope="col">Mozaik workflow</th></tr></thead><tbody><tr><th scope="row">Supplier cutoff</th><td>2026-11-27 15:00+01:00</td><td>2026-11-27 15:00+01:00</td></tr><tr><th scope="row">Net amount due</th><td>€5,000.00</td><td>€5,000.00</td></tr><tr><th scope="row">Observed bank funds</th><td>€3,000.00</td><td>€3,000.00</td></tr><tr><th scope="row">Confirmed shortfall</th><td>€2,000.00</td><td>€2,000.00</td></tr><tr><th scope="row">Bank proof</th><td>Reserve remains with the processor</td><td>Reserve remains with the processor</td></tr><tr><th scope="row">Recorded elapsed time</th><td>About 7 s</td><td>8.249 s</td></tr></tbody></table></div>
+      <p class="caption">The independent reviewer read the original files and reconciled the figures without the application. Its one walkthrough uses a whole-second clock and includes file reading. The Mozaik timer runs from case start to verified result. Neither figure measures a human accountant’s time.</p>
+      <p class="caption"><a href="manual-review.json">Open the independent review record</a> · <a class="ref" href="#record-AMD-2741" title="supplier.txt">AMD-2741</a> <a class="ref" href="#record-INV-2741" title="supplier.txt">INV-2741</a> <a class="ref" href="#record-DEP-2741" title="supplier.txt">DEP-2741</a> <a class="ref" href="#record-BAL-2611" title="bank.json">BAL-2611</a> <a class="ref" href="#record-BK-124" title="bank.json">BK-124</a> <a class="ref" href="#record-BK-125" title="bank.json">BK-125</a> <a class="ref" href="#record-RSV-614" title="processor.json">RSV-614</a> <a class="ref" href="#record-RSV-614:notice" title="reserve.txt">RSV-614:notice</a></p>
+    </section>
+  <section class="card wide" id="source-records"><h2>Source records</h2><section class="record" id="record-BAL-2611">
+      <h3>Bank statement <code>BAL-2611</code></h3><p class="caption">bank.json</p>
+      <dl class="record-fields"><div><dt>Available bank balance</dt><dd>€3,000.00</dd></div><div><dt>Snapshot time</dt><dd>2026-11-26 09:00+01:00</dd></div></dl>
+         <details><summary>Original JSON record</summary><pre>{
+  &quot;id&quot;: &quot;BAL-2611&quot;,
+  &quot;at&quot;: &quot;2026-11-26T09:00:00+01:00&quot;,
+  &quot;currency&quot;: &quot;EUR&quot;,
+  &quot;availableCents&quot;: 300000,
+  &quot;accountAlias&quot;: &quot;Operating • 4021&quot;
+}</pre></details>
+    </section><section class="record" id="record-BK-116">
+      <h3>Bank statement <code>BK-116</code></h3><p class="caption">bank.json</p>
+      <dl class="record-fields"><div><dt>Amount</dt><dd>€1,842.50</dd></div><div><dt>Booking time</dt><dd>2026-11-24 10:14+01:00</dd></div><div><dt>Bank status</dt><dd>booked</dd></div><div><dt>Payout reference</dt><dd>po_AF2411</dd></div></dl>
+         <details><summary>Original JSON record</summary><pre>{
+  &quot;id&quot;: &quot;BK-116&quot;,
+  &quot;bookedAt&quot;: &quot;2026-11-24T10:14:00+01:00&quot;,
+  &quot;status&quot;: &quot;booked&quot;,
+  &quot;currency&quot;: &quot;EUR&quot;,
+  &quot;amountCents&quot;: 184250,
+  &quot;payoutId&quot;: &quot;po_AF2411&quot;,
+  &quot;memo&quot;: &quot;Card settlements | batch 2411&quot;
+}</pre></details>
+    </section><section class="record" id="record-BK-121">
+      <h3>Bank statement <code>BK-121</code></h3><p class="caption">bank.json</p>
+      <dl class="record-fields"><div><dt>Amount</dt><dd>-€600.00</dd></div><div><dt>Booking time</dt><dd>2026-11-25 15:02+01:00</dd></div><div><dt>Bank status</dt><dd>booked</dd></div><div><dt>Payout reference</dt><dd>Unavailable</dd></div></dl>
+         <details><summary>Original JSON record</summary><pre>{
+  &quot;id&quot;: &quot;BK-121&quot;,
+  &quot;bookedAt&quot;: &quot;2026-11-25T15:02:00+01:00&quot;,
+  &quot;status&quot;: &quot;booked&quot;,
+  &quot;currency&quot;: &quot;EUR&quot;,
+  &quot;amountCents&quot;: -60000,
+  &quot;payoutId&quot;: null,
+  &quot;memo&quot;: &quot;Harbor Boxworks | deposit INV-2741&quot;
+}</pre></details>
+    </section><section class="record" id="record-BK-124">
+      <h3>Bank statement <code>BK-124</code></h3><p class="caption">bank.json</p>
+      <dl class="record-fields"><div><dt>Amount</dt><dd>€84.60</dd></div><div><dt>Booking time</dt><dd>2026-11-26 10:21+01:00</dd></div><div><dt>Bank status</dt><dd>booked</dd></div><div><dt>Payout reference</dt><dd>Unavailable</dd></div></dl>
+         <details><summary>Original JSON record</summary><pre>{
+  &quot;id&quot;: &quot;BK-124&quot;,
+  &quot;bookedAt&quot;: &quot;2026-11-26T10:21:00+01:00&quot;,
+  &quot;status&quot;: &quot;booked&quot;,
+  &quot;currency&quot;: &quot;EUR&quot;,
+  &quot;amountCents&quot;: 8460,
+  &quot;payoutId&quot;: null,
+  &quot;memo&quot;: &quot;Return of freight surcharge&quot;
+}</pre></details>
+    </section><section class="record" id="record-BK-125">
+      <h3>Bank statement <code>BK-125</code></h3><p class="caption">bank.json</p>
+      <dl class="record-fields"><div><dt>Amount</dt><dd>-€84.60</dd></div><div><dt>Booking time</dt><dd>2026-11-26 14:46+01:00</dd></div><div><dt>Bank status</dt><dd>booked</dd></div><div><dt>Payout reference</dt><dd>Unavailable</dd></div></dl>
+         <details><summary>Original JSON record</summary><pre>{
+  &quot;id&quot;: &quot;BK-125&quot;,
+  &quot;bookedAt&quot;: &quot;2026-11-26T14:46:00+01:00&quot;,
+  &quot;status&quot;: &quot;booked&quot;,
+  &quot;currency&quot;: &quot;EUR&quot;,
+  &quot;amountCents&quot;: -8460,
+  &quot;payoutId&quot;: null,
+  &quot;memo&quot;: &quot;Regional courier | November manifest&quot;
+}</pre></details>
+    </section><section class="record" id="record-po_AF2411">
+      <h3>Processor export <code>po_AF2411</code></h3><p class="caption">processor.json</p>
+      <dl class="record-fields"><div><dt>Payout amount</dt><dd>€1,842.50</dd></div><div><dt>Expected bank arrival</dt><dd>2026-11-24</dd></div><div><dt>Processor status</dt><dd>paid</dd></div></dl>
+         <details><summary>Original JSON record</summary><pre>{
+  &quot;id&quot;: &quot;po_AF2411&quot;,
+  &quot;object&quot;: &quot;payout&quot;,
+  &quot;amount&quot;: 184250,
+  &quot;currency&quot;: &quot;eur&quot;,
+  &quot;status&quot;: &quot;paid&quot;,
+  &quot;arrival_date&quot;: &quot;2026-11-24&quot;,
+  &quot;reconciliation_status&quot;: &quot;completed&quot;,
+  &quot;description&quot;: &quot;Earlier card batch&quot;
+}</pre></details>
+    </section><section class="record" id="record-po_AF2711">
+      <h3>Processor export <code>po_AF2711</code></h3><p class="caption">processor.json</p>
+      <dl class="record-fields"><div><dt>Payout amount</dt><dd>€6,000.00</dd></div><div><dt>Expected bank arrival</dt><dd>2026-11-30</dd></div><div><dt>Processor status</dt><dd>in_transit</dd></div></dl>
+         <details><summary>Original JSON record</summary><pre>{
+  &quot;id&quot;: &quot;po_AF2711&quot;,
+  &quot;object&quot;: &quot;payout&quot;,
+  &quot;amount&quot;: 600000,
+  &quot;currency&quot;: &quot;eur&quot;,
+  &quot;status&quot;: &quot;in_transit&quot;,
+  &quot;arrival_date&quot;: &quot;2026-11-30&quot;,
+  &quot;reconciliation_status&quot;: &quot;in_progress&quot;,
+  &quot;description&quot;: &quot;Black Friday restock sales batch&quot;
+}</pre></details>
+    </section><section class="record" id="record-RSV-614">
+      <h3>Processor export <code>RSV-614</code></h3><p class="caption">processor.json</p>
+      <dl class="record-fields"><div><dt>Reserve amount</dt><dd>€2,000.00</dd></div><div><dt>Available at the processor</dt><dd>2026-11-27</dd></div></dl>
+         <details><summary>Original JSON record</summary><pre>{
+  &quot;id&quot;: &quot;RSV-614&quot;,
+  &quot;amount&quot;: 200000,
+  &quot;currency&quot;: &quot;EUR&quot;,
+  &quot;available_on&quot;: &quot;2026-11-27&quot;,
+  &quot;destination&quot;: &quot;processor available balance&quot;
+}</pre></details>
+    </section><section class="record" id="record-RSV-614:notice">
+      <h3>Processor notice <code>RSV-614:notice</code></h3><p class="caption">reserve.txt</p>
+      <blockquote class="record-letter">26 November 2026, Merchant Risk: EUR 2,000.00 becomes available in your processor balance on 27 November 2026. This notice does not issue a payout or confirm a bank credit. A later bank transfer has its own reference.</blockquote>
+    </section><section class="record" id="record-INV-2741">
+      <h3>Supplier invoice <code>INV-2741</code></h3><p class="caption">supplier.txt</p>
+      <blockquote class="record-letter">Harbor Boxworks, invoice INV-2741 issued 24 November 2026 for packing supplies. Invoice total EUR 5,600.00. Original deadline 30 November 2026 at 17:00 CET unless superseded in writing.</blockquote>
+    </section><section class="record" id="record-DEP-2741">
+      <h3>Supplier document <code>DEP-2741</code></h3><p class="caption">supplier.txt</p>
+      <blockquote class="record-letter">Harbor Boxworks receipt dated 25 November 2026: EUR 600.00 received and applied to INV-2741. Bank remittance BK-121. The rest is outstanding.</blockquote>
+    </section><section class="record" id="record-AMD-2741">
+      <h3>Supplier terms <code>AMD-2741</code></h3><p class="caption">supplier.txt</p>
+      <blockquote class="record-letter">Harbor Boxworks and Alder &amp; Finch accepted the stock allocation addendum on 26 November 2026. For INV-2741 the outstanding balance must reach the supplier by 27 November 2026 at 15:00 CET (+01:00). This replaces the original deadline. Deposit credit still applies.</blockquote>
+    </section><section class="record" id="record-MEMO-35">
+      <h3>Supplier document <code>MEMO-35</code></h3><p class="caption">supplier.txt</p>
+      <blockquote class="record-letter">Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit.</blockquote>
+    </section></section>
+</main><footer><small>Synthetic operational cash assessment. This report is not financial advice. No payment was initiated. Run 18af2efa-b57f-4ee3-ad5d-5cc81cd8eddb · 2026-11-26T12:02:16.976Z</small></footer>
+<script>
+(() => {
+  const replay = document.querySelector('[data-replay]');
+  const buttons = [...replay.querySelectorAll('[data-scene-button]')];
+  const scenes = [...replay.querySelectorAll('[data-scene]')];
+  const times = scenes.map(scene => Number(scene.dataset.at));
+  const play = replay.querySelector('[data-play]');
+  const now = replay.querySelector('[data-run-time]');
+  const runStatus = replay.querySelector('[data-run-status]');
+  const agents = [...replay.querySelectorAll('[data-agent]')].map(element => ({
+    role: element.dataset.agent,
+    element,
+    status: element.querySelector('[data-agent-status]'),
+  }));
+  const calls = [...replay.querySelectorAll('[data-call]')].map(({ dataset }) => ({
+    role: dataset.call, stage: dataset.stage, start: Number(dataset.start), end: Number(dataset.end),
+  }));
+  const preview = Number(replay.dataset.preview);
+  const handoff = replay.dataset.handoff === '' ? Infinity : Number(replay.dataset.handoff);
+  const finished = Number(replay.dataset.finished);
+  let frame;
+  let visibleScene = 0;
+
+  replay.querySelector('[data-controls]').hidden = false;
+  replay.querySelector('[data-activity]').hidden = false;
+  function show(index) {
+    if (visibleScene === index) return;
+    visibleScene = index;
+    for (const [i, scene] of scenes.entries()) {
+      scene.hidden = i !== index;
+      buttons[i].setAttribute('aria-pressed', String(i === index));
+    }
+  }
+  function text(element, value) {
+    if (element.textContent !== value) element.textContent = value;
+  }
+  function render(at) {
+    show(times.findLastIndex(time => time <= at));
+    let activeCount = 0;
+    for (const { role, element, status } of agents) {
+      const active = calls.find(call => call.role === role && call.start <= at && at < call.end);
+      const completedInitial = calls.some(call => call.role === role && call.stage === 'initial' && call.end <= at);
+      element.classList.toggle('is-active', Boolean(active));
+      if (active) activeCount++;
+      const label = active ? (active.stage === 'verification' ? 'Verifying bank credit' : 'Review in progress')
+        : at >= finished ? 'Finding recorded'
+        : role === 'commitments' && at >= handoff ? 'Question sent'
+        : role === 'receipts' && at >= handoff ? 'Question received'
+        : completedInitial ? 'Initial review complete' : 'Ready';
+      text(status, label);
+    }
+    text(runStatus, at >= finished ? 'Verification complete' : at >= handoff ? 'Checking bank proof'
+      : activeCount === 2 ? 'Both agents active' : 'Initial document review');
+    text(now, '+' + (at / 1000).toFixed(3) + ' s');
+  }
+  function stop() {
+    if (frame !== undefined) cancelAnimationFrame(frame);
+    frame = undefined;
+    play.textContent = 'Play through';
+  }
+  buttons.forEach((button, index) => button.addEventListener('click', () => { stop(); render(index ? times[index] : preview); }));
+  play.addEventListener('click', () => {
+    if (frame !== undefined) { stop(); return; }
+    play.textContent = 'Pause';
+    const started = performance.now();
+    function tick(now) {
+      const position = Math.min(finished, now - started);
+      render(position);
+      if (position >= finished) stop();
+      else frame = requestAnimationFrame(tick);
+    }
+    render(0);
+    frame = requestAnimationFrame(tick);
+  });
+  render(preview);
+})();
+</script>
+</body></html>

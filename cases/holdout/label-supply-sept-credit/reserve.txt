@@ -1,0 +1,2 @@
+# Invented risk operations notice for the merchant.
+RSV-KS71 | Risk operations update dated 17 September 2026. The restricted ledger entry of EUR 1,425.10 is eligible to move to the processor's spendable ledger on 18 September 2026. Eligibility does not authorize a transfer to the merchant's bank. No bank remittance reference, due time, or bank arrival date has been assigned to this release.

@@ -1,0 +1,3 @@
+Posted date,Transaction amount,Currency,Closing balance,Transaction status,Memo,Payout ID
+2026-11-26 17:00,275.00,EUR,2200.00,Completed,Direct sales deposit,
+2026-11-27 13:05,1000.00,EUR,3200.00,Completed,Card settlement,po_demo_bracken_1000

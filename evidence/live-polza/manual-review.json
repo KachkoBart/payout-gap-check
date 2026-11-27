@@ -1,0 +1,20 @@
+{
+  "caseId": "weekend-restock",
+  "method": "One independent AI reviewer read the five original synthetic documents and reconciled the amounts without the application, audit, or calculator.",
+  "startedAt": "2026-11-26T14:54:37Z",
+  "completedAt": "2026-11-26T14:54:44Z",
+  "timing": "Whole-second clock, including file reading and tool overhead.",
+  "due": "2026-11-27T15:00:00+01:00",
+  "payableCents": 500000,
+  "cashCents": 300000,
+  "gapCents": 200000,
+  "verificationId": "RSV-614",
+  "verificationConclusion": "processor_only",
+  "checks": [
+    "INV-2741 shows EUR 5,600; DEP-2741, backed by BK-121, shows a credited advance of EUR 600.",
+    "AMD-2741 replaces the original deadline with 27 November 2026 at 15:00 CET.",
+    "BAL-2611 shows EUR 3,000. BK-124 (+EUR 84.60) and BK-125 (-EUR 84.60) offset after the snapshot. BK-116 and BK-121 precede it.",
+    "RSV-614:notice releases EUR 2,000 into the processor balance. The bank has no recorded credit for that reserve.",
+    "po_AF2711 for EUR 6,000 has an expected arrival on 30 November, after the cutoff."
+  ]
+}

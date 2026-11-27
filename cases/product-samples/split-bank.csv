@@ -1,0 +1,4 @@
+Booked at;Narrative;Debit amount;Credit amount;Currency;Balance after;Booking status;Payout ID
+27.11.2026 08:00;Customer pickup;;200,00;EUR;1000,00;Booked;
+27.11.2026 09:04;Payout credit segment 1;;350,00;EUR;1350,00;Booked;po_demo_linden_1200
+27.11.2026 09:09;Payout credit segment 2;;850,00;EUR;2200,00;Booked;po_demo_linden_1200

@@ -1,0 +1,5 @@
+Booking date,Description,Amount,Currency,Running balance,Status,Payout reference,Transaction ID
+2026-11-30 08:20,Workshop supplies reimbursement,180.00,EUR,1280.00,Booked,,demo-alder-01
+2026-11-30 10:15,GoCardless member collection payout,1375.00,EUR,2655.00,Booked,GC-DEMO-ALDER-1375,demo-alder-02
+2026-11-30 14:35,Customer refund,-80.00,EUR,2575.00,Booked,,demo-alder-03
+2026-11-30 16:40,Counter sale after invoice cutoff,125.00,EUR,2700.00,Booked,,demo-alder-04

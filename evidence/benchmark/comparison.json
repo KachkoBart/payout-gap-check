@@ -1,0 +1,3692 @@
+{
+  "runId": "73be5216-f40b-45a6-bd97-c13c31dfe840",
+  "caseId": "weekend-restock",
+  "model": "openai/gpt-4.1-mini",
+  "startedAt": "2026-11-26T17:48:45.314Z",
+  "sourceDigest": "758f46e0a61589cf665bf4196dafbb77bedfdeac3f4684a16ab9099ec8171542",
+  "pairs": [
+    {
+      "number": 1,
+      "runs": [
+        {
+          "mode": "parallel",
+          "wallMs": 4856.3076,
+          "audit": {
+            "runId": "d5b003d5-ebde-41cd-ad6f-11cd764fd464",
+            "caseId": "weekend-restock",
+            "provider": "Polza AI",
+            "model": "openai/gpt-4.1-mini",
+            "mode": "parallel",
+            "status": "complete",
+            "startedAt": "2026-11-26T17:48:45.315Z",
+            "attempts": [
+              {
+                "role": "commitments",
+                "stage": "initial",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "loopId": "8466bf05-c7ea-4f1e-b89e-8f2bf51c4700",
+                "attemptId": "9f63556f-4369-4a59-80b7-44fe9ccbc9d9",
+                "attempt": 1,
+                "startMs": 2.3940000000000055,
+                "endMs": 3012.2544000000003,
+                "firstTokenMs": 1597.9546,
+                "lastTokenMs": 2796.5119,
+                "outputTokens": 138,
+                "providerRequestId": "gen_2237289261529829377",
+                "ok": true,
+                "error": null,
+                "answer": "{\"status\":\"known\",\"deadline\":\"2026-11-27T15:00:00+01:00\",\"deadlineSource\":\"AMD-2741\",\"totalCents\":560000,\"invoiceSource\":\"INV-2741\",\"advanceCents\":60000,\"advanceSource\":\"DEP-2741\",\"uncertainties\":[],\"memoSource\":\"MEMO-35\",\"challengedId\":\"RSV-614\",\"reason\":\"The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts confirmed by INV-2741 and DEP-2741 respectively; MEMO-35 contains an unverified internal handover about expected bank cash from RSV-614.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "initial",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "loopId": "d69d864d-54f0-43ad-b5a3-ec37ccd407cd",
+                "attemptId": "5127f0fe-6192-4bf4-b6a3-c671de6b04da",
+                "attempt": 1,
+                "startMs": 13.156499999999937,
+                "endMs": 2968.6532,
+                "firstTokenMs": 1404.5254,
+                "lastTokenMs": 2872.2326000000003,
+                "outputTokens": 137,
+                "providerRequestId": "gen_2237289261372936193",
+                "ok": true,
+                "error": null,
+                "answer": "{\"claimsById\":{\"po_AF2411\":{\"type\":\"payout\",\"bankId\":\"BK-116\",\"basisSources\":[\"BK-116\",\"po_AF2411\"]},\"po_AF2711\":{\"type\":\"payout\",\"bankId\":null,\"basisSources\":[\"po_AF2711\"]},\"RSV-614\":{\"type\":\"reserve\",\"bankId\":null,\"basisSources\":[\"RSV-614:notice\"]}},\"reason\":\"Payout po_AF2411 matches a booked bank transaction BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit yet.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "verification",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "loopId": "dad29f24-4b7e-42b4-a332-90b0661fb4d8",
+                "attemptId": "e4af5bdb-1adb-4dc6-8522-003207763640",
+                "attempt": 1,
+                "startMs": 3015.7825000000003,
+                "endMs": 4855.4913,
+                "firstTokenMs": 4051.9999,
+                "lastTokenMs": 4731.4973,
+                "outputTokens": 78,
+                "providerRequestId": "gen_2237289272560455681",
+                "ok": true,
+                "error": null,
+                "answer": "{\"id\":\"RSV-614\",\"conclusion\":\"processor_only\",\"bankId\":null,\"sources\":[\"RSV-614\",\"RSV-614:notice\"],\"reason\":\"RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00:00.\"}"
+              }
+            ],
+            "events": [
+              {
+                "event": "cash_gap.case_started",
+                "caseId": "weekend-restock",
+                "atMs": 0.46240000000000236,
+                "wallTime": "2026-11-26T17:48:45.316Z",
+                "agentId": "bac6a6db-d563-4308-a8c9-a8b51217a46b",
+                "role": null,
+                "stage": null,
+                "loopId": null
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.4750999999999976,
+                "wallTime": "2026-11-26T17:48:45.317Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "8466bf05-c7ea-4f1e-b89e-8f2bf51c4700"
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.717300000000023,
+                "wallTime": "2026-11-26T17:48:45.317Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "d69d864d-54f0-43ad-b5a3-ec37ccd407cd"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.8081999999999425,
+                "wallTime": "2026-11-26T17:48:45.317Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "8466bf05-c7ea-4f1e-b89e-8f2bf51c4700"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.9730999999999312,
+                "wallTime": "2026-11-26T17:48:45.318Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "d69d864d-54f0-43ad-b5a3-ec37ccd407cd"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 1.9909999999999854,
+                "wallTime": "2026-11-26T17:48:45.318Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "8466bf05-c7ea-4f1e-b89e-8f2bf51c4700"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 1.9969999999999573,
+                "wallTime": "2026-11-26T17:48:45.318Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "d69d864d-54f0-43ad-b5a3-ec37ccd407cd"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 2.073599999999942,
+                "wallTime": "2026-11-26T17:48:45.318Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "8466bf05-c7ea-4f1e-b89e-8f2bf51c4700"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 2.129000000000019,
+                "wallTime": "2026-11-26T17:48:45.318Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "d69d864d-54f0-43ad-b5a3-ec37ccd407cd"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2.214999999999918,
+                "wallTime": "2026-11-26T17:48:45.318Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "8466bf05-c7ea-4f1e-b89e-8f2bf51c4700"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2.226699999999937,
+                "wallTime": "2026-11-26T17:48:45.318Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "d69d864d-54f0-43ad-b5a3-ec37ccd407cd"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2.2613000000000056,
+                "wallTime": "2026-11-26T17:48:45.318Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "8466bf05-c7ea-4f1e-b89e-8f2bf51c4700"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 2.2760999999999285,
+                "wallTime": "2026-11-26T17:48:45.318Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "8466bf05-c7ea-4f1e-b89e-8f2bf51c4700",
+                "detail": {
+                  "tool": "read_supplier_documents",
+                  "sourceIds": [
+                    "INV-2741",
+                    "DEP-2741",
+                    "AMD-2741",
+                    "MEMO-35"
+                  ]
+                }
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 13.068300000000022,
+                "wallTime": "2026-11-26T17:48:45.329Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "d69d864d-54f0-43ad-b5a3-ec37ccd407cd"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 13.094100000000026,
+                "wallTime": "2026-11-26T17:48:45.329Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "d69d864d-54f0-43ad-b5a3-ec37ccd407cd",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2968.7179,
+                "wallTime": "2026-11-26T17:48:48.284Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "d69d864d-54f0-43ad-b5a3-ec37ccd407cd"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 2968.8444,
+                "wallTime": "2026-11-26T17:48:48.284Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "d69d864d-54f0-43ad-b5a3-ec37ccd407cd"
+              },
+              {
+                "event": "cash_gap.receipts_published",
+                "caseId": "weekend-restock",
+                "atMs": 2969.0689,
+                "wallTime": "2026-11-26T17:48:48.285Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "claims": [
+                    {
+                      "id": "po_AF2411",
+                      "type": "payout",
+                      "bankId": "BK-116",
+                      "basisSources": [
+                        "po_AF2411",
+                        "BK-116"
+                      ]
+                    },
+                    {
+                      "id": "po_AF2711",
+                      "type": "payout",
+                      "bankId": null,
+                      "basisSources": [
+                        "po_AF2711"
+                      ]
+                    },
+                    {
+                      "id": "RSV-614",
+                      "type": "reserve",
+                      "bankId": null,
+                      "basisSources": [
+                        "RSV-614",
+                        "RSV-614:notice"
+                      ]
+                    }
+                  ],
+                  "reason": "Payout po_AF2411 matches a booked bank transaction BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit yet."
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 3012.2849,
+                "wallTime": "2026-11-26T17:48:48.328Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "8466bf05-c7ea-4f1e-b89e-8f2bf51c4700"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 3012.3296,
+                "wallTime": "2026-11-26T17:48:48.328Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "8466bf05-c7ea-4f1e-b89e-8f2bf51c4700"
+              },
+              {
+                "event": "cash_gap.commitments_published",
+                "caseId": "weekend-restock",
+                "atMs": 3014.8788,
+                "wallTime": "2026-11-26T17:48:48.331Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "obligation": {
+                    "status": "known",
+                    "due": "2026-11-27T15:00:00+01:00",
+                    "payableCents": 500000,
+                    "sources": [
+                      "AMD-2741",
+                      "INV-2741",
+                      "DEP-2741"
+                    ]
+                  },
+                  "grossCents": 560000,
+                  "advanceCents": 60000,
+                  "deadlineSource": "AMD-2741",
+                  "invoiceSource": "INV-2741",
+                  "advanceSource": "DEP-2741",
+                  "memoSource": "MEMO-35",
+                  "challengedId": "RSV-614",
+                  "reason": "The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts confirmed by INV-2741 and DEP-2741 respectively; MEMO-35 contains an unverified internal handover about expected bank cash from RSV-614."
+                }
+              },
+              {
+                "event": "cash_gap.verify_receipt",
+                "caseId": "weekend-restock",
+                "atMs": 3014.9164,
+                "wallTime": "2026-11-26T17:48:48.331Z",
+                "agentId": "ed7bab75-2740-403f-89f0-7c36ae8ccd22",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "id": "RSV-614",
+                  "memo": {
+                    "id": "MEMO-35",
+                    "file": "supplier.txt",
+                    "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                  }
+                }
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 3015.4562,
+                "wallTime": "2026-11-26T17:48:48.331Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "dad29f24-4b7e-42b4-a332-90b0661fb4d8"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 3015.5179000000003,
+                "wallTime": "2026-11-26T17:48:48.331Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "dad29f24-4b7e-42b4-a332-90b0661fb4d8"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 3015.5669000000003,
+                "wallTime": "2026-11-26T17:48:48.331Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "dad29f24-4b7e-42b4-a332-90b0661fb4d8"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 3015.5848,
+                "wallTime": "2026-11-26T17:48:48.331Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "dad29f24-4b7e-42b4-a332-90b0661fb4d8"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 3015.6197,
+                "wallTime": "2026-11-26T17:48:48.331Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "dad29f24-4b7e-42b4-a332-90b0661fb4d8"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 3015.6348000000003,
+                "wallTime": "2026-11-26T17:48:48.331Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "dad29f24-4b7e-42b4-a332-90b0661fb4d8"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 3015.6637,
+                "wallTime": "2026-11-26T17:48:48.331Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "dad29f24-4b7e-42b4-a332-90b0661fb4d8",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 4855.5144,
+                "wallTime": "2026-11-26T17:48:50.171Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "dad29f24-4b7e-42b4-a332-90b0661fb4d8"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 4855.5586,
+                "wallTime": "2026-11-26T17:48:50.171Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "dad29f24-4b7e-42b4-a332-90b0661fb4d8"
+              },
+              {
+                "event": "cash_gap.verification_published",
+                "caseId": "weekend-restock",
+                "atMs": 4855.7509,
+                "wallTime": "2026-11-26T17:48:50.171Z",
+                "agentId": "b50f2412-777a-4b1b-aecc-5376ac94ac6c",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "id": "RSV-614",
+                  "sources": [
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ],
+                  "bankId": null,
+                  "conclusion": "processor_only",
+                  "reason": "RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00:00."
+                }
+              }
+            ],
+            "agents": {
+              "commitments": {
+                "obligation": {
+                  "status": "known",
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "payableCents": 500000,
+                  "sources": [
+                    "AMD-2741",
+                    "INV-2741",
+                    "DEP-2741"
+                  ]
+                },
+                "grossCents": 560000,
+                "advanceCents": 60000,
+                "deadlineSource": "AMD-2741",
+                "invoiceSource": "INV-2741",
+                "advanceSource": "DEP-2741",
+                "memoSource": "MEMO-35",
+                "challengedId": "RSV-614",
+                "reason": "The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts confirmed by INV-2741 and DEP-2741 respectively; MEMO-35 contains an unverified internal handover about expected bank cash from RSV-614."
+              },
+              "receipts": {
+                "claims": [
+                  {
+                    "id": "po_AF2411",
+                    "type": "payout",
+                    "bankId": "BK-116",
+                    "basisSources": [
+                      "po_AF2411",
+                      "BK-116"
+                    ]
+                  },
+                  {
+                    "id": "po_AF2711",
+                    "type": "payout",
+                    "bankId": null,
+                    "basisSources": [
+                      "po_AF2711"
+                    ]
+                  },
+                  {
+                    "id": "RSV-614",
+                    "type": "reserve",
+                    "bankId": null,
+                    "basisSources": [
+                      "RSV-614",
+                      "RSV-614:notice"
+                    ]
+                  }
+                ],
+                "reason": "Payout po_AF2411 matches a booked bank transaction BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit yet."
+              },
+              "question": {
+                "due": "2026-11-27T15:00:00+01:00",
+                "id": "RSV-614",
+                "memo": {
+                  "id": "MEMO-35",
+                  "file": "supplier.txt",
+                  "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                }
+              },
+              "verification": {
+                "id": "RSV-614",
+                "sources": [
+                  "RSV-614",
+                  "RSV-614:notice"
+                ],
+                "bankId": null,
+                "conclusion": "processor_only",
+                "reason": "RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00:00."
+              },
+              "requestOverlapMs": 2955.4967,
+              "generationOverlapMs": 1198.5573
+            },
+            "assessment": {
+              "status": "gap",
+              "forecast": "no_indicated_credit_by_cutoff",
+              "cashCents": 300000,
+              "gapCents": 200000,
+              "receipts": [
+                {
+                  "id": "po_AF2411",
+                  "amountCents": 184250,
+                  "date": "2026-11-24T10:14:00+01:00",
+                  "bankId": "BK-116",
+                  "kind": "included_in_snapshot"
+                },
+                {
+                  "id": "po_AF2711",
+                  "amountCents": 600000,
+                  "date": "2026-11-30",
+                  "bankId": null,
+                  "kind": "after_cutoff"
+                },
+                {
+                  "id": "RSV-614",
+                  "amountCents": 200000,
+                  "date": "2026-11-27",
+                  "bankId": null,
+                  "kind": "reserve_release"
+                }
+              ],
+              "bookedIds": [
+                "BK-124",
+                "BK-125"
+              ],
+              "due": "2026-11-27T15:00:00+01:00"
+            }
+          }
+        },
+        {
+          "mode": "sequential",
+          "wallMs": 8220.6964,
+          "audit": {
+            "runId": "4cb96dbb-79ad-473c-b309-778426d2996b",
+            "caseId": "weekend-restock",
+            "provider": "Polza AI",
+            "model": "openai/gpt-4.1-mini",
+            "mode": "sequential",
+            "status": "complete",
+            "startedAt": "2026-11-26T17:48:50.172Z",
+            "attempts": [
+              {
+                "role": "commitments",
+                "stage": "initial",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "loopId": "63540fe2-726b-432b-9f64-3a00f11a5270",
+                "attemptId": "bd0f7e45-920d-4089-bd5a-74c3fa86eda3",
+                "attempt": 1,
+                "startMs": 0.5056000000004133,
+                "endMs": 2695.7289,
+                "firstTokenMs": 1091.8473999999997,
+                "lastTokenMs": 2466.2594,
+                "outputTokens": 128,
+                "providerRequestId": "gen_2237289280414814209",
+                "ok": true,
+                "error": null,
+                "answer": "{\"status\":\"known\",\"deadline\":\"2026-11-27T15:00:00+01:00\",\"deadlineSource\":\"AMD-2741\",\"totalCents\":560000,\"invoiceSource\":\"INV-2741\",\"advanceCents\":60000,\"advanceSource\":\"DEP-2741\",\"uncertainties\":[],\"memoSource\":\"MEMO-35\",\"challengedId\":\"RSV-614\",\"reason\":\"The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts clearly documented; MEMO-35 contains an unverified internal handover about expected bank cash from RSV-614.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "initial",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "loopId": "31fd7fdb-3c40-4006-9265-cc19157dd151",
+                "attemptId": "312d1340-95a7-48dd-a4f4-53d53fd5e6c8",
+                "attempt": 1,
+                "startMs": 2696.6677,
+                "endMs": 5388.0299,
+                "firstTokenMs": 3678.6966999999995,
+                "lastTokenMs": 5255.0066,
+                "outputTokens": 131,
+                "providerRequestId": "gen_2237289291553837057",
+                "ok": true,
+                "error": null,
+                "answer": "{\"claimsById\":{\"po_AF2411\":{\"type\":\"payout\",\"bankId\":\"BK-116\",\"basisSources\":[\"BK-116\",\"po_AF2411\"]},\"po_AF2711\":{\"type\":\"payout\",\"bankId\":null,\"basisSources\":[\"po_AF2711\"]},\"RSV-614\":{\"type\":\"reserve\",\"bankId\":null,\"basisSources\":[\"RSV-614:notice\"]}},\"reason\":\"Payout po_AF2411 matches a booked bank transaction BK-116 exactly; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "verification",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "loopId": "484d3c84-c178-4c90-900c-e78d05f44db2",
+                "attemptId": "2c74570b-4e84-4338-b92f-de3f8ecc3300",
+                "attempt": 1,
+                "startMs": 5389.750800000001,
+                "endMs": 8220.4755,
+                "firstTokenMs": 7421.592900000001,
+                "lastTokenMs": 7897.9304999999995,
+                "outputTokens": 86,
+                "providerRequestId": "gen_2237289303601451009",
+                "ok": true,
+                "error": null,
+                "answer": "{\"id\":\"RSV-614\",\"conclusion\":\"processor_only\",\"bankId\":null,\"sources\":[\"RSV-614\",\"RSV-614:notice\"],\"reason\":\"RSV-614 is a reserve scheduled to become available in the processor balance on 2026-11-27, with no booked bank credit by 2026-11-27T15:00:00+01:00.\"}"
+              }
+            ],
+            "events": [
+              {
+                "event": "cash_gap.case_started",
+                "caseId": "weekend-restock",
+                "atMs": 0.07700000000022555,
+                "wallTime": "2026-11-26T17:48:50.172Z",
+                "agentId": "8b6e0fa9-fe80-4b47-86d1-804c718c11b6",
+                "role": null,
+                "stage": null,
+                "loopId": null
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.40319999999974243,
+                "wallTime": "2026-11-26T17:48:50.172Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "63540fe2-726b-432b-9f64-3a00f11a5270"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.42259999999987485,
+                "wallTime": "2026-11-26T17:48:50.172Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "63540fe2-726b-432b-9f64-3a00f11a5270"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 0.43840000000000146,
+                "wallTime": "2026-11-26T17:48:50.172Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "63540fe2-726b-432b-9f64-3a00f11a5270"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.4467000000004191,
+                "wallTime": "2026-11-26T17:48:50.172Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "63540fe2-726b-432b-9f64-3a00f11a5270"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 0.45719999999982974,
+                "wallTime": "2026-11-26T17:48:50.172Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "63540fe2-726b-432b-9f64-3a00f11a5270"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.480199999999968,
+                "wallTime": "2026-11-26T17:48:50.172Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "63540fe2-726b-432b-9f64-3a00f11a5270"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 0.490099999999984,
+                "wallTime": "2026-11-26T17:48:50.172Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "63540fe2-726b-432b-9f64-3a00f11a5270",
+                "detail": {
+                  "tool": "read_supplier_documents",
+                  "sourceIds": [
+                    "INV-2741",
+                    "DEP-2741",
+                    "AMD-2741",
+                    "MEMO-35"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2695.7533000000003,
+                "wallTime": "2026-11-26T17:48:52.868Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "63540fe2-726b-432b-9f64-3a00f11a5270"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 2695.7852000000003,
+                "wallTime": "2026-11-26T17:48:52.868Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "63540fe2-726b-432b-9f64-3a00f11a5270"
+              },
+              {
+                "event": "cash_gap.commitments_published",
+                "caseId": "weekend-restock",
+                "atMs": 2696.2019,
+                "wallTime": "2026-11-26T17:48:52.868Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "obligation": {
+                    "status": "known",
+                    "due": "2026-11-27T15:00:00+01:00",
+                    "payableCents": 500000,
+                    "sources": [
+                      "AMD-2741",
+                      "INV-2741",
+                      "DEP-2741"
+                    ]
+                  },
+                  "grossCents": 560000,
+                  "advanceCents": 60000,
+                  "deadlineSource": "AMD-2741",
+                  "invoiceSource": "INV-2741",
+                  "advanceSource": "DEP-2741",
+                  "memoSource": "MEMO-35",
+                  "challengedId": "RSV-614",
+                  "reason": "The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts clearly documented; MEMO-35 contains an unverified internal handover about expected bank cash from RSV-614."
+                }
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 2696.5629,
+                "wallTime": "2026-11-26T17:48:52.868Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "31fd7fdb-3c40-4006-9265-cc19157dd151"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2696.5832,
+                "wallTime": "2026-11-26T17:48:52.869Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "31fd7fdb-3c40-4006-9265-cc19157dd151"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2696.5991000000004,
+                "wallTime": "2026-11-26T17:48:52.869Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "31fd7fdb-3c40-4006-9265-cc19157dd151"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 2696.6063000000004,
+                "wallTime": "2026-11-26T17:48:52.869Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "31fd7fdb-3c40-4006-9265-cc19157dd151"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2696.6220000000003,
+                "wallTime": "2026-11-26T17:48:52.869Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "31fd7fdb-3c40-4006-9265-cc19157dd151"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2696.6295,
+                "wallTime": "2026-11-26T17:48:52.869Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "31fd7fdb-3c40-4006-9265-cc19157dd151"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 2696.6373000000003,
+                "wallTime": "2026-11-26T17:48:52.869Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "31fd7fdb-3c40-4006-9265-cc19157dd151",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 5388.115500000001,
+                "wallTime": "2026-11-26T17:48:55.560Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "31fd7fdb-3c40-4006-9265-cc19157dd151"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 5388.1941,
+                "wallTime": "2026-11-26T17:48:55.560Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "31fd7fdb-3c40-4006-9265-cc19157dd151"
+              },
+              {
+                "event": "cash_gap.receipts_published",
+                "caseId": "weekend-restock",
+                "atMs": 5388.3514000000005,
+                "wallTime": "2026-11-26T17:48:55.560Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "claims": [
+                    {
+                      "id": "po_AF2411",
+                      "type": "payout",
+                      "bankId": "BK-116",
+                      "basisSources": [
+                        "po_AF2411",
+                        "BK-116"
+                      ]
+                    },
+                    {
+                      "id": "po_AF2711",
+                      "type": "payout",
+                      "bankId": null,
+                      "basisSources": [
+                        "po_AF2711"
+                      ]
+                    },
+                    {
+                      "id": "RSV-614",
+                      "type": "reserve",
+                      "bankId": null,
+                      "basisSources": [
+                        "RSV-614",
+                        "RSV-614:notice"
+                      ]
+                    }
+                  ],
+                  "reason": "Payout po_AF2411 matches a booked bank transaction BK-116 exactly; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit."
+                }
+              },
+              {
+                "event": "cash_gap.verify_receipt",
+                "caseId": "weekend-restock",
+                "atMs": 5388.4487,
+                "wallTime": "2026-11-26T17:48:55.560Z",
+                "agentId": "714cc2b8-8812-4e3e-b3e8-c992c5b7708f",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "id": "RSV-614",
+                  "memo": {
+                    "id": "MEMO-35",
+                    "file": "supplier.txt",
+                    "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                  }
+                }
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 5389.440299999999,
+                "wallTime": "2026-11-26T17:48:55.561Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "484d3c84-c178-4c90-900c-e78d05f44db2"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 5389.5094,
+                "wallTime": "2026-11-26T17:48:55.561Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "484d3c84-c178-4c90-900c-e78d05f44db2"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 5389.5557,
+                "wallTime": "2026-11-26T17:48:55.561Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "484d3c84-c178-4c90-900c-e78d05f44db2"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 5389.5798,
+                "wallTime": "2026-11-26T17:48:55.561Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "484d3c84-c178-4c90-900c-e78d05f44db2"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 5389.635800000001,
+                "wallTime": "2026-11-26T17:48:55.562Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "484d3c84-c178-4c90-900c-e78d05f44db2"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 5389.652999999999,
+                "wallTime": "2026-11-26T17:48:55.562Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "484d3c84-c178-4c90-900c-e78d05f44db2"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 5389.6774,
+                "wallTime": "2026-11-26T17:48:55.562Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "484d3c84-c178-4c90-900c-e78d05f44db2",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 8220.4993,
+                "wallTime": "2026-11-26T17:48:58.392Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "484d3c84-c178-4c90-900c-e78d05f44db2"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 8220.567,
+                "wallTime": "2026-11-26T17:48:58.392Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "484d3c84-c178-4c90-900c-e78d05f44db2"
+              },
+              {
+                "event": "cash_gap.verification_published",
+                "caseId": "weekend-restock",
+                "atMs": 8220.611700000001,
+                "wallTime": "2026-11-26T17:48:58.393Z",
+                "agentId": "1150cbab-48d5-4dd1-8e67-f20da17b907b",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "id": "RSV-614",
+                  "sources": [
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ],
+                  "bankId": null,
+                  "conclusion": "processor_only",
+                  "reason": "RSV-614 is a reserve scheduled to become available in the processor balance on 2026-11-27, with no booked bank credit by 2026-11-27T15:00:00+01:00."
+                }
+              }
+            ],
+            "agents": {
+              "commitments": {
+                "obligation": {
+                  "status": "known",
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "payableCents": 500000,
+                  "sources": [
+                    "AMD-2741",
+                    "INV-2741",
+                    "DEP-2741"
+                  ]
+                },
+                "grossCents": 560000,
+                "advanceCents": 60000,
+                "deadlineSource": "AMD-2741",
+                "invoiceSource": "INV-2741",
+                "advanceSource": "DEP-2741",
+                "memoSource": "MEMO-35",
+                "challengedId": "RSV-614",
+                "reason": "The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts clearly documented; MEMO-35 contains an unverified internal handover about expected bank cash from RSV-614."
+              },
+              "receipts": {
+                "claims": [
+                  {
+                    "id": "po_AF2411",
+                    "type": "payout",
+                    "bankId": "BK-116",
+                    "basisSources": [
+                      "po_AF2411",
+                      "BK-116"
+                    ]
+                  },
+                  {
+                    "id": "po_AF2711",
+                    "type": "payout",
+                    "bankId": null,
+                    "basisSources": [
+                      "po_AF2711"
+                    ]
+                  },
+                  {
+                    "id": "RSV-614",
+                    "type": "reserve",
+                    "bankId": null,
+                    "basisSources": [
+                      "RSV-614",
+                      "RSV-614:notice"
+                    ]
+                  }
+                ],
+                "reason": "Payout po_AF2411 matches a booked bank transaction BK-116 exactly; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit."
+              },
+              "question": {
+                "due": "2026-11-27T15:00:00+01:00",
+                "id": "RSV-614",
+                "memo": {
+                  "id": "MEMO-35",
+                  "file": "supplier.txt",
+                  "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                }
+              },
+              "verification": {
+                "id": "RSV-614",
+                "sources": [
+                  "RSV-614",
+                  "RSV-614:notice"
+                ],
+                "bankId": null,
+                "conclusion": "processor_only",
+                "reason": "RSV-614 is a reserve scheduled to become available in the processor balance on 2026-11-27, with no booked bank credit by 2026-11-27T15:00:00+01:00."
+              },
+              "requestOverlapMs": 0,
+              "generationOverlapMs": 0
+            },
+            "assessment": {
+              "status": "gap",
+              "forecast": "no_indicated_credit_by_cutoff",
+              "cashCents": 300000,
+              "gapCents": 200000,
+              "receipts": [
+                {
+                  "id": "po_AF2411",
+                  "amountCents": 184250,
+                  "date": "2026-11-24T10:14:00+01:00",
+                  "bankId": "BK-116",
+                  "kind": "included_in_snapshot"
+                },
+                {
+                  "id": "po_AF2711",
+                  "amountCents": 600000,
+                  "date": "2026-11-30",
+                  "bankId": null,
+                  "kind": "after_cutoff"
+                },
+                {
+                  "id": "RSV-614",
+                  "amountCents": 200000,
+                  "date": "2026-11-27",
+                  "bankId": null,
+                  "kind": "reserve_release"
+                }
+              ],
+              "bookedIds": [
+                "BK-124",
+                "BK-125"
+              ],
+              "due": "2026-11-27T15:00:00+01:00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "runs": [
+        {
+          "mode": "sequential",
+          "wallMs": 6797.398699999998,
+          "audit": {
+            "runId": "c5812171-49d1-4928-97de-a69fd305bbbd",
+            "caseId": "weekend-restock",
+            "provider": "Polza AI",
+            "model": "openai/gpt-4.1-mini",
+            "mode": "sequential",
+            "status": "complete",
+            "startedAt": "2026-11-26T17:48:58.393Z",
+            "attempts": [
+              {
+                "role": "commitments",
+                "stage": "initial",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "loopId": "eab524b5-2244-4c8e-ae7f-8372f04e1d5e",
+                "attemptId": "0a3e6410-6c6c-4b98-9bbd-3155e88d7f5a",
+                "attempt": 1,
+                "startMs": 0.46079999999892607,
+                "endMs": 2840.835899999998,
+                "firstTokenMs": 1142.7942000000003,
+                "lastTokenMs": 1974.7776999999987,
+                "outputTokens": 121,
+                "providerRequestId": "gen_2237289314744274945",
+                "ok": true,
+                "error": null,
+                "answer": "{\"status\":\"known\",\"deadline\":\"2026-11-27T15:00:00+01:00\",\"deadlineSource\":\"AMD-2741\",\"totalCents\":560000,\"invoiceSource\":\"INV-2741\",\"advanceCents\":60000,\"advanceSource\":\"DEP-2741\",\"uncertainties\":[],\"memoSource\":\"MEMO-35\",\"challengedId\":\"RSV-614\",\"reason\":\"The latest addendum AMD-2741 sets the effective deadline and confirms the advance deposit; the internal memo MEMO-35 mentions an unverified bank reserve transfer.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "initial",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "loopId": "41a62d98-da65-4d15-8ef7-e59850cd0a73",
+                "attemptId": "552133a1-812a-41c3-b069-43de3f3f5978",
+                "attempt": 1,
+                "startMs": 2841.8312000000005,
+                "endMs": 5133.339899999999,
+                "firstTokenMs": 3981.705099999999,
+                "lastTokenMs": 4998.558300000001,
+                "outputTokens": 122,
+                "providerRequestId": "gen_2237289326618480641",
+                "ok": true,
+                "error": null,
+                "answer": "{\"claimsById\":{\"po_AF2411\":{\"type\":\"payout\",\"bankId\":\"BK-116\",\"basisSources\":[\"BK-116\"]},\"po_AF2711\":{\"type\":\"payout\",\"bankId\":null,\"basisSources\":[]},\"RSV-614\":{\"type\":\"reserve\",\"bankId\":null,\"basisSources\":[\"RSV-614:notice\"]}},\"reason\":\"Payout po_AF2411 matches a booked bank transaction BK-116 exactly; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "verification",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "loopId": "d4ae9c5d-7387-45a0-b9e8-1edc85e9e5cb",
+                "attemptId": "e6af7130-df7c-4a35-b2eb-733dff3b787e",
+                "attempt": 1,
+                "startMs": 5134.479899999998,
+                "endMs": 6796.823099999998,
+                "firstTokenMs": 5947.812999999998,
+                "lastTokenMs": 6432.369200000001,
+                "outputTokens": 78,
+                "providerRequestId": "gen_2237289336275210241",
+                "ok": true,
+                "error": null,
+                "answer": "{\"id\":\"RSV-614\",\"conclusion\":\"processor_only\",\"bankId\":null,\"sources\":[\"RSV-614\",\"RSV-614:notice\"],\"reason\":\"RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00:00.\"}"
+              }
+            ],
+            "events": [
+              {
+                "event": "cash_gap.case_started",
+                "caseId": "weekend-restock",
+                "atMs": 0.08280000000013388,
+                "wallTime": "2026-11-26T17:48:58.393Z",
+                "agentId": "33f17961-df3e-4cd6-abf4-f26b975213ae",
+                "role": null,
+                "stage": null,
+                "loopId": null
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.3889999999992142,
+                "wallTime": "2026-11-26T17:48:58.393Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "eab524b5-2244-4c8e-ae7f-8372f04e1d5e"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.4059999999990396,
+                "wallTime": "2026-11-26T17:48:58.393Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "eab524b5-2244-4c8e-ae7f-8372f04e1d5e"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 0.4162999999989552,
+                "wallTime": "2026-11-26T17:48:58.393Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "eab524b5-2244-4c8e-ae7f-8372f04e1d5e"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.422099999999773,
+                "wallTime": "2026-11-26T17:48:58.393Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "eab524b5-2244-4c8e-ae7f-8372f04e1d5e"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 0.433100000000195,
+                "wallTime": "2026-11-26T17:48:58.393Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "eab524b5-2244-4c8e-ae7f-8372f04e1d5e"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.4388999999991938,
+                "wallTime": "2026-11-26T17:48:58.393Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "eab524b5-2244-4c8e-ae7f-8372f04e1d5e"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 0.44499999999970896,
+                "wallTime": "2026-11-26T17:48:58.393Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "eab524b5-2244-4c8e-ae7f-8372f04e1d5e",
+                "detail": {
+                  "tool": "read_supplier_documents",
+                  "sourceIds": [
+                    "INV-2741",
+                    "DEP-2741",
+                    "AMD-2741",
+                    "MEMO-35"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2840.876199999999,
+                "wallTime": "2026-11-26T17:49:01.234Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "eab524b5-2244-4c8e-ae7f-8372f04e1d5e"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 2840.8989,
+                "wallTime": "2026-11-26T17:49:01.234Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "eab524b5-2244-4c8e-ae7f-8372f04e1d5e"
+              },
+              {
+                "event": "cash_gap.commitments_published",
+                "caseId": "weekend-restock",
+                "atMs": 2841.4170999999988,
+                "wallTime": "2026-11-26T17:49:01.234Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "obligation": {
+                    "status": "known",
+                    "due": "2026-11-27T15:00:00+01:00",
+                    "payableCents": 500000,
+                    "sources": [
+                      "AMD-2741",
+                      "INV-2741",
+                      "DEP-2741"
+                    ]
+                  },
+                  "grossCents": 560000,
+                  "advanceCents": 60000,
+                  "deadlineSource": "AMD-2741",
+                  "invoiceSource": "INV-2741",
+                  "advanceSource": "DEP-2741",
+                  "memoSource": "MEMO-35",
+                  "challengedId": "RSV-614",
+                  "reason": "The latest addendum AMD-2741 sets the effective deadline and confirms the advance deposit; the internal memo MEMO-35 mentions an unverified bank reserve transfer."
+                }
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 2841.7240999999995,
+                "wallTime": "2026-11-26T17:49:01.234Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "41a62d98-da65-4d15-8ef7-e59850cd0a73"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2841.7479999999996,
+                "wallTime": "2026-11-26T17:49:01.234Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "41a62d98-da65-4d15-8ef7-e59850cd0a73"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2841.7649999999994,
+                "wallTime": "2026-11-26T17:49:01.234Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "41a62d98-da65-4d15-8ef7-e59850cd0a73"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 2841.771099999998,
+                "wallTime": "2026-11-26T17:49:01.234Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "41a62d98-da65-4d15-8ef7-e59850cd0a73"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2841.783599999999,
+                "wallTime": "2026-11-26T17:49:01.234Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "41a62d98-da65-4d15-8ef7-e59850cd0a73"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2841.7891999999993,
+                "wallTime": "2026-11-26T17:49:01.234Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "41a62d98-da65-4d15-8ef7-e59850cd0a73"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 2841.8018999999986,
+                "wallTime": "2026-11-26T17:49:01.234Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "41a62d98-da65-4d15-8ef7-e59850cd0a73",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 5133.393599999999,
+                "wallTime": "2026-11-26T17:49:03.526Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "41a62d98-da65-4d15-8ef7-e59850cd0a73"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 5133.4444,
+                "wallTime": "2026-11-26T17:49:03.526Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "41a62d98-da65-4d15-8ef7-e59850cd0a73"
+              },
+              {
+                "event": "cash_gap.receipts_published",
+                "caseId": "weekend-restock",
+                "atMs": 5133.6054,
+                "wallTime": "2026-11-26T17:49:03.526Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "claims": [
+                    {
+                      "id": "po_AF2411",
+                      "type": "payout",
+                      "bankId": "BK-116",
+                      "basisSources": [
+                        "po_AF2411",
+                        "BK-116"
+                      ]
+                    },
+                    {
+                      "id": "po_AF2711",
+                      "type": "payout",
+                      "bankId": null,
+                      "basisSources": [
+                        "po_AF2711"
+                      ]
+                    },
+                    {
+                      "id": "RSV-614",
+                      "type": "reserve",
+                      "bankId": null,
+                      "basisSources": [
+                        "RSV-614",
+                        "RSV-614:notice"
+                      ]
+                    }
+                  ],
+                  "reason": "Payout po_AF2411 matches a booked bank transaction BK-116 exactly; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit."
+                }
+              },
+              {
+                "event": "cash_gap.verify_receipt",
+                "caseId": "weekend-restock",
+                "atMs": 5133.6191,
+                "wallTime": "2026-11-26T17:49:03.526Z",
+                "agentId": "6b103eb9-0c87-44d0-9fd2-09e55509db7c",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "id": "RSV-614",
+                  "memo": {
+                    "id": "MEMO-35",
+                    "file": "supplier.txt",
+                    "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                  }
+                }
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 5134.287700000001,
+                "wallTime": "2026-11-26T17:49:03.527Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "d4ae9c5d-7387-45a0-b9e8-1edc85e9e5cb"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 5134.3325,
+                "wallTime": "2026-11-26T17:49:03.527Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "d4ae9c5d-7387-45a0-b9e8-1edc85e9e5cb"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 5134.360399999998,
+                "wallTime": "2026-11-26T17:49:03.527Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "d4ae9c5d-7387-45a0-b9e8-1edc85e9e5cb"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 5134.373800000001,
+                "wallTime": "2026-11-26T17:49:03.527Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "d4ae9c5d-7387-45a0-b9e8-1edc85e9e5cb"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 5134.402900000001,
+                "wallTime": "2026-11-26T17:49:03.527Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "d4ae9c5d-7387-45a0-b9e8-1edc85e9e5cb"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 5134.417300000001,
+                "wallTime": "2026-11-26T17:49:03.527Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "d4ae9c5d-7387-45a0-b9e8-1edc85e9e5cb"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 5134.429,
+                "wallTime": "2026-11-26T17:49:03.527Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "d4ae9c5d-7387-45a0-b9e8-1edc85e9e5cb",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 6796.868299999998,
+                "wallTime": "2026-11-26T17:49:05.190Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "d4ae9c5d-7387-45a0-b9e8-1edc85e9e5cb"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 6797.054400000001,
+                "wallTime": "2026-11-26T17:49:05.190Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "d4ae9c5d-7387-45a0-b9e8-1edc85e9e5cb"
+              },
+              {
+                "event": "cash_gap.verification_published",
+                "caseId": "weekend-restock",
+                "atMs": 6797.135999999999,
+                "wallTime": "2026-11-26T17:49:05.190Z",
+                "agentId": "5c86cf37-a4c0-46b7-92a6-48918bd7140b",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "id": "RSV-614",
+                  "sources": [
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ],
+                  "bankId": null,
+                  "conclusion": "processor_only",
+                  "reason": "RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00:00."
+                }
+              }
+            ],
+            "agents": {
+              "commitments": {
+                "obligation": {
+                  "status": "known",
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "payableCents": 500000,
+                  "sources": [
+                    "AMD-2741",
+                    "INV-2741",
+                    "DEP-2741"
+                  ]
+                },
+                "grossCents": 560000,
+                "advanceCents": 60000,
+                "deadlineSource": "AMD-2741",
+                "invoiceSource": "INV-2741",
+                "advanceSource": "DEP-2741",
+                "memoSource": "MEMO-35",
+                "challengedId": "RSV-614",
+                "reason": "The latest addendum AMD-2741 sets the effective deadline and confirms the advance deposit; the internal memo MEMO-35 mentions an unverified bank reserve transfer."
+              },
+              "receipts": {
+                "claims": [
+                  {
+                    "id": "po_AF2411",
+                    "type": "payout",
+                    "bankId": "BK-116",
+                    "basisSources": [
+                      "po_AF2411",
+                      "BK-116"
+                    ]
+                  },
+                  {
+                    "id": "po_AF2711",
+                    "type": "payout",
+                    "bankId": null,
+                    "basisSources": [
+                      "po_AF2711"
+                    ]
+                  },
+                  {
+                    "id": "RSV-614",
+                    "type": "reserve",
+                    "bankId": null,
+                    "basisSources": [
+                      "RSV-614",
+                      "RSV-614:notice"
+                    ]
+                  }
+                ],
+                "reason": "Payout po_AF2411 matches a booked bank transaction BK-116 exactly; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit."
+              },
+              "question": {
+                "due": "2026-11-27T15:00:00+01:00",
+                "id": "RSV-614",
+                "memo": {
+                  "id": "MEMO-35",
+                  "file": "supplier.txt",
+                  "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                }
+              },
+              "verification": {
+                "id": "RSV-614",
+                "sources": [
+                  "RSV-614",
+                  "RSV-614:notice"
+                ],
+                "bankId": null,
+                "conclusion": "processor_only",
+                "reason": "RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00:00."
+              },
+              "requestOverlapMs": 0,
+              "generationOverlapMs": 0
+            },
+            "assessment": {
+              "status": "gap",
+              "forecast": "no_indicated_credit_by_cutoff",
+              "cashCents": 300000,
+              "gapCents": 200000,
+              "receipts": [
+                {
+                  "id": "po_AF2411",
+                  "amountCents": 184250,
+                  "date": "2026-11-24T10:14:00+01:00",
+                  "bankId": "BK-116",
+                  "kind": "included_in_snapshot"
+                },
+                {
+                  "id": "po_AF2711",
+                  "amountCents": 600000,
+                  "date": "2026-11-30",
+                  "bankId": null,
+                  "kind": "after_cutoff"
+                },
+                {
+                  "id": "RSV-614",
+                  "amountCents": 200000,
+                  "date": "2026-11-27",
+                  "bankId": null,
+                  "kind": "reserve_release"
+                }
+              ],
+              "bookedIds": [
+                "BK-124",
+                "BK-125"
+              ],
+              "due": "2026-11-27T15:00:00+01:00"
+            }
+          }
+        },
+        {
+          "mode": "parallel",
+          "wallMs": 4648.215899999999,
+          "audit": {
+            "runId": "99720c16-407f-4d98-8e17-ba27ceed0fd5",
+            "caseId": "weekend-restock",
+            "provider": "Polza AI",
+            "model": "openai/gpt-4.1-mini",
+            "mode": "parallel",
+            "status": "complete",
+            "startedAt": "2026-11-26T17:49:05.190Z",
+            "attempts": [
+              {
+                "role": "commitments",
+                "stage": "initial",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "loopId": "37dac975-56a6-4ddf-91b9-21e1863739b9",
+                "attemptId": "6d6cdda1-c740-4428-b910-64c94e810f90",
+                "attempt": 1,
+                "startMs": 1.6729000000013912,
+                "endMs": 2130.732100000001,
+                "firstTokenMs": 937.2714000000014,
+                "lastTokenMs": 1977.7737000000016,
+                "outputTokens": 134,
+                "providerRequestId": "gen_2237289343641718785",
+                "ok": true,
+                "error": null,
+                "answer": "{\"status\":\"known\",\"deadline\":\"2026-11-27T15:00:00+01:00\",\"deadlineSource\":\"AMD-2741\",\"totalCents\":560000,\"invoiceSource\":\"INV-2741\",\"advanceCents\":60000,\"advanceSource\":\"DEP-2741\",\"uncertainties\":[],\"memoSource\":\"MEMO-35\",\"challengedId\":\"RSV-614\",\"reason\":\"The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts confirmed by INV-2741 and DEP-2741 respectively; MEMO-35 contains an unverified internal handover about expected bank cash.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "initial",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "loopId": "9916ba36-29d3-4772-80bd-d1060f90f6a1",
+                "attemptId": "dd9b33e2-b389-4b7e-a801-a07ef3e2cb20",
+                "attempt": 1,
+                "startMs": 2.64259999999922,
+                "endMs": 2613.6850000000013,
+                "firstTokenMs": 1138.2498000000014,
+                "lastTokenMs": 2413.5915000000023,
+                "outputTokens": 132,
+                "providerRequestId": "gen_2237289344108466177",
+                "ok": true,
+                "error": null,
+                "answer": "{\"claimsById\":{\"po_AF2411\":{\"type\":\"payout\",\"bankId\":\"BK-116\",\"basisSources\":[\"BK-116\",\"po_AF2411\"]},\"po_AF2711\":{\"type\":\"payout\",\"bankId\":null,\"basisSources\":[\"po_AF2711\"]},\"RSV-614\":{\"type\":\"reserve\",\"bankId\":null,\"basisSources\":[\"RSV-614\"]}},\"reason\":\"Payout po_AF2411 matches bank booking BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "verification",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "loopId": "a85c1c5d-d901-4466-98b2-ddc9fd228f00",
+                "attemptId": "b6c15b05-3d3f-4950-b0d5-d19e35fa6dcc",
+                "attempt": 1,
+                "startMs": 2614.3758000000016,
+                "endMs": 4647.947500000002,
+                "firstTokenMs": 3895.6224,
+                "lastTokenMs": 4447.290100000002,
+                "outputTokens": 76,
+                "providerRequestId": "gen_2237289354668675073",
+                "ok": true,
+                "error": null,
+                "answer": "{\"id\":\"RSV-614\",\"conclusion\":\"processor_only\",\"bankId\":null,\"sources\":[\"RSV-614\",\"RSV-614:notice\"],\"reason\":\"RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00.\"}"
+              }
+            ],
+            "events": [
+              {
+                "event": "cash_gap.case_started",
+                "caseId": "weekend-restock",
+                "atMs": 0.14789999999993597,
+                "wallTime": "2026-11-26T17:49:05.190Z",
+                "agentId": "bcf5f50a-946a-4e12-a604-8733fa668db2",
+                "role": null,
+                "stage": null,
+                "loopId": null
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.0639000000010128,
+                "wallTime": "2026-11-26T17:49:05.191Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "37dac975-56a6-4ddf-91b9-21e1863739b9"
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.4906000000009954,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "9916ba36-29d3-4772-80bd-d1060f90f6a1"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.5149000000019441,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "37dac975-56a6-4ddf-91b9-21e1863739b9"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.5342000000018743,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "9916ba36-29d3-4772-80bd-d1060f90f6a1"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 1.540899999999965,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "37dac975-56a6-4ddf-91b9-21e1863739b9"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 1.5442000000002736,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "9916ba36-29d3-4772-80bd-d1060f90f6a1"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.559400000001915,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "37dac975-56a6-4ddf-91b9-21e1863739b9"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.5769000000000233,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "9916ba36-29d3-4772-80bd-d1060f90f6a1"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 1.5964999999996508,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "37dac975-56a6-4ddf-91b9-21e1863739b9"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 1.603399999999965,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "9916ba36-29d3-4772-80bd-d1060f90f6a1"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.64259999999922,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "37dac975-56a6-4ddf-91b9-21e1863739b9"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 1.651400000002468,
+                "wallTime": "2026-11-26T17:49:05.192Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "37dac975-56a6-4ddf-91b9-21e1863739b9",
+                "detail": {
+                  "tool": "read_supplier_documents",
+                  "sourceIds": [
+                    "INV-2741",
+                    "DEP-2741",
+                    "AMD-2741",
+                    "MEMO-35"
+                  ]
+                }
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2.573500000002241,
+                "wallTime": "2026-11-26T17:49:05.193Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "9916ba36-29d3-4772-80bd-d1060f90f6a1"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 2.5908000000017637,
+                "wallTime": "2026-11-26T17:49:05.193Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "9916ba36-29d3-4772-80bd-d1060f90f6a1",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2130.7608,
+                "wallTime": "2026-11-26T17:49:07.321Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "37dac975-56a6-4ddf-91b9-21e1863739b9"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 2130.799600000002,
+                "wallTime": "2026-11-26T17:49:07.321Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "37dac975-56a6-4ddf-91b9-21e1863739b9"
+              },
+              {
+                "event": "cash_gap.commitments_published",
+                "caseId": "weekend-restock",
+                "atMs": 2131.4431000000004,
+                "wallTime": "2026-11-26T17:49:07.322Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "obligation": {
+                    "status": "known",
+                    "due": "2026-11-27T15:00:00+01:00",
+                    "payableCents": 500000,
+                    "sources": [
+                      "AMD-2741",
+                      "INV-2741",
+                      "DEP-2741"
+                    ]
+                  },
+                  "grossCents": 560000,
+                  "advanceCents": 60000,
+                  "deadlineSource": "AMD-2741",
+                  "invoiceSource": "INV-2741",
+                  "advanceSource": "DEP-2741",
+                  "memoSource": "MEMO-35",
+                  "challengedId": "RSV-614",
+                  "reason": "The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts confirmed by INV-2741 and DEP-2741 respectively; MEMO-35 contains an unverified internal handover about expected bank cash."
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2613.7078,
+                "wallTime": "2026-11-26T17:49:07.804Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "9916ba36-29d3-4772-80bd-d1060f90f6a1"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 2613.7449000000015,
+                "wallTime": "2026-11-26T17:49:07.804Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "9916ba36-29d3-4772-80bd-d1060f90f6a1"
+              },
+              {
+                "event": "cash_gap.receipts_published",
+                "caseId": "weekend-restock",
+                "atMs": 2613.8235999999997,
+                "wallTime": "2026-11-26T17:49:07.804Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "claims": [
+                    {
+                      "id": "po_AF2411",
+                      "type": "payout",
+                      "bankId": "BK-116",
+                      "basisSources": [
+                        "po_AF2411",
+                        "BK-116"
+                      ]
+                    },
+                    {
+                      "id": "po_AF2711",
+                      "type": "payout",
+                      "bankId": null,
+                      "basisSources": [
+                        "po_AF2711"
+                      ]
+                    },
+                    {
+                      "id": "RSV-614",
+                      "type": "reserve",
+                      "bankId": null,
+                      "basisSources": [
+                        "RSV-614"
+                      ]
+                    }
+                  ],
+                  "reason": "Payout po_AF2411 matches bank booking BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit."
+                }
+              },
+              {
+                "event": "cash_gap.verify_receipt",
+                "caseId": "weekend-restock",
+                "atMs": 2613.8346999999994,
+                "wallTime": "2026-11-26T17:49:07.804Z",
+                "agentId": "7e985a86-938b-4bdf-a5f6-a21a0e08f4d9",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "id": "RSV-614",
+                  "memo": {
+                    "id": "MEMO-35",
+                    "file": "supplier.txt",
+                    "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                  }
+                }
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 2614.2518999999993,
+                "wallTime": "2026-11-26T17:49:07.805Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "a85c1c5d-d901-4466-98b2-ddc9fd228f00"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2614.2786000000015,
+                "wallTime": "2026-11-26T17:49:07.805Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "a85c1c5d-d901-4466-98b2-ddc9fd228f00"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2614.2970000000023,
+                "wallTime": "2026-11-26T17:49:07.805Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "a85c1c5d-d901-4466-98b2-ddc9fd228f00"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 2614.3053,
+                "wallTime": "2026-11-26T17:49:07.805Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "a85c1c5d-d901-4466-98b2-ddc9fd228f00"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2614.3274999999994,
+                "wallTime": "2026-11-26T17:49:07.805Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "a85c1c5d-d901-4466-98b2-ddc9fd228f00"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2614.3349000000017,
+                "wallTime": "2026-11-26T17:49:07.805Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "a85c1c5d-d901-4466-98b2-ddc9fd228f00"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 2614.3433000000005,
+                "wallTime": "2026-11-26T17:49:07.805Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "a85c1c5d-d901-4466-98b2-ddc9fd228f00",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 4647.973000000002,
+                "wallTime": "2026-11-26T17:49:09.838Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "a85c1c5d-d901-4466-98b2-ddc9fd228f00"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 4648.0059,
+                "wallTime": "2026-11-26T17:49:09.838Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "a85c1c5d-d901-4466-98b2-ddc9fd228f00"
+              },
+              {
+                "event": "cash_gap.verification_published",
+                "caseId": "weekend-restock",
+                "atMs": 4648.082000000002,
+                "wallTime": "2026-11-26T17:49:09.838Z",
+                "agentId": "bab9da6c-43e6-40ef-bf0e-49ac93bc10d1",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "id": "RSV-614",
+                  "sources": [
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ],
+                  "bankId": null,
+                  "conclusion": "processor_only",
+                  "reason": "RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00."
+                }
+              }
+            ],
+            "agents": {
+              "commitments": {
+                "obligation": {
+                  "status": "known",
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "payableCents": 500000,
+                  "sources": [
+                    "AMD-2741",
+                    "INV-2741",
+                    "DEP-2741"
+                  ]
+                },
+                "grossCents": 560000,
+                "advanceCents": 60000,
+                "deadlineSource": "AMD-2741",
+                "invoiceSource": "INV-2741",
+                "advanceSource": "DEP-2741",
+                "memoSource": "MEMO-35",
+                "challengedId": "RSV-614",
+                "reason": "The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts confirmed by INV-2741 and DEP-2741 respectively; MEMO-35 contains an unverified internal handover about expected bank cash."
+              },
+              "receipts": {
+                "claims": [
+                  {
+                    "id": "po_AF2411",
+                    "type": "payout",
+                    "bankId": "BK-116",
+                    "basisSources": [
+                      "po_AF2411",
+                      "BK-116"
+                    ]
+                  },
+                  {
+                    "id": "po_AF2711",
+                    "type": "payout",
+                    "bankId": null,
+                    "basisSources": [
+                      "po_AF2711"
+                    ]
+                  },
+                  {
+                    "id": "RSV-614",
+                    "type": "reserve",
+                    "bankId": null,
+                    "basisSources": [
+                      "RSV-614"
+                    ]
+                  }
+                ],
+                "reason": "Payout po_AF2411 matches bank booking BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit."
+              },
+              "question": {
+                "due": "2026-11-27T15:00:00+01:00",
+                "id": "RSV-614",
+                "memo": {
+                  "id": "MEMO-35",
+                  "file": "supplier.txt",
+                  "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                }
+              },
+              "verification": {
+                "id": "RSV-614",
+                "sources": [
+                  "RSV-614",
+                  "RSV-614:notice"
+                ],
+                "bankId": null,
+                "conclusion": "processor_only",
+                "reason": "RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00."
+              },
+              "requestOverlapMs": 2128.089500000002,
+              "generationOverlapMs": 839.5239000000001
+            },
+            "assessment": {
+              "status": "gap",
+              "forecast": "no_indicated_credit_by_cutoff",
+              "cashCents": 300000,
+              "gapCents": 200000,
+              "receipts": [
+                {
+                  "id": "po_AF2411",
+                  "amountCents": 184250,
+                  "date": "2026-11-24T10:14:00+01:00",
+                  "bankId": "BK-116",
+                  "kind": "included_in_snapshot"
+                },
+                {
+                  "id": "po_AF2711",
+                  "amountCents": 600000,
+                  "date": "2026-11-30",
+                  "bankId": null,
+                  "kind": "after_cutoff"
+                },
+                {
+                  "id": "RSV-614",
+                  "amountCents": 200000,
+                  "date": "2026-11-27",
+                  "bankId": null,
+                  "kind": "reserve_release"
+                }
+              ],
+              "bookedIds": [
+                "BK-124",
+                "BK-125"
+              ],
+              "due": "2026-11-27T15:00:00+01:00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "runs": [
+        {
+          "mode": "parallel",
+          "wallMs": 5116.123,
+          "audit": {
+            "runId": "fada3138-b35a-49a3-9ea2-d0a6fe0572ef",
+            "caseId": "weekend-restock",
+            "provider": "Polza AI",
+            "model": "openai/gpt-4.1-mini",
+            "mode": "parallel",
+            "status": "complete",
+            "startedAt": "2026-11-26T17:49:09.839Z",
+            "attempts": [
+              {
+                "role": "commitments",
+                "stage": "initial",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "loopId": "b31527ff-2b2e-46f8-b938-29571405bd0d",
+                "attemptId": "9270edd6-d633-4b13-8bc6-b4dc9524bf30",
+                "attempt": 1,
+                "startMs": 1.8247000000010303,
+                "endMs": 2466.0545999999995,
+                "firstTokenMs": 1233.2295000000013,
+                "lastTokenMs": 2358.5558999999994,
+                "outputTokens": 117,
+                "providerRequestId": "gen_2237289363541725185",
+                "ok": true,
+                "error": null,
+                "answer": "{\"status\":\"known\",\"deadline\":\"2026-11-27T15:00:00+01:00\",\"deadlineSource\":\"AMD-2741\",\"totalCents\":560000,\"invoiceSource\":\"INV-2741\",\"advanceCents\":60000,\"advanceSource\":\"DEP-2741\",\"uncertainties\":[],\"memoSource\":\"MEMO-35\",\"challengedId\":\"RSV-614\",\"reason\":\"The latest mutually authorized deadline is from AMD-2741, with a known invoice total and deposit; the internal memo is unverified but noted.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "initial",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "loopId": "803b5d55-75e7-43f9-983d-894dc791c20a",
+                "attemptId": "a788af51-79ce-4408-9919-6c810ce19d9d",
+                "attempt": 1,
+                "startMs": 3.303299999999581,
+                "endMs": 2994.093100000002,
+                "firstTokenMs": 1569.281600000002,
+                "lastTokenMs": 2716.092700000001,
+                "outputTokens": 136,
+                "providerRequestId": "gen_2237289362676649985",
+                "ok": true,
+                "error": null,
+                "answer": "{\"claimsById\":{\"po_AF2411\":{\"type\":\"payout\",\"bankId\":\"BK-116\",\"basisSources\":[\"BK-116\",\"po_AF2411\"]},\"po_AF2711\":{\"type\":\"payout\",\"bankId\":null,\"basisSources\":[\"po_AF2711\"]},\"RSV-614\":{\"type\":\"reserve\",\"bankId\":null,\"basisSources\":[\"RSV-614:notice\"]}},\"reason\":\"Payout po_AF2411 matches a booked bank transaction BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "verification",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "loopId": "776cca67-72f7-4fde-a32c-ea16bb7dc361",
+                "attemptId": "66185422-515d-4aca-a51b-bb5b6f36c800",
+                "attempt": 1,
+                "startMs": 2994.5276000000013,
+                "endMs": 5115.971000000001,
+                "firstTokenMs": 4251.517100000001,
+                "lastTokenMs": 4932.534299999999,
+                "outputTokens": 82,
+                "providerRequestId": "gen_2237289375267950593",
+                "ok": true,
+                "error": null,
+                "answer": "{\"id\":\"RSV-614\",\"conclusion\":\"processor_only\",\"bankId\":null,\"sources\":[\"RSV-614\",\"RSV-614:notice\"],\"reason\":\"RSV-614 is a reserve scheduled to become available in the processor balance on 2026-11-27, with no booked bank credit by 2026-11-27T15:00:00.\"}"
+              }
+            ],
+            "events": [
+              {
+                "event": "cash_gap.case_started",
+                "caseId": "weekend-restock",
+                "atMs": 0.1867000000020198,
+                "wallTime": "2026-11-26T17:49:09.839Z",
+                "agentId": "93eaa3ad-e34f-46ba-8849-a69890d8009b",
+                "role": null,
+                "stage": null,
+                "loopId": null
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.7266999999992549,
+                "wallTime": "2026-11-26T17:49:09.839Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "b31527ff-2b2e-46f8-b938-29571405bd0d"
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.4585000000006403,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "803b5d55-75e7-43f9-983d-894dc791c20a"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.5135000000009313,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "b31527ff-2b2e-46f8-b938-29571405bd0d"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.5469000000011874,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "803b5d55-75e7-43f9-983d-894dc791c20a"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 1.5673999999999069,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "b31527ff-2b2e-46f8-b938-29571405bd0d"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 1.577900000000227,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "803b5d55-75e7-43f9-983d-894dc791c20a"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.5977999999995518,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "b31527ff-2b2e-46f8-b938-29571405bd0d"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.6373999999996158,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "803b5d55-75e7-43f9-983d-894dc791c20a"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 1.684900000000198,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "b31527ff-2b2e-46f8-b938-29571405bd0d"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 1.7031000000024505,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "803b5d55-75e7-43f9-983d-894dc791c20a"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 1.7340000000003783,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "b31527ff-2b2e-46f8-b938-29571405bd0d"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 1.7708999999995285,
+                "wallTime": "2026-11-26T17:49:09.840Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "b31527ff-2b2e-46f8-b938-29571405bd0d",
+                "detail": {
+                  "tool": "read_supplier_documents",
+                  "sourceIds": [
+                    "INV-2741",
+                    "DEP-2741",
+                    "AMD-2741",
+                    "MEMO-35"
+                  ]
+                }
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 3.13470000000234,
+                "wallTime": "2026-11-26T17:49:09.842Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "803b5d55-75e7-43f9-983d-894dc791c20a"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 3.200300000000425,
+                "wallTime": "2026-11-26T17:49:09.842Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "803b5d55-75e7-43f9-983d-894dc791c20a",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2466.072500000002,
+                "wallTime": "2026-11-26T17:49:12.305Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "b31527ff-2b2e-46f8-b938-29571405bd0d"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 2466.0907000000007,
+                "wallTime": "2026-11-26T17:49:12.305Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "b31527ff-2b2e-46f8-b938-29571405bd0d"
+              },
+              {
+                "event": "cash_gap.commitments_published",
+                "caseId": "weekend-restock",
+                "atMs": 2466.4596999999994,
+                "wallTime": "2026-11-26T17:49:12.305Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "obligation": {
+                    "status": "known",
+                    "due": "2026-11-27T15:00:00+01:00",
+                    "payableCents": 500000,
+                    "sources": [
+                      "AMD-2741",
+                      "INV-2741",
+                      "DEP-2741"
+                    ]
+                  },
+                  "grossCents": 560000,
+                  "advanceCents": 60000,
+                  "deadlineSource": "AMD-2741",
+                  "invoiceSource": "INV-2741",
+                  "advanceSource": "DEP-2741",
+                  "memoSource": "MEMO-35",
+                  "challengedId": "RSV-614",
+                  "reason": "The latest mutually authorized deadline is from AMD-2741, with a known invoice total and deposit; the internal memo is unverified but noted."
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2994.1108999999997,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "803b5d55-75e7-43f9-983d-894dc791c20a"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 2994.1330000000016,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "803b5d55-75e7-43f9-983d-894dc791c20a"
+              },
+              {
+                "event": "cash_gap.receipts_published",
+                "caseId": "weekend-restock",
+                "atMs": 2994.1862,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "claims": [
+                    {
+                      "id": "po_AF2411",
+                      "type": "payout",
+                      "bankId": "BK-116",
+                      "basisSources": [
+                        "po_AF2411",
+                        "BK-116"
+                      ]
+                    },
+                    {
+                      "id": "po_AF2711",
+                      "type": "payout",
+                      "bankId": null,
+                      "basisSources": [
+                        "po_AF2711"
+                      ]
+                    },
+                    {
+                      "id": "RSV-614",
+                      "type": "reserve",
+                      "bankId": null,
+                      "basisSources": [
+                        "RSV-614",
+                        "RSV-614:notice"
+                      ]
+                    }
+                  ],
+                  "reason": "Payout po_AF2411 matches a booked bank transaction BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit."
+                }
+              },
+              {
+                "event": "cash_gap.verify_receipt",
+                "caseId": "weekend-restock",
+                "atMs": 2994.1921,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4fccdd3a-efa1-43f1-b592-24dd7834762e",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "id": "RSV-614",
+                  "memo": {
+                    "id": "MEMO-35",
+                    "file": "supplier.txt",
+                    "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                  }
+                }
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 2994.455099999999,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "776cca67-72f7-4fde-a32c-ea16bb7dc361"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2994.4694999999992,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "776cca67-72f7-4fde-a32c-ea16bb7dc361"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2994.4809000000023,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "776cca67-72f7-4fde-a32c-ea16bb7dc361"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 2994.485800000002,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "776cca67-72f7-4fde-a32c-ea16bb7dc361"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2994.499100000001,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "776cca67-72f7-4fde-a32c-ea16bb7dc361"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2994.5022000000026,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "776cca67-72f7-4fde-a32c-ea16bb7dc361"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 2994.5061000000023,
+                "wallTime": "2026-11-26T17:49:12.833Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "776cca67-72f7-4fde-a32c-ea16bb7dc361",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 5115.987400000002,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "776cca67-72f7-4fde-a32c-ea16bb7dc361"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 5116.0079000000005,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "776cca67-72f7-4fde-a32c-ea16bb7dc361"
+              },
+              {
+                "event": "cash_gap.verification_published",
+                "caseId": "weekend-restock",
+                "atMs": 5116.052,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "4faa55c9-4b7d-4b43-9513-d604db3d81a1",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "id": "RSV-614",
+                  "sources": [
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ],
+                  "bankId": null,
+                  "conclusion": "processor_only",
+                  "reason": "RSV-614 is a reserve scheduled to become available in the processor balance on 2026-11-27, with no booked bank credit by 2026-11-27T15:00:00."
+                }
+              }
+            ],
+            "agents": {
+              "commitments": {
+                "obligation": {
+                  "status": "known",
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "payableCents": 500000,
+                  "sources": [
+                    "AMD-2741",
+                    "INV-2741",
+                    "DEP-2741"
+                  ]
+                },
+                "grossCents": 560000,
+                "advanceCents": 60000,
+                "deadlineSource": "AMD-2741",
+                "invoiceSource": "INV-2741",
+                "advanceSource": "DEP-2741",
+                "memoSource": "MEMO-35",
+                "challengedId": "RSV-614",
+                "reason": "The latest mutually authorized deadline is from AMD-2741, with a known invoice total and deposit; the internal memo is unverified but noted."
+              },
+              "receipts": {
+                "claims": [
+                  {
+                    "id": "po_AF2411",
+                    "type": "payout",
+                    "bankId": "BK-116",
+                    "basisSources": [
+                      "po_AF2411",
+                      "BK-116"
+                    ]
+                  },
+                  {
+                    "id": "po_AF2711",
+                    "type": "payout",
+                    "bankId": null,
+                    "basisSources": [
+                      "po_AF2711"
+                    ]
+                  },
+                  {
+                    "id": "RSV-614",
+                    "type": "reserve",
+                    "bankId": null,
+                    "basisSources": [
+                      "RSV-614",
+                      "RSV-614:notice"
+                    ]
+                  }
+                ],
+                "reason": "Payout po_AF2411 matches a booked bank transaction BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit."
+              },
+              "question": {
+                "due": "2026-11-27T15:00:00+01:00",
+                "id": "RSV-614",
+                "memo": {
+                  "id": "MEMO-35",
+                  "file": "supplier.txt",
+                  "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                }
+              },
+              "verification": {
+                "id": "RSV-614",
+                "sources": [
+                  "RSV-614",
+                  "RSV-614:notice"
+                ],
+                "bankId": null,
+                "conclusion": "processor_only",
+                "reason": "RSV-614 is a reserve scheduled to become available in the processor balance on 2026-11-27, with no booked bank credit by 2026-11-27T15:00:00."
+              },
+              "requestOverlapMs": 2462.7513,
+              "generationOverlapMs": 789.2742999999973
+            },
+            "assessment": {
+              "status": "gap",
+              "forecast": "no_indicated_credit_by_cutoff",
+              "cashCents": 300000,
+              "gapCents": 200000,
+              "receipts": [
+                {
+                  "id": "po_AF2411",
+                  "amountCents": 184250,
+                  "date": "2026-11-24T10:14:00+01:00",
+                  "bankId": "BK-116",
+                  "kind": "included_in_snapshot"
+                },
+                {
+                  "id": "po_AF2711",
+                  "amountCents": 600000,
+                  "date": "2026-11-30",
+                  "bankId": null,
+                  "kind": "after_cutoff"
+                },
+                {
+                  "id": "RSV-614",
+                  "amountCents": 200000,
+                  "date": "2026-11-27",
+                  "bankId": null,
+                  "kind": "reserve_release"
+                }
+              ],
+              "bookedIds": [
+                "BK-124",
+                "BK-125"
+              ],
+              "due": "2026-11-27T15:00:00+01:00"
+            }
+          }
+        },
+        {
+          "mode": "sequential",
+          "wallMs": 7160.316300000002,
+          "audit": {
+            "runId": "14ce72af-9d88-44bb-8b8f-633a94c6ec3c",
+            "caseId": "weekend-restock",
+            "provider": "Polza AI",
+            "model": "openai/gpt-4.1-mini",
+            "mode": "sequential",
+            "status": "complete",
+            "startedAt": "2026-11-26T17:49:14.955Z",
+            "attempts": [
+              {
+                "role": "commitments",
+                "stage": "initial",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "loopId": "2291ca6b-becd-42a6-86d1-ff5ca424e5ee",
+                "attemptId": "94f4b586-a01b-4910-b058-dd6c5cde2723",
+                "attempt": 1,
+                "startMs": 0.33870000000024447,
+                "endMs": 2299.968499999999,
+                "firstTokenMs": 1008.5564999999988,
+                "lastTokenMs": 2191.0224000000017,
+                "outputTokens": 128,
+                "providerRequestId": "gen_2237289384116883457",
+                "ok": true,
+                "error": null,
+                "answer": "{\"status\":\"known\",\"deadline\":\"2026-11-27T15:00:00+01:00\",\"deadlineSource\":\"AMD-2741\",\"totalCents\":560000,\"invoiceSource\":\"INV-2741\",\"advanceCents\":60000,\"advanceSource\":\"DEP-2741\",\"uncertainties\":[],\"memoSource\":\"MEMO-35\",\"challengedId\":\"RSV-614\",\"reason\":\"The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts clearly documented; MEMO-35 contains an unverified internal handover about expected bank cash from RSV-614.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "initial",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "loopId": "f154e668-4cb6-4ce4-be31-283230967897",
+                "attemptId": "c3df31f5-4e99-4ab4-90da-69dffca43ae2",
+                "attempt": 1,
+                "startMs": 2300.740099999999,
+                "endMs": 5448.120600000002,
+                "firstTokenMs": 3824.982600000003,
+                "lastTokenMs": 5339.339099999997,
+                "outputTokens": 136,
+                "providerRequestId": "gen_2237289395772592129",
+                "ok": true,
+                "error": null,
+                "answer": "{\"claimsById\":{\"po_AF2411\":{\"type\":\"payout\",\"bankId\":\"BK-116\",\"basisSources\":[\"BK-116\",\"po_AF2411\"]},\"po_AF2711\":{\"type\":\"payout\",\"bankId\":null,\"basisSources\":[\"po_AF2711\"]},\"RSV-614\":{\"type\":\"reserve\",\"bankId\":null,\"basisSources\":[\"RSV-614:notice\"]}},\"reason\":\"Payout po_AF2411 matches a booked bank transaction BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit.\"}"
+              },
+              {
+                "role": "receipts",
+                "stage": "verification",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "loopId": "b959d556-7270-4ef4-a151-812a98e26700",
+                "attemptId": "e9868ae3-a8da-471b-8d5c-88364fc8ad3a",
+                "attempt": 1,
+                "startMs": 5448.5014999999985,
+                "endMs": 7160.165300000001,
+                "firstTokenMs": 6356.3462,
+                "lastTokenMs": 6862.640500000001,
+                "outputTokens": 78,
+                "providerRequestId": "gen_2237289407041376257",
+                "ok": true,
+                "error": null,
+                "answer": "{\"id\":\"RSV-614\",\"conclusion\":\"processor_only\",\"bankId\":null,\"sources\":[\"RSV-614\",\"RSV-614:notice\"],\"reason\":\"RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00:00.\"}"
+              }
+            ],
+            "events": [
+              {
+                "event": "cash_gap.case_started",
+                "caseId": "weekend-restock",
+                "atMs": 0.05500000000029104,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "56854446-392b-4409-a2a6-3abad14a2945",
+                "role": null,
+                "stage": null,
+                "loopId": null
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.2845999999990454,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "2291ca6b-becd-42a6-86d1-ff5ca424e5ee"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.2975000000005821,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "2291ca6b-becd-42a6-86d1-ff5ca424e5ee"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 0.3058000000019092,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "2291ca6b-becd-42a6-86d1-ff5ca424e5ee"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.3106000000007043,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "2291ca6b-becd-42a6-86d1-ff5ca424e5ee"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 0.32300000000032014,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "2291ca6b-becd-42a6-86d1-ff5ca424e5ee"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 0.3261999999995169,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "2291ca6b-becd-42a6-86d1-ff5ca424e5ee"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 0.32990000000063446,
+                "wallTime": "2026-11-26T17:49:14.955Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "2291ca6b-becd-42a6-86d1-ff5ca424e5ee",
+                "detail": {
+                  "tool": "read_supplier_documents",
+                  "sourceIds": [
+                    "INV-2741",
+                    "DEP-2741",
+                    "AMD-2741",
+                    "MEMO-35"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2300.0197000000007,
+                "wallTime": "2026-11-26T17:49:17.255Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "2291ca6b-becd-42a6-86d1-ff5ca424e5ee"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 2300.0403000000006,
+                "wallTime": "2026-11-26T17:49:17.255Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": "initial",
+                "loopId": "2291ca6b-becd-42a6-86d1-ff5ca424e5ee"
+              },
+              {
+                "event": "cash_gap.commitments_published",
+                "caseId": "weekend-restock",
+                "atMs": 2300.401399999999,
+                "wallTime": "2026-11-26T17:49:17.255Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "obligation": {
+                    "status": "known",
+                    "due": "2026-11-27T15:00:00+01:00",
+                    "payableCents": 500000,
+                    "sources": [
+                      "AMD-2741",
+                      "INV-2741",
+                      "DEP-2741"
+                    ]
+                  },
+                  "grossCents": 560000,
+                  "advanceCents": 60000,
+                  "deadlineSource": "AMD-2741",
+                  "invoiceSource": "INV-2741",
+                  "advanceSource": "DEP-2741",
+                  "memoSource": "MEMO-35",
+                  "challengedId": "RSV-614",
+                  "reason": "The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts clearly documented; MEMO-35 contains an unverified internal handover about expected bank cash from RSV-614."
+                }
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 2300.681499999999,
+                "wallTime": "2026-11-26T17:49:17.255Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "f154e668-4cb6-4ce4-be31-283230967897"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2300.6952999999994,
+                "wallTime": "2026-11-26T17:49:17.255Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "f154e668-4cb6-4ce4-be31-283230967897"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2300.7049000000006,
+                "wallTime": "2026-11-26T17:49:17.256Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "f154e668-4cb6-4ce4-be31-283230967897"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 2300.709500000001,
+                "wallTime": "2026-11-26T17:49:17.256Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "f154e668-4cb6-4ce4-be31-283230967897"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 2300.720000000001,
+                "wallTime": "2026-11-26T17:49:17.256Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "f154e668-4cb6-4ce4-be31-283230967897"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 2300.7229000000007,
+                "wallTime": "2026-11-26T17:49:17.256Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "f154e668-4cb6-4ce4-be31-283230967897"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 2300.726600000002,
+                "wallTime": "2026-11-26T17:49:17.256Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "f154e668-4cb6-4ce4-be31-283230967897",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 5448.135500000004,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "f154e668-4cb6-4ce4-be31-283230967897"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 5448.154900000001,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "initial",
+                "loopId": "f154e668-4cb6-4ce4-be31-283230967897"
+              },
+              {
+                "event": "cash_gap.receipts_published",
+                "caseId": "weekend-restock",
+                "atMs": 5448.1947999999975,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "claims": [
+                    {
+                      "id": "po_AF2411",
+                      "type": "payout",
+                      "bankId": "BK-116",
+                      "basisSources": [
+                        "po_AF2411",
+                        "BK-116"
+                      ]
+                    },
+                    {
+                      "id": "po_AF2711",
+                      "type": "payout",
+                      "bankId": null,
+                      "basisSources": [
+                        "po_AF2711"
+                      ]
+                    },
+                    {
+                      "id": "RSV-614",
+                      "type": "reserve",
+                      "bankId": null,
+                      "basisSources": [
+                        "RSV-614",
+                        "RSV-614:notice"
+                      ]
+                    }
+                  ],
+                  "reason": "Payout po_AF2411 matches a booked bank transaction BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit."
+                }
+              },
+              {
+                "event": "cash_gap.verify_receipt",
+                "caseId": "weekend-restock",
+                "atMs": 5448.200499999999,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "1d6f2023-49ce-4797-a10a-d54f16407475",
+                "role": "commitments",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "id": "RSV-614",
+                  "memo": {
+                    "id": "MEMO-35",
+                    "file": "supplier.txt",
+                    "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                  }
+                }
+              },
+              {
+                "event": "message_received.started",
+                "caseId": "weekend-restock",
+                "atMs": 5448.438000000002,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "b959d556-7270-4ef4-a151-812a98e26700"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 5448.450299999997,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "b959d556-7270-4ef4-a151-812a98e26700"
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 5448.460100000004,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "b959d556-7270-4ef4-a151-812a98e26700"
+              },
+              {
+                "event": "function_call.started",
+                "caseId": "weekend-restock",
+                "atMs": 5448.464500000002,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "b959d556-7270-4ef4-a151-812a98e26700"
+              },
+              {
+                "event": "function_call.completed",
+                "caseId": "weekend-restock",
+                "atMs": 5448.475200000001,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "b959d556-7270-4ef4-a151-812a98e26700"
+              },
+              {
+                "event": "inference.started",
+                "caseId": "weekend-restock",
+                "atMs": 5448.478199999998,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "b959d556-7270-4ef4-a151-812a98e26700"
+              },
+              {
+                "event": "cash_gap.evidence_loaded",
+                "caseId": "weekend-restock",
+                "atMs": 5448.481800000001,
+                "wallTime": "2026-11-26T17:49:20.403Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "b959d556-7270-4ef4-a151-812a98e26700",
+                "detail": {
+                  "tool": "read_bank_and_processor",
+                  "sourceIds": [
+                    "BAL-2611",
+                    "BK-116",
+                    "BK-121",
+                    "BK-124",
+                    "BK-125",
+                    "po_AF2411",
+                    "po_AF2711",
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ]
+                }
+              },
+              {
+                "event": "inference.completed",
+                "caseId": "weekend-restock",
+                "atMs": 7160.1806,
+                "wallTime": "2026-11-26T17:49:22.115Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "b959d556-7270-4ef4-a151-812a98e26700"
+              },
+              {
+                "event": "model.answer",
+                "caseId": "weekend-restock",
+                "atMs": 7160.198499999999,
+                "wallTime": "2026-11-26T17:49:22.115Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": "verification",
+                "loopId": "b959d556-7270-4ef4-a151-812a98e26700"
+              },
+              {
+                "event": "cash_gap.verification_published",
+                "caseId": "weekend-restock",
+                "atMs": 7160.237800000003,
+                "wallTime": "2026-11-26T17:49:22.115Z",
+                "agentId": "05c96e7e-1cb6-4f1b-b191-d68fdd2f7275",
+                "role": "receipts",
+                "stage": null,
+                "loopId": null,
+                "detail": {
+                  "id": "RSV-614",
+                  "sources": [
+                    "RSV-614",
+                    "RSV-614:notice"
+                  ],
+                  "bankId": null,
+                  "conclusion": "processor_only",
+                  "reason": "RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00:00."
+                }
+              }
+            ],
+            "agents": {
+              "commitments": {
+                "obligation": {
+                  "status": "known",
+                  "due": "2026-11-27T15:00:00+01:00",
+                  "payableCents": 500000,
+                  "sources": [
+                    "AMD-2741",
+                    "INV-2741",
+                    "DEP-2741"
+                  ]
+                },
+                "grossCents": 560000,
+                "advanceCents": 60000,
+                "deadlineSource": "AMD-2741",
+                "invoiceSource": "INV-2741",
+                "advanceSource": "DEP-2741",
+                "memoSource": "MEMO-35",
+                "challengedId": "RSV-614",
+                "reason": "The latest mutually authorized deadline is from AMD-2741, with invoice and advance amounts clearly documented; MEMO-35 contains an unverified internal handover about expected bank cash from RSV-614."
+              },
+              "receipts": {
+                "claims": [
+                  {
+                    "id": "po_AF2411",
+                    "type": "payout",
+                    "bankId": "BK-116",
+                    "basisSources": [
+                      "po_AF2411",
+                      "BK-116"
+                    ]
+                  },
+                  {
+                    "id": "po_AF2711",
+                    "type": "payout",
+                    "bankId": null,
+                    "basisSources": [
+                      "po_AF2711"
+                    ]
+                  },
+                  {
+                    "id": "RSV-614",
+                    "type": "reserve",
+                    "bankId": null,
+                    "basisSources": [
+                      "RSV-614",
+                      "RSV-614:notice"
+                    ]
+                  }
+                ],
+                "reason": "Payout po_AF2411 matches a booked bank transaction BK-116 exactly in amount and payoutId; po_AF2711 is in transit with no matching bank booking; RSV-614 is a reserve notice without a corresponding bank credit."
+              },
+              "question": {
+                "due": "2026-11-27T15:00:00+01:00",
+                "id": "RSV-614",
+                "memo": {
+                  "id": "MEMO-35",
+                  "file": "supplier.txt",
+                  "text": "Internal handover before the addendum. Unverified bank assumption: reserve RSV-614 will send EUR 2,000.00 to the bank Friday, which would cover the balance due. Please get evidence of bank credit."
+                }
+              },
+              "verification": {
+                "id": "RSV-614",
+                "sources": [
+                  "RSV-614",
+                  "RSV-614:notice"
+                ],
+                "bankId": null,
+                "conclusion": "processor_only",
+                "reason": "RSV-614 is a reserve that increases processor balance on 2026-11-27 but has no booked bank credit by 2026-11-27T15:00:00."
+              },
+              "requestOverlapMs": 0,
+              "generationOverlapMs": 0
+            },
+            "assessment": {
+              "status": "gap",
+              "forecast": "no_indicated_credit_by_cutoff",
+              "cashCents": 300000,
+              "gapCents": 200000,
+              "receipts": [
+                {
+                  "id": "po_AF2411",
+                  "amountCents": 184250,
+                  "date": "2026-11-24T10:14:00+01:00",
+                  "bankId": "BK-116",
+                  "kind": "included_in_snapshot"
+                },
+                {
+                  "id": "po_AF2711",
+                  "amountCents": 600000,
+                  "date": "2026-11-30",
+                  "bankId": null,
+                  "kind": "after_cutoff"
+                },
+                {
+                  "id": "RSV-614",
+                  "amountCents": 200000,
+                  "date": "2026-11-27",
+                  "bankId": null,
+                  "kind": "reserve_release"
+                }
+              ],
+              "bookedIds": [
+                "BK-124",
+                "BK-125"
+              ],
+              "due": "2026-11-27T15:00:00+01:00"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "compared": [
+      {
+        "number": 1,
+        "order": [
+          "parallel",
+          "sequential"
+        ],
+        "parallelMs": 4856.3076,
+        "sequentialMs": 8220.6964,
+        "parallelId": "d5b003d5-ebde-41cd-ad6f-11cd764fd464",
+        "sequentialId": "4cb96dbb-79ad-473c-b309-778426d2996b",
+        "parallelOverlapMs": 2955.4967,
+        "sequentialOverlapMs": 0,
+        "matchingDecision": true
+      },
+      {
+        "number": 2,
+        "order": [
+          "sequential",
+          "parallel"
+        ],
+        "parallelMs": 4648.215899999999,
+        "sequentialMs": 6797.398699999998,
+        "parallelId": "99720c16-407f-4d98-8e17-ba27ceed0fd5",
+        "sequentialId": "c5812171-49d1-4928-97de-a69fd305bbbd",
+        "parallelOverlapMs": 2128.089500000002,
+        "sequentialOverlapMs": 0,
+        "matchingDecision": true
+      },
+      {
+        "number": 3,
+        "order": [
+          "parallel",
+          "sequential"
+        ],
+        "parallelMs": 5116.123,
+        "sequentialMs": 7160.316300000002,
+        "parallelId": "fada3138-b35a-49a3-9ea2-d0a6fe0572ef",
+        "sequentialId": "14ce72af-9d88-44bb-8b8f-633a94c6ec3c",
+        "parallelOverlapMs": 2462.7513,
+        "sequentialOverlapMs": 0,
+        "matchingDecision": true
+      }
+    ],
+    "parallelMs": 4856.3076,
+    "sequentialMs": 7160.316300000002,
+    "reductionPct": 32.177470986861316,
+    "fasterPairs": 3,
+    "matchedPairs": 3,
+    "incompletePairs": 0
+  }
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "key": "split",
+    "supplier": "Linden Candle Supply",
+    "title": "One payout, two bank credits",
+    "plannedDate": "2026-11-28",
+    "invoice": "split-invoice.pdf",
+    "statement": "split-bank.csv",
+    "payout": { "id": "po_demo_linden_1200", "amount": 120000, "status": "paid", "arrival_date": "2026-11-27" },
+    "check": { "amount": "2560.00", "dueDate": "2026-11-28", "dueTime": "16:00" }
+  },
+  {
+    "key": "wrong-reference",
+    "supplier": "Harbor Loom Supplies",
+    "title": "Same amount, different reference",
+    "plannedDate": "2026-11-28",
+    "invoice": "wrong-reference-invoice.pdf",
+    "statement": "wrong-reference-bank.csv",
+    "payout": { "id": "po_demo_harbor_1000", "amount": 100000, "status": "paid", "arrival_date": "2026-11-27" },
+    "check": { "amount": "3250.00", "dueDate": "2026-11-28", "dueTime": "15:30" }
+  },
+  {
+    "key": "gocardless-booked",
+    "supplier": "Alder Membership Print",
+    "title": "SEPA payout booked before cutoff",
+    "plannedDate": "2026-11-30",
+    "invoice": "alder-invoice.pdf",
+    "statement": "alder-bank.csv",
+    "goCardlessObservedAt": "2026-11-30T15:45:00Z",
+    "goCardlessPayout": {
+      "id": "PODEMOALDER1375", "amount": 137500, "currency": "EUR", "status": "paid",
+      "arrival_date": "2026-11-30", "reference": "GC-DEMO-ALDER-1375"
+    },
+    "check": { "amount": "2460.00", "dueDate": "2026-11-30", "dueTime": "16:00" }
+  },
+  {
+    "key": "gocardless-pending",
+    "supplier": "Juniper Workshop Materials",
+    "title": "Member payments still pending",
+    "plannedDate": "2026-12-01",
+    "invoice": "juniper-invoice.pdf",
+    "statement": "juniper-bank.csv",
+    "goCardlessObservedAt": "2026-12-01T10:10:00Z",
+    "goCardlessPayout": {
+      "id": "PODEMOJUNIPER1250", "amount": 125000, "currency": "EUR", "status": "pending",
+      "arrival_date": null, "reference": "GC-DEMO-JUNIPER-1250"
+    },
+    "check": { "amount": "3180.00", "dueDate": "2026-12-01", "dueTime": "12:00" }
+  },
+  {
+    "key": "gocardless-bounced",
+    "supplier": "Stonebridge Kiln Services",
+    "title": "Payout bounced before a supplier bill",
+    "plannedDate": "2026-12-02",
+    "invoice": "stonebridge-invoice.pdf",
+    "statement": "stonebridge-bank.csv",
+    "goCardlessObservedAt": "2026-12-02T13:45:00Z",
+    "goCardlessPayout": {
+      "id": "PODEMOKILN600", "amount": 60000, "currency": "EUR", "status": "bounced",
+      "arrival_date": "2026-12-02", "reference": "GC-DEMO-KILN-600"
+    },
+    "check": { "amount": "1845.00", "dueDate": "2026-12-02", "dueTime": "14:00" }
+  },
+  {
+    "key": "shared-cash-equipment",
+    "supplier": "Cedar Studio Equipment",
+    "title": "Same bank balance as the Alder bill",
+    "plannedDate": "2026-11-30",
+    "invoice": "cedar-equipment-invoice.pdf",
+    "statement": "alder-bank.csv",
+    "check": { "amount": "1690.00", "dueDate": "2026-11-30", "dueTime": "16:00" }
+  }
+]

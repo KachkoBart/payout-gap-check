@@ -1,0 +1,5 @@
+# Test case. Merchant, supplier, and all references are invented.
+INV-KS817 | Bramble Etch Works issued invoice INV-KS817 for a custom thermal label run on 15 September 2026. Tax-inclusive payable EUR 5,128.60. Original settlement deadline 21 September 2026 at 17:00 CEST (+02:00).
+REC-KS34 | Bramble Etch Works confirms on 16 September 2026 that the down payment of EUR 742.35 has been credited against INV-KS817. Transfer reference BK-KS-15. This is a credit towards the invoice, not a separate purchase.
+CHG-KS28 | Both parties accepted the production-slot change on 17 September 2026. For INV-KS817 the unpaid portion must clear the beneficiary account by 18 September 2026 at 16:45 CEST (+02:00). This supersedes the 21 September deadline. The earlier credit stays in effect.
+HAND-KS41 | Merchant's cashier note, 18 September 2026: Can we rely on the EUR 1,425.10 mentioned in RSV-KS71 to make the supplier clearance window? Please check whether it is actually bank money and explain what the bank export shows. The new card item shares a face value with the one booked this morning, so the amount alone cannot identify it.

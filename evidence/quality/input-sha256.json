@@ -1,0 +1,21 @@
+{
+  "evidence/quality/expectations.json": "d0f4822ae2e18144e64a1b021f1129742d2d00e4b146070f305c6492f081efcb",
+  "cases/product-samples/northstar-bank-confirmed.csv": "935bbdc415f4291df92d52e26d76f4fa838d0b86bb65af55c18ad4d662ae1ca7",
+  "cases/product-samples/northstar-bank-pending.csv": "27c83e44427dc489024ca7e29bd15777d66b02cd82693df17dbef990159bfa49",
+  "cases/product-samples/northstar-invoice.pdf": "f189b4f6a9397d48e8d2d057d7129512a539a2d4341a88eb74d9ec67438e3e37",
+  "cases/product-samples/revised-addendum.pdf": "b1c9a27e5baa7aec9e1304f3edd0f70366073c86f3976d4cd64e1df582875170",
+  "cases/product-samples/revised-bank.csv": "96a2629f92ff984a2220938ed9cd924227e911e5020b5d1cbeeab889e46a62e3",
+  "cases/product-samples/revised-invoice.pdf": "be58be2adc02d4c4dcf1bc2b38cdc60b35e2692a9e09abf67f7410b76897a24e",
+  "cases/product-samples/same-day-bank.csv": "2f2e1fda91f4d32672ee6981e934ed03c7f72b3d5d37d81129fc3d62ad438f71",
+  "cases/product-samples/same-day-invoice.pdf": "97a9c815e8269b745b1c53d27b2ef5e73004cc99184a8dc98404e6452d199828",
+  "cases/product-samples/split-bank.csv": "a268d96aa3cade3994297f0c2f963269797997927c5fdd0069fdf0113a6ee942",
+  "cases/product-samples/split-invoice.pdf": "ba4c6b3a42cc25f409020849cb5594c6e90236db5012f6502128bda26e658f4e",
+  "cases/product-samples/workspace.json": "4e892b07a5fa24083b5033e3c415414169f0016f8725ac042bb010b2a2250947",
+  "cases/product-samples/wrong-reference-bank.csv": "7621c61b691cffb9dd5e137e983183cd3dfb00a4b3dd4bd9f11aac8b6272b297",
+  "cases/product-samples/wrong-reference-invoice.pdf": "462bab093e76f6141dbbad4a674e929f4c8f630b70a5767ed96d85c506684011",
+  "cases/returns-pressure/bank.json": "36f0e4946729151a3e2b6ea2584359d742c06f8dfa939b54a676c6f5b4176252",
+  "cases/returns-pressure/case.json": "aeefca8584ac386672f5fcd8105e021620dcc99bb6c84290a8f9a9a214278e5c",
+  "cases/returns-pressure/processor.json": "9944961b5a304c4b391c8f6f3c3837a978fdd33deef2cf3ab2c5bd6c866143d9",
+  "cases/returns-pressure/reserve.txt": "e3ddba343cbea723524b3078d70515f08bd3599a2418f8b84e0df2b856ffac78",
+  "cases/returns-pressure/supplier.txt": "69c5bbc00542d183fe1346ae8399d5736e83bdf2e82b8675ad20efa57d3c0061"
+}

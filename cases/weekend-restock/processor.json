@@ -1,0 +1,9 @@
+{
+  "payouts": [
+    { "id": "po_AF2411", "object": "payout", "amount": 184250, "currency": "eur", "status": "paid", "arrival_date": "2026-11-24", "reconciliation_status": "completed", "description": "Earlier card batch" },
+    { "id": "po_AF2711", "object": "payout", "amount": 600000, "currency": "eur", "status": "in_transit", "arrival_date": "2026-11-30", "reconciliation_status": "in_progress", "description": "Black Friday restock sales batch" }
+  ],
+  "reserves": [
+    { "id": "RSV-614", "amount": 200000, "currency": "EUR", "available_on": "2026-11-27", "destination": "processor available balance" }
+  ]
+}

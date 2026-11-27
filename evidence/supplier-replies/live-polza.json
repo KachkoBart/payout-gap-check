@@ -1,0 +1,132 @@
+{
+  "synthetic": true,
+  "model": "openai/gpt-4.1-mini",
+  "checkedAt": "2026-11-27T18:12:45.744Z",
+  "combinedGapCents": 145000,
+  "suppliers": [
+    {
+      "supplier": "Cedar Studio Equipment",
+      "profileId": "sample-cedar",
+      "deadline": "2026-11-30T16:40:00+01:00",
+      "verifiedHistory": [
+        {
+          "text": "Thanks for checking. I still need to ask accounts about 16:40 CET on 30 November 2026 for CSE-318. The previous arrangement stands for now.",
+          "invoice": "CSE-318",
+          "priorDue": "2026-11-30T16:00:00+01:00",
+          "proposedDue": "2026-11-30T16:40:00+01:00",
+          "receivedAt": "2026-11-27T18:12:15.887Z",
+          "outcome": "unconfirmed",
+          "finding": {
+            "quote": "I still need to ask accounts about 16:40 CET on 30 November 2026 for CSE-318.",
+            "reason": "The reply indicates the supplier has not yet agreed to the proposed deadline and needs to check with accounts, so the agreement is tentative.",
+            "model": "openai/gpt-4.1-mini",
+            "bankId": "CSV-R5",
+            "observedThrough": "2026-11-30T16:40:00+01:00",
+            "bankVersion": "0630aa3b860f7146f01d4c4abf00a765441224ec0ea504a87bf8d097d649b22f",
+            "memoryCount": 0,
+            "requestOverlapMs": 1702.7014,
+            "agentIds": [
+              "d6dafe38-147e-4544-bfc2-bca69b3f701f",
+              "42dadc2d-ce4d-434f-9f1a-709b53a1d38f"
+            ],
+            "loopIds": [
+              "1bce6109-3c62-4e13-873c-7c7cf8998ca7",
+              "01e56aaa-553c-4fca-8713-c35d44c98432"
+            ],
+            "costRub": 0.05058809
+          }
+        },
+        {
+          "text": "Thanks for checking. We have agreed to extend invoice CSE-318. Payment is now due on 30 November 2026 at 16:40 CET.",
+          "invoice": "CSE-318",
+          "priorDue": "2026-11-30T16:00:00+01:00",
+          "proposedDue": "2026-11-30T16:40:00+01:00",
+          "receivedAt": "2026-11-27T18:12:18.021Z",
+          "outcome": "accepted",
+          "finding": {
+            "quote": "We have agreed to extend invoice CSE-318. Payment is now due on 30 November 2026 at 16:40 CET.",
+            "reason": "The reply explicitly and unconditionally agrees to the proposed deadline for invoice CSE-318 with full date, time, and timezone.",
+            "model": "openai/gpt-4.1-mini",
+            "bankId": "CSV-R5",
+            "observedThrough": "2026-11-30T16:40:00+01:00",
+            "bankVersion": "0630aa3b860f7146f01d4c4abf00a765441224ec0ea504a87bf8d097d649b22f",
+            "memoryCount": 1,
+            "requestOverlapMs": 1866.3256999999999,
+            "agentIds": [
+              "8e169dd4-dc7f-4409-81ac-ecec53a46f5f",
+              "9aa0c522-97a4-44fc-958d-0b3883f28cd2"
+            ],
+            "loopIds": [
+              "94f2cb1c-efdd-42e6-8251-d1183a6e0763",
+              "50b0fe54-73ef-4bf3-a665-cb97b7d2bfca"
+            ],
+            "costRub": 0.055172929999999995
+          },
+          "appliedAt": "2026-11-27T18:12:18.042Z"
+        }
+      ]
+    },
+    {
+      "supplier": "Alder Membership Print",
+      "profileId": "sample-alder",
+      "deadline": "2026-11-30T16:40:00+01:00",
+      "verifiedHistory": [
+        {
+          "text": "For AMP-206, 16:40 CET on 30 November 2026 would work if dispatch approves. Please use the original cutoff for now.",
+          "invoice": "AMP-206",
+          "priorDue": "2026-11-30T16:00:00+01:00",
+          "proposedDue": "2026-11-30T16:40:00+01:00",
+          "receivedAt": "2026-11-27T18:12:19.875Z",
+          "outcome": "unconfirmed",
+          "finding": {
+            "quote": "For AMP-206, 16:40 CET on 30 November 2026 would work if dispatch approves.",
+            "reason": "The supplier's agreement is conditional on dispatch approval and does not unconditionally confirm the proposed deadline.",
+            "model": "openai/gpt-4.1-mini",
+            "bankId": "CSV-R5",
+            "observedThrough": "2026-11-30T16:40:00+01:00",
+            "bankVersion": "0630aa3b860f7146f01d4c4abf00a765441224ec0ea504a87bf8d097d649b22f",
+            "memoryCount": 0,
+            "requestOverlapMs": 1412.5519000000004,
+            "agentIds": [
+              "ce653bf4-bf50-458f-a654-559f3923146d",
+              "6bb0eb57-03ff-41e0-be60-bf60380c2829"
+            ],
+            "loopIds": [
+              "db694602-9a18-4ee2-85a0-5e620e056fa3",
+              "d5edf704-c6c2-43ce-bee4-99f9e544d5da"
+            ],
+            "costRub": 0.04851329
+          }
+        },
+        {
+          "text": "Confirmed for AMP-206: the new payment deadline is 30 November 2026 at 16:40 CET. I'll update our ledger.",
+          "invoice": "AMP-206",
+          "priorDue": "2026-11-30T16:00:00+01:00",
+          "proposedDue": "2026-11-30T16:40:00+01:00",
+          "receivedAt": "2026-11-27T18:12:21.709Z",
+          "outcome": "accepted",
+          "finding": {
+            "quote": "Confirmed for AMP-206: the new payment deadline is 30 November 2026 at 16:40 CET.",
+            "reason": "The reply explicitly and unconditionally agrees to the proposed deadline for invoice AMP-206 with full date, time, and timezone.",
+            "model": "openai/gpt-4.1-mini",
+            "bankId": "CSV-R5",
+            "observedThrough": "2026-11-30T16:40:00+01:00",
+            "bankVersion": "0630aa3b860f7146f01d4c4abf00a765441224ec0ea504a87bf8d097d649b22f",
+            "memoryCount": 1,
+            "requestOverlapMs": 1622.2041000000008,
+            "agentIds": [
+              "f03e4ac9-047f-4456-85a6-a642ed89240e",
+              "4722f109-5521-4e5e-82c1-08b30407a496"
+            ],
+            "loopIds": [
+              "648f2bfb-2b29-40d8-8fe7-4dc5d1ea828c",
+              "073e3cdd-6390-4d0d-950e-90a920f6c49b"
+            ],
+            "costRub": 0.05367375
+          },
+          "appliedAt": "2026-11-27T18:12:21.729Z"
+        }
+      ]
+    }
+  ]
+}

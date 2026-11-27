@@ -1,0 +1,5 @@
+Booking date,Description,Amount,Currency,Running balance,Status
+2026-11-25,Card processor settlement,780.00,EUR,2780.00,Booked
+2026-11-26,"Courier charge, first delivery",-150.00,EUR,2630.00,Booked
+2026-11-26,Refund settlement,-430.00,EUR,2200.00,Booked
+2026-11-27,Weekend sales settlement,1500.00,EUR,,Pending

@@ -1,0 +1,45 @@
+[
+  {
+    "key": "northstar",
+    "supplier": "Northstar Cartons",
+    "title": "Weekend restock",
+    "plannedDate": "2026-11-27",
+    "invoice": "northstar-invoice.pdf",
+    "statement": "northstar-bank-pending.csv",
+    "payout": {
+      "id": "po_demo_northstar_1500",
+      "amount": 150000,
+      "status": "in_transit",
+      "arrival_date": "2026-11-27"
+    }
+  },
+  {
+    "key": "same-day",
+    "supplier": "Montrose Papers",
+    "title": "The 11 a.m. cutoff",
+    "plannedDate": "2026-11-27",
+    "invoice": "same-day-invoice.pdf",
+    "statement": "same-day-bank.csv",
+    "payout": {
+      "id": "po_demo_montrose_1000",
+      "amount": 100000,
+      "status": "paid",
+      "arrival_date": "2026-11-27"
+    }
+  },
+  {
+    "key": "revised",
+    "supplier": "Bracken Print Works",
+    "title": "Revised supplier cutoff",
+    "plannedDate": "2026-11-27",
+    "invoice": "revised-invoice.pdf",
+    "statement": "revised-bank.csv",
+    "addendum": "revised-addendum.pdf",
+    "payout": {
+      "id": "po_demo_bracken_1000",
+      "amount": 100000,
+      "status": "paid",
+      "arrival_date": "2026-11-27"
+    }
+  }
+]

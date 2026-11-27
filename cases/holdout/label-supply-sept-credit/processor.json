@@ -1,0 +1,43 @@
+{
+  "payouts": [
+    {
+      "id": "po_KS91",
+      "object": "payout",
+      "amount": 109350,
+      "currency": "eur",
+      "status": "paid",
+      "arrival_date": "2026-09-18",
+      "reconciliation_status": "completed",
+      "description": "First morning card batch September 18"
+    },
+    {
+      "id": "po_KS92",
+      "object": "payout",
+      "amount": 109350,
+      "currency": "eur",
+      "status": "in_transit",
+      "arrival_date": "2026-09-18",
+      "reconciliation_status": "in_progress",
+      "description": "Second card batch. Separate remittance from KS91."
+    },
+    {
+      "id": "po_KS95",
+      "object": "payout",
+      "amount": 487642,
+      "currency": "eur",
+      "status": "in_transit",
+      "arrival_date": "2026-09-21",
+      "reconciliation_status": "in_progress",
+      "description": "Next business day disbursement for September orders."
+    }
+  ],
+  "reserves": [
+    {
+      "id": "RSV-KS71",
+      "amount": 142510,
+      "currency": "EUR",
+      "available_on": "2026-09-18",
+      "destination": "processor available balance"
+    }
+  ]
+}

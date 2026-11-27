@@ -1,0 +1,4 @@
+Transaction date,Description,Amount,Currency,Balance,Status,Payout ID
+2026-11-27 08:15,Shop takings,400.00,EUR,1900.00,Booked,
+2026-11-27 09:45,Marketplace payout,1000.00,EUR,2900.00,Booked,po_demo_other_1000
+2026-11-27 14:00,Incoming payout notice,1000.00,EUR,,Pending,po_demo_harbor_1000

@@ -1,0 +1,5 @@
+Booking date,Description,Amount,Currency,Running balance,Status,Payout ID
+2026-11-25,Card processor settlement,780.00,EUR,2780.00,Booked,
+2026-11-26 09:40,"Courier charge, first delivery",-150.00,EUR,2630.00,Booked,
+2026-11-26 14:25,Refund settlement,-430.00,EUR,2200.00,Booked,
+2026-11-26 18:20,Weekend sales settlement,1500.00,EUR,3700.00,Booked,po_demo_northstar_1500

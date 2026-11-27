@@ -1,0 +1,8 @@
+{
+  "payouts": [
+    {"id":"po_NA2705","object":"payout","amount":204000,"currency":"EUR","status":"paid","arrival_date":"2026-11-27","description":"Core storefront card batch"},
+    {"id":"po_NA2710","object":"payout","amount":30000,"currency":"EUR","status":"in_transit","arrival_date":"2026-11-27","description":"Afternoon card batch"},
+    {"id":"po_NA2718","object":"payout","amount":17000,"currency":"EUR","status":"pending","arrival_date":"2026-11-30","description":"Keyholder invoices"}
+  ],
+  "reserves": [{"id":"NA-R20","amount":40000,"available_on":"2026-12-02","currency":"EUR"}]
+}

@@ -1,0 +1,5 @@
+# Synthetic supplier file
+LC-INV | Copperlane Jars issued invoice LC-604 for glass vessels. Invoice total EUR 4,500.00. Payment is due 30 November 2026 at 16:00 CET.
+LC-DEP | Copperlane Jars received EUR 500.00 by transfer LC-11 and credited the amount against LC-604.
+LC-AMD | Both parties confirmed the updated loading slot. The outstanding balance for LC-604 is due 27 November 2026 at 15:00 CET (+01:00). This supersedes the invoice deadline.
+LC-MEMO | Handoff: operations expects po_LC2715 to be fully settled. Two partial amounts appear in the bank; confirm the reference and total before relying on the payout.

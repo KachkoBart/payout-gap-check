@@ -1,0 +1,4481 @@
+{
+  "version": 1,
+  "model": "openai/gpt-4.1-mini",
+  "startedAt": "2026-11-27T18:25:54.638Z",
+  "trials": [
+    {
+      "count": 1,
+      "mode": "one-pair",
+      "capacity": 1,
+      "maxPairs": 1,
+      "activeAgents": 0,
+      "peakAgents": 2,
+      "throttles": 0,
+      "ready": 1,
+      "failed": 0,
+      "running": 0,
+      "waiting": 0,
+      "paused": false,
+      "elapsedMs": 1989.8289999999997,
+      "complete": true,
+      "tasks": [
+        {
+          "id": "queue-01",
+          "label": "CSE-401",
+          "status": "ready",
+          "startedMs": 0.13170000000002346,
+          "finishedMs": 1989.8226999999997,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1535.8303,
+            "agentIds": [
+              "135882d1-9352-4616-88a0-fca88d6e76c4",
+              "7ae10b6a-bcb6-447c-bd00-837da9bc2b03"
+            ],
+            "loopIds": [
+              "55096a3a-a927-4981-a70c-8c39bc335958",
+              "20e33326-c44c-48fa-8fd8-88bcfb3c7aa7"
+            ]
+          }
+        }
+      ],
+      "timeline": [
+        {
+          "atMs": 0.062300000000050204,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 1,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.13589999999999236,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 2.54830000000004,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 2.9767000000000507,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1538.8489999999997,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1988.5706,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1989.8289999999997,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 0,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        }
+      ],
+      "exact": 1,
+      "firstReadyMs": 1989.8226999999997,
+      "p95ReadyMs": 1989.8226999999997,
+      "billedTasks": 1,
+      "reportedCostRub": 0.05130366
+    },
+    {
+      "count": 1,
+      "mode": "adaptive",
+      "capacity": 1,
+      "maxPairs": 3,
+      "activeAgents": 0,
+      "peakAgents": 2,
+      "throttles": 0,
+      "ready": 1,
+      "failed": 0,
+      "running": 0,
+      "waiting": 0,
+      "paused": false,
+      "elapsedMs": 2039.7718,
+      "complete": true,
+      "tasks": [
+        {
+          "id": "queue-01",
+          "label": "CSE-401",
+          "status": "ready",
+          "startedMs": 0.023399999999583088,
+          "finishedMs": 2039.7683000000002,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.051601369999999994,
+            "overlapMs": 1610.8763999999996,
+            "agentIds": [
+              "e1923431-9537-4f1f-8aa0-2d52172b0aff",
+              "52fca265-1454-4395-b837-e13787cf2ad1"
+            ],
+            "loopIds": [
+              "243c3e8f-c7cc-496e-88f2-27f1e66fcc60",
+              "ba3a63a3-cc5f-4d98-adbd-4433916e080a"
+            ]
+          }
+        }
+      ],
+      "timeline": [
+        {
+          "atMs": 0.014599999999973079,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 1,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.02779999999984284,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.5054999999997563,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.5886999999997897,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1611.4820999999997,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 2039.2165,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 2039.7718,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 0,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        }
+      ],
+      "exact": 1,
+      "firstReadyMs": 2039.7683000000002,
+      "p95ReadyMs": 2039.7683000000002,
+      "billedTasks": 1,
+      "reportedCostRub": 0.051601369999999994
+    },
+    {
+      "count": 5,
+      "mode": "adaptive",
+      "capacity": 3,
+      "maxPairs": 3,
+      "activeAgents": 0,
+      "peakAgents": 5,
+      "throttles": 0,
+      "ready": 5,
+      "failed": 0,
+      "running": 0,
+      "waiting": 0,
+      "paused": false,
+      "elapsedMs": 5967.757099999999,
+      "complete": true,
+      "tasks": [
+        {
+          "id": "queue-01",
+          "label": "CSE-401",
+          "status": "ready",
+          "startedMs": 0.04029999999966094,
+          "finishedMs": 1993.4065999999993,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1386.0153,
+            "agentIds": [
+              "fed1dec2-acf4-4b6a-a7cd-0f3ad10bf3f0",
+              "86b57c53-7682-4d3f-b084-298ba2f864a1"
+            ],
+            "loopIds": [
+              "5af9c435-2603-45bc-ba3c-13e92c90c5a1",
+              "ba971a82-43bb-4740-8b16-c660658dbd24"
+            ]
+          }
+        },
+        {
+          "id": "queue-02",
+          "label": "CSE-402",
+          "status": "ready",
+          "startedMs": 1993.4155,
+          "finishedMs": 3986.5265999999992,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1949.9413000000004,
+            "agentIds": [
+              "e39440a7-6a88-4ee6-ac50-3c87583c1f72",
+              "109bcbae-1460-4fee-a3c5-cfff4b991dc7"
+            ],
+            "loopIds": [
+              "33d9e663-ad80-443d-ad68-0133f42e63e7",
+              "57c63c8b-2c19-42c3-bbaf-73ae5906eab9"
+            ]
+          }
+        },
+        {
+          "id": "queue-03",
+          "label": "CSE-403",
+          "status": "ready",
+          "startedMs": 1994.5679999999993,
+          "finishedMs": 4601.232599999999,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05152416,
+            "overlapMs": 1678.7487999999994,
+            "agentIds": [
+              "fce8ecea-60d1-4a43-8489-ea9454e7f35d",
+              "8e63684b-a2ba-46d1-a083-92d51fa12d9d"
+            ],
+            "loopIds": [
+              "23693754-6fb7-43fd-b962-7cf3d8a75fb7",
+              "06634afe-c263-492e-b19b-2303fa7cc0e8"
+            ]
+          }
+        },
+        {
+          "id": "queue-04",
+          "label": "CSE-404",
+          "status": "ready",
+          "startedMs": 3986.548499999999,
+          "finishedMs": 5967.7556,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1511.8829999999998,
+            "agentIds": [
+              "e2fb048b-e455-4486-afd4-1e5b1c639d8d",
+              "37ee5a92-1c36-4aea-9708-31dc658ec66b"
+            ],
+            "loopIds": [
+              "a701ac76-e56b-4a85-a443-f2a0938279ab",
+              "40f313a5-e3f9-40c9-a229-429adfcf5a0c"
+            ]
+          }
+        },
+        {
+          "id": "queue-05",
+          "label": "CSE-405",
+          "status": "ready",
+          "startedMs": 3987.4323999999997,
+          "finishedMs": 5774.4612,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1654.0607,
+            "agentIds": [
+              "bed62662-dfa9-4eb2-8785-da696a8e573f",
+              "ffe01171-78f8-46eb-ae18-c2d913515bee"
+            ],
+            "loopIds": [
+              "d46f46d5-2de6-4c2e-bde7-2afd876e06f9",
+              "331d1cad-cbe8-4d8c-afb8-4ef482a054bd"
+            ]
+          }
+        }
+      ],
+      "timeline": [
+        {
+          "atMs": 0.026600000000144064,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 5,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.04239999999936117,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.7209999999995489,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.8242000000000189,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1386.8557999999994,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1992.8913999999995,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1993.4099999999999,
+          "agents": 0,
+          "capacity": 2,
+          "running": 0,
+          "waiting": 4,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1993.4164,
+          "agents": 0,
+          "capacity": 2,
+          "running": 1,
+          "waiting": 3,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1994.5716999999995,
+          "agents": 0,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 2,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1995.6441999999997,
+          "agents": 1,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 2,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1995.7798999999995,
+          "agents": 2,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 2,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1995.8514999999998,
+          "agents": 3,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 2,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1995.9307,
+          "agents": 4,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 2,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3674.7034000000003,
+          "agents": 3,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 2,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3945.7487999999994,
+          "agents": 2,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 2,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3986.1859999999997,
+          "agents": 1,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 2,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3986.5295000000006,
+          "agents": 1,
+          "capacity": 3,
+          "running": 1,
+          "waiting": 2,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3986.5499999999993,
+          "agents": 1,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 1,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3987.4364000000005,
+          "agents": 1,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 0,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3988.080399999999,
+          "agents": 2,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 0,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3988.2294,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 0,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3988.3055000000004,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 0,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3988.352999999999,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 0,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 4600.6888,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 0,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 4601.2348999999995,
+          "agents": 4,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 0,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5500.1507,
+          "agents": 3,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 0,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5642.4313999999995,
+          "agents": 2,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 0,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5774.116899999999,
+          "agents": 1,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 0,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5774.4632,
+          "agents": 1,
+          "capacity": 3,
+          "running": 1,
+          "waiting": 0,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5967.5836,
+          "agents": 0,
+          "capacity": 3,
+          "running": 1,
+          "waiting": 0,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5967.757099999999,
+          "agents": 0,
+          "capacity": 3,
+          "running": 0,
+          "waiting": 0,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        }
+      ],
+      "exact": 5,
+      "firstReadyMs": 1993.4065999999993,
+      "p95ReadyMs": 5967.7556,
+      "billedTasks": 5,
+      "reportedCostRub": 0.2575031
+    },
+    {
+      "count": 5,
+      "mode": "one-pair",
+      "capacity": 1,
+      "maxPairs": 1,
+      "activeAgents": 0,
+      "peakAgents": 2,
+      "throttles": 0,
+      "ready": 5,
+      "failed": 0,
+      "running": 0,
+      "waiting": 0,
+      "paused": false,
+      "elapsedMs": 9420.5967,
+      "complete": true,
+      "tasks": [
+        {
+          "id": "queue-01",
+          "label": "CSE-401",
+          "status": "ready",
+          "startedMs": 0.024899999998524436,
+          "finishedMs": 1745.955899999999,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1311.276100000001,
+            "agentIds": [
+              "fe8e3659-0680-42be-b340-e848c94c3911",
+              "2287e6c1-89c5-4a0a-a56f-941a668464e5"
+            ],
+            "loopIds": [
+              "511f36d1-57a8-4a9a-9129-bfebd58a6695",
+              "167228c3-a747-4c78-9673-79712430fb67"
+            ]
+          }
+        },
+        {
+          "id": "queue-02",
+          "label": "CSE-402",
+          "status": "ready",
+          "startedMs": 1745.9615999999987,
+          "finishedMs": 3822.058499999999,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05187688,
+            "overlapMs": 1597.4457000000002,
+            "agentIds": [
+              "9ee97abf-cc34-40e3-81e6-e77bdf8cec81",
+              "bfce5c9a-0f0a-4f7b-ae5c-0c889bff28d1"
+            ],
+            "loopIds": [
+              "74828887-b218-4a5a-976b-8159fbe083ac",
+              "6b32e3e8-6085-4722-83d2-8ea71e4a8a7d"
+            ]
+          }
+        },
+        {
+          "id": "queue-03",
+          "label": "CSE-403",
+          "status": "ready",
+          "startedMs": 3822.0643999999993,
+          "finishedMs": 5725.6720000000005,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.04862861,
+            "overlapMs": 1394.9813999999988,
+            "agentIds": [
+              "2d6d746f-eca0-468d-86f8-fed6ddd22637",
+              "b4ada948-3e2b-40ea-8b02-305d50cdeaa0"
+            ],
+            "loopIds": [
+              "ccd3a719-e312-413e-8597-755f01e04ffb",
+              "e1cb7998-3e07-4e64-9752-a1348df60c04"
+            ]
+          }
+        },
+        {
+          "id": "queue-04",
+          "label": "CSE-404",
+          "status": "ready",
+          "startedMs": 5725.679399999999,
+          "finishedMs": 7712.2436,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1385.1574999999975,
+            "agentIds": [
+              "3f4a3fae-c6a9-4282-9e2c-bca0239cc7ac",
+              "a4529623-21dc-4c4a-981c-cc979a42e689"
+            ],
+            "loopIds": [
+              "677f3ce8-6389-43a4-ad43-a6fc8c35b53a",
+              "1ed9da66-5dee-4bbf-bee6-10463b7a6cd1"
+            ]
+          }
+        },
+        {
+          "id": "queue-05",
+          "label": "CSE-405",
+          "status": "ready",
+          "startedMs": 7712.2554,
+          "finishedMs": 9420.594499999997,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1613.5137000000032,
+            "agentIds": [
+              "b34f5d54-29e0-46fc-a119-aa92f2fa5c29",
+              "a397bd7b-10f1-4479-a056-c397268f4a98"
+            ],
+            "loopIds": [
+              "515843c0-06b3-4020-a9ae-631220ee8c20",
+              "a7976076-741b-44a9-b122-16c0a6a5bb47"
+            ]
+          }
+        }
+      ],
+      "timeline": [
+        {
+          "atMs": 0.01389999999992142,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 5,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.03229999999894062,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.4933000000000902,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.5873999999985244,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1311.879499999999,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1745.5926,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1745.9582999999984,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 4,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1745.9622,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 3,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1746.3822,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 3,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1746.4384999999984,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 3,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3343.9012999999995,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 3,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3821.8131999999987,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 3,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3822.0609999999997,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 3,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3822.0649999999987,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 2,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3822.6124999999993,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 2,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3822.696099999999,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 2,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5217.692299999999,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 2,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5725.216599999998,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 2,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5725.6752,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 2,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5725.680200000001,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 1,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5726.0705,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 1,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5726.1193,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 1,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7111.2911,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 1,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7711.916899999998,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 1,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7712.246499999999,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 1,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7712.257599999999,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7713.550999999998,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7713.693399999998,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9327.2285,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9420.255199999998,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9420.5967,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 0,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        }
+      ],
+      "exact": 5,
+      "firstReadyMs": 1745.955899999999,
+      "p95ReadyMs": 9420.594499999997,
+      "billedTasks": 5,
+      "reportedCostRub": 0.25479862
+    },
+    {
+      "count": 20,
+      "mode": "one-pair",
+      "capacity": 1,
+      "maxPairs": 1,
+      "activeAgents": 0,
+      "peakAgents": 2,
+      "throttles": 0,
+      "ready": 20,
+      "failed": 0,
+      "running": 0,
+      "waiting": 0,
+      "paused": false,
+      "elapsedMs": 38216.5009,
+      "complete": true,
+      "tasks": [
+        {
+          "id": "queue-01",
+          "label": "CSE-401",
+          "status": "ready",
+          "startedMs": 0.021300000000337604,
+          "finishedMs": 1780.1391000000003,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1609.5205999999998,
+            "agentIds": [
+              "22153387-55a4-47cf-bec3-4f1e13f60182",
+              "3c5a2db7-c084-4b8f-b8ff-8c41e95767ed"
+            ],
+            "loopIds": [
+              "1dc3cda3-2db5-487f-a3a5-cd16afbe9455",
+              "b362e393-1e23-4c70-bc14-f0d11c837e5d"
+            ]
+          }
+        },
+        {
+          "id": "queue-02",
+          "label": "CSE-402",
+          "status": "ready",
+          "startedMs": 1780.1450000000004,
+          "finishedMs": 3436.369200000001,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1253.925299999999,
+            "agentIds": [
+              "fc28fc78-af44-42f8-9946-dbd5096dc7cf",
+              "55372f8f-bf16-4ee9-939a-e02fcc823eb3"
+            ],
+            "loopIds": [
+              "8ca5c3d5-4e9d-4225-9cbe-cf16ff9e2852",
+              "64cd2b59-63d7-4304-bf01-40baf21c8920"
+            ]
+          }
+        },
+        {
+          "id": "queue-03",
+          "label": "CSE-403",
+          "status": "ready",
+          "startedMs": 3436.3735000000015,
+          "finishedMs": 5390.8688,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1884.6237,
+            "agentIds": [
+              "bef83877-cd8a-4cde-ab0c-e69dcb3447ec",
+              "0a4b08dd-a45e-49cd-a4e2-4596fc693a43"
+            ],
+            "loopIds": [
+              "36ff3b6e-3ed1-4819-ae13-b02e2edfc1b8",
+              "f5e24029-d103-47f9-afc2-9f39daaa85de"
+            ]
+          }
+        },
+        {
+          "id": "queue-04",
+          "label": "CSE-404",
+          "status": "ready",
+          "startedMs": 5390.876500000002,
+          "finishedMs": 6991.582200000001,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1117.3580999999976,
+            "agentIds": [
+              "e457675c-eba5-466d-b6b8-a0c090ff6de2",
+              "e8a32981-31e6-4529-bda6-304629d87f3c"
+            ],
+            "loopIds": [
+              "0505f5bc-33ea-4403-9bff-c8e29361ec06",
+              "ddfc0028-5de5-4a18-9af3-0adb739ed8db"
+            ]
+          }
+        },
+        {
+          "id": "queue-05",
+          "label": "CSE-405",
+          "status": "ready",
+          "startedMs": 6991.586800000001,
+          "finishedMs": 9099.202100000002,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05114201,
+            "overlapMs": 1437.6777000000002,
+            "agentIds": [
+              "c7a18327-a883-4634-aa88-cf1dd44eee5f",
+              "f2637425-5c08-4805-a532-4214568f1ebb"
+            ],
+            "loopIds": [
+              "89cb71b2-3efe-4ef2-bc0c-c764a8d17e95",
+              "c368b11b-a0e2-4cab-bf22-d6d8f77d4c23"
+            ]
+          }
+        },
+        {
+          "id": "queue-06",
+          "label": "CSE-406",
+          "status": "ready",
+          "startedMs": 9099.2068,
+          "finishedMs": 11036.287400000001,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1564.5324999999975,
+            "agentIds": [
+              "7cc7952d-585c-4d98-9050-bb9363d9830f",
+              "e56fb3d1-47ca-44d9-96b7-dd9c1e8b864d"
+            ],
+            "loopIds": [
+              "e72231aa-4149-4082-9dba-989ed75ac7a8",
+              "f33c95c3-59a5-4a49-930e-9f2300df7f42"
+            ]
+          }
+        },
+        {
+          "id": "queue-07",
+          "label": "CSE-407",
+          "status": "ready",
+          "startedMs": 11036.2916,
+          "finishedMs": 13414.460900000002,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1283.3102,
+            "agentIds": [
+              "132ac2fc-b4aa-4a3e-ae44-f2a5556d59e7",
+              "528b71e7-b84d-452f-b9b5-b08510080a8a"
+            ],
+            "loopIds": [
+              "cb82e719-f413-434a-9f07-841328980641",
+              "6caceab5-72d5-447a-a501-0f2f675a500e"
+            ]
+          }
+        },
+        {
+          "id": "queue-08",
+          "label": "CSE-408",
+          "status": "ready",
+          "startedMs": 13414.468900000003,
+          "finishedMs": 15134.071700000004,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05187688,
+            "overlapMs": 1285.222799999996,
+            "agentIds": [
+              "f9162f33-ab5d-43ce-8a9e-3873b1fb96b6",
+              "5f243373-8ee9-4ed0-8809-028ea4cd3fc3"
+            ],
+            "loopIds": [
+              "6d0f3349-910d-4745-b9ea-c2b42aec7f16",
+              "cedaabbe-a2ea-4e1b-ba00-6f351ac72e1c"
+            ]
+          }
+        },
+        {
+          "id": "queue-09",
+          "label": "CSE-409",
+          "status": "ready",
+          "startedMs": 15134.079099999999,
+          "finishedMs": 17391.6611,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1947.1209999999992,
+            "agentIds": [
+              "2418b14b-393d-480f-be84-3acef36b0bdb",
+              "d49e0c4c-fe3c-4bfd-bbca-a5a277ab5446"
+            ],
+            "loopIds": [
+              "880a41dc-b882-40c5-9fe4-a7abfe21fe99",
+              "600cd20d-9196-4a02-bb22-8e6219265f93"
+            ]
+          }
+        },
+        {
+          "id": "queue-10",
+          "label": "CSE-410",
+          "status": "ready",
+          "startedMs": 17391.667100000002,
+          "finishedMs": 19145.899800000003,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05190631,
+            "overlapMs": 1403.8403000000035,
+            "agentIds": [
+              "c746b1ce-f372-4eee-8cba-dd7825412017",
+              "09f3bd52-0005-4aa7-aebc-0f031cf444dc"
+            ],
+            "loopIds": [
+              "091ba34a-5382-4ac7-bdb3-071d166b93e1",
+              "7538d48d-74c3-496a-bff6-34904622663c"
+            ]
+          }
+        },
+        {
+          "id": "queue-11",
+          "label": "CSE-411",
+          "status": "ready",
+          "startedMs": 19145.904700000003,
+          "finishedMs": 21191.279400000003,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1252.9579999999987,
+            "agentIds": [
+              "4a48d8fb-a78b-4603-85ad-ff9a132da203",
+              "1ace77bb-580f-425e-b4db-eb4b842eabec"
+            ],
+            "loopIds": [
+              "11872735-1cd6-4510-92f5-0de582b2451d",
+              "23bd03ae-5c36-4447-b249-adb3687c66cd"
+            ]
+          }
+        },
+        {
+          "id": "queue-12",
+          "label": "CSE-412",
+          "status": "ready",
+          "startedMs": 21191.2858,
+          "finishedMs": 23096.7262,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05187688,
+            "overlapMs": 1251.4133999999976,
+            "agentIds": [
+              "3328e2c0-e7b2-43b0-a405-d676a50fb058",
+              "761a04b1-72d0-42be-be6b-5f5caff9feff"
+            ],
+            "loopIds": [
+              "aa6baa98-d61a-4ad3-86b6-c2daaf8c4590",
+              "ad852d46-74a9-49cc-b1c9-e0d2bc82c003"
+            ]
+          }
+        },
+        {
+          "id": "queue-13",
+          "label": "CSE-413",
+          "status": "ready",
+          "startedMs": 23096.8109,
+          "finishedMs": 25004.178499999998,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1248.4584000000032,
+            "agentIds": [
+              "a338b903-fe68-4451-879d-ade84c757c4e",
+              "7793ada5-bbec-4c93-8cdf-d6f1523439ed"
+            ],
+            "loopIds": [
+              "c4eea448-a667-4176-8e00-33ba0cb598bd",
+              "4d9a4f1f-501f-4945-b457-ba9b734fc5b6"
+            ]
+          }
+        },
+        {
+          "id": "queue-14",
+          "label": "CSE-414",
+          "status": "ready",
+          "startedMs": 25004.1842,
+          "finishedMs": 26697.900599999997,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1181.1930999999968,
+            "agentIds": [
+              "0a49d151-2e03-41aa-9a55-8c4c027ba87c",
+              "fa74db25-ee7f-4ad1-85c3-3ee724b56665"
+            ],
+            "loopIds": [
+              "3cf815eb-9a39-46a5-b5e5-d5a338d52229",
+              "1c8341c5-0885-4d28-a362-d6c978b55d12"
+            ]
+          }
+        },
+        {
+          "id": "queue-15",
+          "label": "CSE-415",
+          "status": "ready",
+          "startedMs": 26697.905199999997,
+          "finishedMs": 28324.717399999998,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05152416,
+            "overlapMs": 1314.7871000000014,
+            "agentIds": [
+              "492bfcb4-9a8d-440d-aa43-7f29314f9ee9",
+              "b52e0a0b-6ffc-4dbf-aa0b-743de85354a7"
+            ],
+            "loopIds": [
+              "d708feef-ee38-459c-9bb4-9d47a38b4172",
+              "b1063976-9a97-4bd9-80b9-366b0714bf2b"
+            ]
+          }
+        },
+        {
+          "id": "queue-16",
+          "label": "CSE-416",
+          "status": "ready",
+          "startedMs": 28324.7217,
+          "finishedMs": 30136.5986,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05187688,
+            "overlapMs": 1808.5109000000011,
+            "agentIds": [
+              "ba055626-3e92-4eb8-9caa-a2ba77815848",
+              "7cb18d2a-f682-431d-bed1-209323cffb83"
+            ],
+            "loopIds": [
+              "dba2d3f4-939e-4fe7-99f6-9c49575a5b18",
+              "6e12b0ea-821d-4ab0-82e8-596dbad5ec5a"
+            ]
+          }
+        },
+        {
+          "id": "queue-17",
+          "label": "CSE-417",
+          "status": "ready",
+          "startedMs": 30136.6029,
+          "finishedMs": 32164.066300000002,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1317.4843000000037,
+            "agentIds": [
+              "e4effa6d-bc8d-4f06-82d9-20f6479d6c0b",
+              "206baaa3-679e-4757-b6e6-ae6541f4ff78"
+            ],
+            "loopIds": [
+              "b5413935-ed4d-4f0d-ba82-bd1d98e4c3e4",
+              "3f56132b-c243-45d0-a565-d88d504b6024"
+            ]
+          }
+        },
+        {
+          "id": "queue-18",
+          "label": "CSE-418",
+          "status": "ready",
+          "startedMs": 32164.071399999997,
+          "finishedMs": 34124.3998,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05209738,
+            "overlapMs": 1403.2469000000056,
+            "agentIds": [
+              "1547d7fb-4546-45e2-9b8a-ca6e37bc259c",
+              "f4ec0ebb-49ab-417a-be10-25f075d8f500"
+            ],
+            "loopIds": [
+              "d94b107f-8cca-4a04-b781-f8c334537d2f",
+              "e636d15a-02a7-4f96-ade4-a17bab104d3b"
+            ]
+          }
+        },
+        {
+          "id": "queue-19",
+          "label": "CSE-419",
+          "status": "ready",
+          "startedMs": 34124.403600000005,
+          "finishedMs": 36299.666,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05152416,
+            "overlapMs": 1319.3315999999977,
+            "agentIds": [
+              "035d0884-1b41-4e56-8b5c-2dfd0c36909c",
+              "8f568bad-f7a9-4277-926a-1ad3299c546e"
+            ],
+            "loopIds": [
+              "19538c38-fd70-4cf2-9a6e-22605bcc4962",
+              "a6eef532-d3b6-41d0-8fcc-057991e76ff3"
+            ]
+          }
+        },
+        {
+          "id": "queue-20",
+          "label": "CSE-420",
+          "status": "ready",
+          "startedMs": 36299.673299999995,
+          "finishedMs": 38216.499899999995,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05225903,
+            "overlapMs": 1393.4860000000044,
+            "agentIds": [
+              "77cc765c-04b5-4e2a-9fc6-dfeb841d6007",
+              "0ba3b472-8531-46bd-96d8-b95409370814"
+            ],
+            "loopIds": [
+              "16677293-b7ac-47c5-a169-c48b9dcf1ad5",
+              "852734d2-e34e-44d0-900a-4b306d00438f"
+            ]
+          }
+        }
+      ],
+      "timeline": [
+        {
+          "atMs": 0.01569999999992433,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 20,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.022400000001653098,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 19,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.3544000000001688,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 19,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.3981999999996333,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 19,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1609.928899999999,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 19,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1779.8100999999988,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 19,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1780.141599999999,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 19,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1780.1458999999995,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 18,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1780.5862000000016,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 18,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1780.6499000000003,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 18,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3034.5895999999993,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 18,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3436.2613999999994,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 18,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3436.3704,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 18,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3436.3745000000017,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 17,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3437.044399999999,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 17,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3437.0930000000008,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 17,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5321.727900000002,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 17,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5390.510200000001,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 17,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5390.872200000002,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 17,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5390.8778999999995,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 16,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5391.4202000000005,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 16,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5391.4805000000015,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 16,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 6508.8505000000005,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 16,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 6991.460299999999,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 16,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 6991.5838,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 16,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 6991.587800000001,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 15,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 6992.0425,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 15,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 6992.0969000000005,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 15,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 8429.794399999999,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 15,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9098.9463,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 15,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9099.2036,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 15,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9099.2078,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 14,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9099.593100000002,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 14,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9099.645199999999,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 14,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 10664.189300000002,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 14,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11036.1642,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 14,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11036.2889,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 14,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11036.2926,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 13,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11036.761000000002,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 13,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11036.834900000002,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 13,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 12320.1574,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 13,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13414.0059,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 13,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13414.464300000003,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 13,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13414.4699,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 12,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13414.873000000003,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 12,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13414.917599999997,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 12,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 14700.150899999997,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 12,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 15133.927500000002,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 12,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 15134.0753,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 12,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 15134.080400000003,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 11,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 15134.561700000002,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 11,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 15134.6263,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 11,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 17081.760100000003,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 11,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 17391.3055,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 11,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 17391.6631,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 11,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 17391.6681,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 10,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 17392.166200000003,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 10,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 17392.2145,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 10,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 18796.065,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 10,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 19145.774999999998,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 10,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 19145.901200000004,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 10,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 19145.905600000002,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 9,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 19146.323999999997,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 9,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 19146.371300000003,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 9,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 20399.3408,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 9,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 21190.9642,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 9,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 21191.2815,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 9,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 21191.2867,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 8,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 21191.7176,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 8,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 21191.7711,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 8,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 22443.1954,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 8,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 23096.334700000003,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 8,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 23096.805900000003,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 8,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 23096.8121,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 7,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 23097.3051,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 7,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 23097.365,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 7,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 24345.8369,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 7,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 25003.871000000003,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 7,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 25004.180300000004,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 7,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 25004.1853,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 6,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 25004.637400000003,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 6,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 25004.685500000003,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 6,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 26185.8896,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 6,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 26697.763499999997,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 6,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 26697.9016,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 6,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 26697.906,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 5,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 26698.4091,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 5,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 26698.474,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 5,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 28013.2721,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 5,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 28324.38,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 5,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 28324.7185,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 5,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 28324.722299999998,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 28325.125900000003,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 28325.1755,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 30133.694400000004,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 30136.460000000003,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 4,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 30136.599299999998,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 4,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 30136.6035,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 3,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 30137.062800000003,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 3,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 30137.119300000002,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 3,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 31454.615200000004,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 3,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 32163.6865,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 3,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 32164.0675,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 3,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 32164.0721,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 2,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 32164.512899999998,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 2,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 32164.5583,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 2,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 33567.813899999994,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 2,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 34124.2712,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 2,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 34124.4005,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 2,
+          "ready": 18,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 34124.404200000004,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 1,
+          "ready": 18,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 34124.87790000001,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 1,
+          "ready": 18,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 34124.9262,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 1,
+          "ready": 18,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 35444.27099999999,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 1,
+          "ready": 18,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 36299.3101,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 1,
+          "ready": 18,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 36299.667799999996,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 1,
+          "ready": 19,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 36299.6744,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 19,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 36300.163400000005,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 19,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 36300.2144,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 19,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 37693.710300000006,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 19,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 38216.346399999995,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 0,
+          "ready": 19,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 38216.5009,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 0,
+          "ready": 20,
+          "failed": 0,
+          "paused": false
+        }
+      ],
+      "exact": 20,
+      "firstReadyMs": 1780.1391000000003,
+      "p95ReadyMs": 36299.666,
+      "billedTasks": 20,
+      "reportedCostRub": 1.0323347
+    },
+    {
+      "count": 20,
+      "mode": "adaptive",
+      "capacity": 3,
+      "maxPairs": 3,
+      "activeAgents": 0,
+      "peakAgents": 6,
+      "throttles": 0,
+      "ready": 20,
+      "failed": 0,
+      "running": 0,
+      "waiting": 0,
+      "paused": false,
+      "elapsedMs": 16053.838399999993,
+      "complete": true,
+      "tasks": [
+        {
+          "id": "queue-01",
+          "label": "CSE-401",
+          "status": "ready",
+          "startedMs": 0.015500000001338776,
+          "finishedMs": 1714.6155999999974,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1336.0429000000004,
+            "agentIds": [
+              "d390a5aa-a0e0-40c8-984b-40097c040495",
+              "e376a19e-e813-49b8-a885-bfbd68e4c4b6"
+            ],
+            "loopIds": [
+              "2120dfff-5377-4e40-a29c-f6c3ecc24fac",
+              "80cb04b6-ec95-44d9-9bea-d1e3ff7831b0"
+            ]
+          }
+        },
+        {
+          "id": "queue-02",
+          "label": "CSE-402",
+          "status": "ready",
+          "startedMs": 1714.6204999999973,
+          "finishedMs": 3844.4493999999977,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05187688,
+            "overlapMs": 1163.6672000000035,
+            "agentIds": [
+              "bc55d080-00d0-413d-9e39-1012182b691d",
+              "1352be29-08ca-43c8-892d-dab5fbf654a9"
+            ],
+            "loopIds": [
+              "ab38ef92-d566-4d80-94fa-df2bf482662d",
+              "b96a8f3b-76c2-440f-b105-f23b8ae40318"
+            ]
+          }
+        },
+        {
+          "id": "queue-03",
+          "label": "CSE-403",
+          "status": "ready",
+          "startedMs": 1714.9910000000018,
+          "finishedMs": 3756.3709000000017,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05092151,
+            "overlapMs": 1464.7256000000052,
+            "agentIds": [
+              "fd7ba40c-43e3-417f-8b39-4637a00bc3bb",
+              "1d18a731-9e64-4531-97ea-e015085c98b1"
+            ],
+            "loopIds": [
+              "b361c6ec-c15b-4281-b4b5-67717dfeae99",
+              "6ca3c26d-e2f8-4c2e-8546-3cddd7991391"
+            ]
+          }
+        },
+        {
+          "id": "queue-04",
+          "label": "CSE-404",
+          "status": "ready",
+          "startedMs": 3756.3750999999975,
+          "finishedMs": 5986.3753,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1415.226999999999,
+            "agentIds": [
+              "94dbf957-4ca1-4ad9-b9b2-07d2005c6496",
+              "f4877a8b-34ea-4211-91e5-34d93b283bc6"
+            ],
+            "loopIds": [
+              "88847156-85d9-45c8-8a78-c8498d7ce84f",
+              "484a0547-7713-4c1d-8dd5-04a67b642c6f"
+            ]
+          }
+        },
+        {
+          "id": "queue-05",
+          "label": "CSE-405",
+          "status": "ready",
+          "startedMs": 3756.8027999999977,
+          "finishedMs": 5639.9159,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05152416,
+            "overlapMs": 1741.3096000000005,
+            "agentIds": [
+              "a8bb7fb0-8bb1-4b72-a5a4-85cf3db845ac",
+              "34d89a54-85c5-47c8-a4c5-2b535688258d"
+            ],
+            "loopIds": [
+              "7136c555-a840-4044-b2fb-c73ab532d7bb",
+              "1bc55b41-653b-4d08-b306-8b44b2d55a04"
+            ]
+          }
+        },
+        {
+          "id": "queue-06",
+          "label": "CSE-406",
+          "status": "ready",
+          "startedMs": 3844.453999999998,
+          "finishedMs": 5645.727099999996,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1451.1958999999988,
+            "agentIds": [
+              "de3b3665-f057-4297-927d-5395a3ca0406",
+              "6116e764-89d5-45ce-8bb9-ee3d3ca8f0fa"
+            ],
+            "loopIds": [
+              "118322b5-0c3e-4354-88bb-6dcd0f2947dc",
+              "c88fdd15-226e-4c4c-9052-13176b9d8daa"
+            ]
+          }
+        },
+        {
+          "id": "queue-07",
+          "label": "CSE-407",
+          "status": "ready",
+          "startedMs": 5639.921900000001,
+          "finishedMs": 7558.2359,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1427.6522999999943,
+            "agentIds": [
+              "0dc0e682-f48d-4605-bf7a-88c674b7b527",
+              "3a45bb54-5692-4569-8a0c-6d1c95e902ed"
+            ],
+            "loopIds": [
+              "0e138ef2-c499-4ded-866b-9df34ed2c3b0",
+              "a1e3836f-e6eb-406b-ab22-10c621422e04"
+            ]
+          }
+        },
+        {
+          "id": "queue-08",
+          "label": "CSE-408",
+          "status": "ready",
+          "startedMs": 5645.731399999997,
+          "finishedMs": 7482.237500000003,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05218039,
+            "overlapMs": 1284.1462000000029,
+            "agentIds": [
+              "8f7bdef2-86d1-4f8c-a7ae-70aba22d8a25",
+              "966fe922-6a68-4ed0-a745-918027b00f4f"
+            ],
+            "loopIds": [
+              "c17976cc-1fb0-49c2-944d-00ab81ba1f15",
+              "52b1b8b2-60f6-4784-bcb4-44362a486d1d"
+            ]
+          }
+        },
+        {
+          "id": "queue-09",
+          "label": "CSE-409",
+          "status": "ready",
+          "startedMs": 5986.380299999997,
+          "finishedMs": 7532.8848,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.04958398,
+            "overlapMs": 1439.2072000000044,
+            "agentIds": [
+              "a6be11de-0798-4f2d-a731-67377d5cf782",
+              "bd767598-0858-413f-9a5c-370e309ffb6f"
+            ],
+            "loopIds": [
+              "096a3954-8443-4076-b64f-9a029fbdbdd1",
+              "3b67fe1d-6c1c-49c2-8e78-20d51aaf40f8"
+            ]
+          }
+        },
+        {
+          "id": "queue-10",
+          "label": "CSE-410",
+          "status": "ready",
+          "startedMs": 7482.241699999999,
+          "finishedMs": 9377.8407,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05168581,
+            "overlapMs": 1276.9456999999966,
+            "agentIds": [
+              "473cd898-7c09-4122-a9f6-818ccbb87154",
+              "2d5d2ce7-b8ca-4b20-a207-174069588cc8"
+            ],
+            "loopIds": [
+              "4d39e586-cb34-4d44-8bf3-a0ab7070bd9b",
+              "79f545dd-fb66-4fc8-86d8-c0cdcfdd6631"
+            ]
+          }
+        },
+        {
+          "id": "queue-11",
+          "label": "CSE-411",
+          "status": "ready",
+          "startedMs": 7532.894899999999,
+          "finishedMs": 10499.561000000002,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1407.811600000001,
+            "agentIds": [
+              "935259ba-7907-41bd-9a08-6ef97dd83a71",
+              "bb7f80f2-32bb-4335-b1cd-a5330ef4f9c1"
+            ],
+            "loopIds": [
+              "58b74c77-c549-469f-94a0-d2f15bd91baa",
+              "22076a00-a9a3-4485-94ea-40839c6717c6"
+            ]
+          }
+        },
+        {
+          "id": "queue-12",
+          "label": "CSE-412",
+          "status": "ready",
+          "startedMs": 7558.241899999994,
+          "finishedMs": 9696.2114,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.0525664,
+            "overlapMs": 1019.4526000000042,
+            "agentIds": [
+              "c6398b45-e086-4de7-bfa0-b960427aba45",
+              "fa27d001-1e37-46c1-9efc-1a1394167bfc"
+            ],
+            "loopIds": [
+              "12983256-f8bc-4ed0-8171-785052bb39b2",
+              "45f95ac8-6586-4fd5-b1be-bed38b1e8020"
+            ]
+          }
+        },
+        {
+          "id": "queue-13",
+          "label": "CSE-413",
+          "status": "ready",
+          "startedMs": 9377.844700000001,
+          "finishedMs": 11187.913499999995,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.051601369999999994,
+            "overlapMs": 1040.2299000000057,
+            "agentIds": [
+              "f4048a71-3ef2-455f-a99e-d63372a21bd3",
+              "6683fe3e-bdaa-4627-8fb2-e246ec5e3f0e"
+            ],
+            "loopIds": [
+              "c26c11d4-d275-45cd-bb3b-e2837a20ed61",
+              "76300f96-2336-42b6-a2fa-d4c91aa273ca"
+            ]
+          }
+        },
+        {
+          "id": "queue-14",
+          "label": "CSE-414",
+          "status": "ready",
+          "startedMs": 9696.216199999995,
+          "finishedMs": 11670.426900000006,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05187688,
+            "overlapMs": 1075.9281999999948,
+            "agentIds": [
+              "03b61e38-6851-4da9-8d95-1162086e5183",
+              "b1d34867-19b1-4f3c-a715-965b7b2fc4fb"
+            ],
+            "loopIds": [
+              "db696a78-8c67-4275-93ab-bbd747be6043",
+              "77263757-2f7a-4a51-842a-4be98be9833e"
+            ]
+          }
+        },
+        {
+          "id": "queue-15",
+          "label": "CSE-415",
+          "status": "ready",
+          "startedMs": 10499.566099999996,
+          "finishedMs": 12390.710999999996,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 1375.7402000000002,
+            "agentIds": [
+              "c3cb9ff2-cb2d-4862-b704-83b5ddfddd19",
+              "62a01f48-a604-45b4-8312-93bf6a3ae081"
+            ],
+            "loopIds": [
+              "2ffa3de2-8f98-488f-9382-f04e716b610c",
+              "d9edab43-f21e-4674-9b84-8e9f645dd909"
+            ]
+          }
+        },
+        {
+          "id": "queue-16",
+          "label": "CSE-416",
+          "status": "ready",
+          "startedMs": 11187.9191,
+          "finishedMs": 13274.0821,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05225903,
+            "overlapMs": 1572.2636999999959,
+            "agentIds": [
+              "38c7eddd-405f-4f74-bc07-26c6f3c399b5",
+              "10ba0cb4-0057-47dd-82a5-c52adb743d22"
+            ],
+            "loopIds": [
+              "ac4a7d91-08db-430c-a6fe-32731f455885",
+              "6eccf3b9-384a-4c60-b35f-6b52562018b4"
+            ]
+          }
+        },
+        {
+          "id": "queue-17",
+          "label": "CSE-417",
+          "status": "ready",
+          "startedMs": 11670.431299999997,
+          "finishedMs": 14007.890599999999,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05130366,
+            "overlapMs": 2151.154899999994,
+            "agentIds": [
+              "c280197b-23c2-41de-8a01-94061cf31c3e",
+              "3ab8d2f4-6ee9-478b-b13a-d1778aa8844a"
+            ],
+            "loopIds": [
+              "858ef1df-95e0-498b-a966-6456ee4b7a2a",
+              "573bf18d-1e7e-426a-8b71-1ad8afea7c4b"
+            ]
+          }
+        },
+        {
+          "id": "queue-18",
+          "label": "CSE-418",
+          "status": "ready",
+          "startedMs": 12390.7169,
+          "finishedMs": 14171.419800000003,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05187688,
+            "overlapMs": 1293.55309999999,
+            "agentIds": [
+              "3f86a7c7-03a9-4410-97c2-da32beb62967",
+              "507c4754-d6d2-42e2-b3bc-107a43d8751b"
+            ],
+            "loopIds": [
+              "ff65b8af-bdd1-4086-b884-ee397a69fac1",
+              "54eb981b-a7e0-408b-9058-e1a9ff9099f7"
+            ]
+          }
+        },
+        {
+          "id": "queue-19",
+          "label": "CSE-419",
+          "status": "ready",
+          "startedMs": 13274.086200000005,
+          "finishedMs": 15257.772200000007,
+          "result": {
+            "exact": true,
+            "outcome": "verified",
+            "bankId": "CSV-R5",
+            "costRub": 0.05152416,
+            "overlapMs": 1314.4016999999876,
+            "agentIds": [
+              "bc201822-982c-4d64-8a20-8c3555ba602d",
+              "9b71f942-f0c3-4725-8585-e12cba6a814b"
+            ],
+            "loopIds": [
+              "37b3bffe-84f9-44f2-8df7-9e9eb39fe8bb",
+              "2be35c17-1e1f-444c-b7c8-6540a74a1844"
+            ]
+          }
+        },
+        {
+          "id": "queue-20",
+          "label": "CSE-420",
+          "status": "ready",
+          "startedMs": 14007.896200000003,
+          "finishedMs": 16053.837700000004,
+          "result": {
+            "exact": true,
+            "outcome": "unconfirmed",
+            "bankId": "CSV-R5",
+            "costRub": 0.05190631,
+            "overlapMs": 1457.9334999999992,
+            "agentIds": [
+              "9408cbe7-9b1b-41c8-8384-0fcbfefad7c6",
+              "4b8cee7f-a9c9-4927-add1-4911c9219f46"
+            ],
+            "loopIds": [
+              "a5a80a66-cc28-4c24-9afd-cbff3f28edf3",
+              "24bd6d08-534b-413f-aef6-653d90e57bca"
+            ]
+          }
+        }
+      ],
+      "timeline": [
+        {
+          "atMs": 0.009599999997590203,
+          "agents": 0,
+          "capacity": 1,
+          "running": 0,
+          "waiting": 20,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.01630000000295695,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 19,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.3644999999960419,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 19,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 0.4078000000008615,
+          "agents": 2,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 19,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1336.459600000002,
+          "agents": 1,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 19,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1714.3150999999998,
+          "agents": 0,
+          "capacity": 1,
+          "running": 1,
+          "waiting": 19,
+          "ready": 0,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1714.6169999999984,
+          "agents": 0,
+          "capacity": 2,
+          "running": 0,
+          "waiting": 19,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1714.6209999999992,
+          "agents": 0,
+          "capacity": 2,
+          "running": 1,
+          "waiting": 18,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1714.9921000000031,
+          "agents": 0,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 17,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1715.1838999999964,
+          "agents": 1,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 17,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1715.2275000000009,
+          "agents": 2,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 17,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1715.2436000000016,
+          "agents": 3,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 17,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 1715.2655999999988,
+          "agents": 4,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 17,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 2878.9061999999976,
+          "agents": 3,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 17,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3179.998599999999,
+          "agents": 2,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 17,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3756.0901999999987,
+          "agents": 1,
+          "capacity": 2,
+          "running": 2,
+          "waiting": 17,
+          "ready": 1,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3756.3721000000005,
+          "agents": 1,
+          "capacity": 3,
+          "running": 1,
+          "waiting": 17,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3756.3758000000016,
+          "agents": 1,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 16,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3756.8041999999987,
+          "agents": 1,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 15,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3756.9999000000025,
+          "agents": 2,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 15,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3757.0421999999962,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 15,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3757.0575000000026,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 15,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3757.068099999997,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 15,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3844.3327999999965,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 15,
+          "ready": 2,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3844.4501999999993,
+          "agents": 4,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 15,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3844.454899999997,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 14,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3844.9233999999997,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 14,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 3844.967499999999,
+          "agents": 6,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 14,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5172.277399999999,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 14,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5296.171900000001,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 14,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5498.388800000001,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 14,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5639.438199999997,
+          "agents": 2,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 14,
+          "ready": 3,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5639.917600000001,
+          "agents": 2,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 14,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5639.922500000001,
+          "agents": 2,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 13,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5640.402399999999,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 13,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5640.450899999996,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 13,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5645.630499999999,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 13,
+          "ready": 4,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5645.727899999998,
+          "agents": 3,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 13,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5645.7327000000005,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 12,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5646.119500000001,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 12,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5646.1656,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 12,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5986.245900000002,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 12,
+          "ready": 5,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5986.376400000001,
+          "agents": 4,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 12,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5986.381000000001,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 11,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5986.8537,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 11,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 5986.906799999997,
+          "agents": 6,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 11,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 6930.320599999999,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 11,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7068.112800000003,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 11,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7426.123600000006,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 11,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7482.136899999998,
+          "agents": 2,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 11,
+          "ready": 6,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7482.238299999997,
+          "agents": 2,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 11,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7482.242199999993,
+          "agents": 2,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 10,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7482.660999999993,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 10,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7482.711500000005,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 10,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7532.232000000004,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 10,
+          "ready": 7,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7532.887799999997,
+          "agents": 3,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 10,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7532.896299999993,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 9,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7533.820300000007,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 9,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7533.902000000002,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 9,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7557.896999999997,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 9,
+          "ready": 8,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7558.237200000003,
+          "agents": 4,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 9,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7558.242599999998,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 8,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7558.632700000002,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 8,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 7558.675799999997,
+          "agents": 6,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 8,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 8578.138600000006,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 8,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 8759.6691,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 8,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 8941.727700000003,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 8,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9377.717399999994,
+          "agents": 2,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 8,
+          "ready": 9,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9377.841700000004,
+          "agents": 2,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 8,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9377.845499999996,
+          "agents": 2,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 7,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9378.264800000004,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 7,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9378.3082,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 7,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9696.080499999996,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 7,
+          "ready": 10,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9696.2123,
+          "agents": 3,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 7,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9696.216799999995,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 6,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9696.754,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 6,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 9696.803700000004,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 6,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 10418.546900000001,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 6,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 10498.958199999994,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 6,
+          "ready": 11,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 10499.562300000005,
+          "agents": 3,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 6,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 10499.566699999996,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 5,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 10499.9908,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 5,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 10500.034499999994,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 5,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 10772.742899999997,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 5,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11187.604699999996,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 5,
+          "ready": 12,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11187.914900000003,
+          "agents": 3,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 5,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11187.919699999999,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 4,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11188.301600000006,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 4,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11188.371,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 4,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11670.322100000005,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 4,
+          "ready": 13,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11670.427899999995,
+          "agents": 4,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 4,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11670.431899999996,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 3,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11670.802500000005,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 3,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11670.847500000003,
+          "agents": 6,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 3,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 11875.785600000003,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 3,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 12390.371299999999,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 3,
+          "ready": 14,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 12390.712799999994,
+          "agents": 4,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 3,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 12390.717499999999,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 2,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 12391.153000000006,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 2,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 12391.200200000007,
+          "agents": 6,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 2,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 12760.644700000004,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 2,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13273.980599999995,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 2,
+          "ready": 15,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13274.082899999994,
+          "agents": 4,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 2,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13274.086800000005,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 1,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13274.634699999995,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 1,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13274.678,
+          "agents": 6,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 1,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13684.763399999996,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 1,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 13822.011199999994,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 1,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 14007.521500000003,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 1,
+          "ready": 16,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 14007.891699999993,
+          "agents": 3,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 1,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 14007.896800000002,
+          "agents": 3,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 0,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 14008.319499999998,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 0,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 14008.363299999997,
+          "agents": 5,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 0,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 14171.108900000007,
+          "agents": 4,
+          "capacity": 3,
+          "running": 3,
+          "waiting": 0,
+          "ready": 17,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 14171.422699999996,
+          "agents": 4,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 0,
+          "ready": 18,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 14589.090200000006,
+          "agents": 3,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 0,
+          "ready": 18,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 15257.4366,
+          "agents": 2,
+          "capacity": 3,
+          "running": 2,
+          "waiting": 0,
+          "ready": 18,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 15257.773700000005,
+          "agents": 2,
+          "capacity": 3,
+          "running": 1,
+          "waiting": 0,
+          "ready": 19,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 15466.306599999996,
+          "agents": 1,
+          "capacity": 3,
+          "running": 1,
+          "waiting": 0,
+          "ready": 19,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 16053.707599999994,
+          "agents": 0,
+          "capacity": 3,
+          "running": 1,
+          "waiting": 0,
+          "ready": 19,
+          "failed": 0,
+          "paused": false
+        },
+        {
+          "atMs": 16053.838399999993,
+          "agents": 0,
+          "capacity": 3,
+          "running": 0,
+          "waiting": 0,
+          "ready": 20,
+          "failed": 0,
+          "paused": false
+        }
+      ],
+      "exact": 20,
+      "firstReadyMs": 1714.6155999999974,
+      "p95ReadyMs": 15257.772200000007,
+      "billedTasks": 20,
+      "reportedCostRub": 1.03127368
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "snapshot": { "id": "BAL-2611", "at": "2026-11-26T09:00:00+01:00", "currency": "EUR", "availableCents": 300000, "accountAlias": "Operating • 4021" },
+  "entries": [
+    { "id": "BK-116", "bookedAt": "2026-11-24T10:14:00+01:00", "status": "booked", "currency": "EUR", "amountCents": 184250, "payoutId": "po_AF2411", "memo": "Card settlements | batch 2411" },
+    { "id": "BK-121", "bookedAt": "2026-11-25T15:02:00+01:00", "status": "booked", "currency": "EUR", "amountCents": -60000, "payoutId": null, "memo": "Harbor Boxworks | deposit INV-2741" },
+    { "id": "BK-124", "bookedAt": "2026-11-26T10:21:00+01:00", "status": "booked", "currency": "EUR", "amountCents": 8460, "payoutId": null, "memo": "Return of freight surcharge" },
+    { "id": "BK-125", "bookedAt": "2026-11-26T14:46:00+01:00", "status": "booked", "currency": "EUR", "amountCents": -8460, "payoutId": null, "memo": "Regional courier | November manifest" }
+  ]
+}

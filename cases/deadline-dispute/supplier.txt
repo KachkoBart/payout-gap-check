@@ -1,0 +1,6 @@
+# Synthetic supplier file
+NA-INV | Birch Press invoice NA-216 covers screenprint supplies. Invoice total EUR 5,450.00. The invoice references the final approved collection schedule; it contains no payment cutoff.
+NA-DEP | Birch Press credited EUR 950.00 from NA-11 as an advance against invoice NA-216.
+NA-SALES | Sales proposes payment by 27 November 2026 at 14:00 CET (+01:00). This proposal is not approved by the buyer or supplier finance.
+NA-FIN | Supplier finance proposes payment by 30 November 2026 at 16:00 CET (+01:00). No party approved either proposal. The collection schedule is still under discussion.
+NA-MEMO | Internal memo: po_NA2705 probably covers the invoice. Confirm whether it has reached the bank while we wait for written approval.

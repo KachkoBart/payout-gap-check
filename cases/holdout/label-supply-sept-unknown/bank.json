@@ -1,0 +1,56 @@
+{
+  "snapshot": {
+    "id": "BAL-KS-918",
+    "at": "2026-09-18T09:05:00+02:00",
+    "currency": "EUR",
+    "availableCents": 311749,
+    "accountAlias": "Main receipts 7182"
+  },
+  "entries": [
+    {
+      "id": "BK-KS-15",
+      "bookedAt": "2026-09-16T14:16:00+02:00",
+      "status": "booked",
+      "currency": "EUR",
+      "amountCents": -74235,
+      "payoutId": null,
+      "memo": "Bramble Etch Works down payment for INV-KS817"
+    },
+    {
+      "id": "BK-KS-18",
+      "bookedAt": "2026-09-18T07:52:00+02:00",
+      "status": "booked",
+      "currency": "EUR",
+      "amountCents": 109350,
+      "payoutId": "po_KS91",
+      "memo": "Merchant acquirer batch KS91"
+    },
+    {
+      "id": "BK-KS-21",
+      "bookedAt": "2026-09-18T10:21:00+02:00",
+      "status": "booked",
+      "currency": "EUR",
+      "amountCents": 13420,
+      "payoutId": null,
+      "memo": "Pallet rental credit from Cinderfield Depot"
+    },
+    {
+      "id": "BK-KS-22",
+      "bookedAt": "2026-09-18T12:06:00+02:00",
+      "status": "booked",
+      "currency": "EUR",
+      "amountCents": -5977,
+      "payoutId": null,
+      "memo": "Canal Side Parcels September collection"
+    },
+    {
+      "id": "BK-KS-24",
+      "bookedAt": "2026-09-18T14:12:00+02:00",
+      "status": "pending",
+      "currency": "EUR",
+      "amountCents": 109350,
+      "payoutId": null,
+      "memo": "Incoming clearing entry. Sender label has not arrived."
+    }
+  ]
+}
