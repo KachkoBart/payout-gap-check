@@ -2,7 +2,18 @@
 
 **See which supplier bills you can pay by their deadlines and what to do about a shortfall.** Payout Gap Check turns invoices and bank records into a payment calendar with evidence for each decision.
 
-[Try Cedar](https://kachkobart.github.io/payout-gap-check/judge/) · [Follow the agents](https://kachkobart.github.io/payout-gap-check/judge/#review) · [See the workflow](#demo) · [Run locally](#quickstart) · [Architecture](#architecture) · [Evaluation](#evaluation)
+[For judges](#for-judges) · [Try Cedar](https://kachkobart.github.io/payout-gap-check/judge/) · [Follow the agents](https://kachkobart.github.io/payout-gap-check/judge/#review) · [See the workflow](#demo) · [Run locally](#quickstart) · [Architecture](#architecture) · [Evaluation](#evaluation)
+
+## For judges
+
+The browser demo uses synthetic data and saved Mozaik runs. It opens without a login or an API key.
+
+| Finance track criterion | Where to check it |
+| --- | --- |
+| Usefulness (30) | In [Cedar](https://kachkobart.github.io/payout-gap-check/judge/#cedar), the calendar shows a €1,575 shortfall across two bills. Try both supplier replies. The tentative reply keeps the deadline at 16:00. Apply the explicit agreement to move it to 16:40 and see the shortfall drop to €1,450. |
+| Mozaik concurrency (30) | In [Northstar](https://kachkobart.github.io/payout-gap-check/judge/#review), select **Both agents reading**, then **Question to bank**. Two loops read different documents in parallel, share their findings, and hand off a payout question. In the [batch replay](https://kachkobart.github.io/payout-gap-check/judge/#replay), select **Jump to peak** to see six agents active. [Architecture](#architecture) · [Benchmark](evidence/review-queue/README.md) |
+| Reproducibility (25) | [Quickstart](#quickstart) shows how to run the full workspace with `npm ci` and `npm run workspace`. Try the bundled examples without a key. Run `npm run verify` for the type check, tests and HTTP smoke check. |
+| Care with financial data (15) | In [Northstar](https://kachkobart.github.io/payout-gap-check/judge/#review), select **Verified result** to see the highlighted invoice fields and bank row `CSV-R5`. Switch to **Payout booked** to see the gap fall from €1,550 to €50. Code checks the booking status and source reference, then calculates in integer cents. [Source files and audit records](evidence/workspace/README.md) |
 
 ## What it can do
 
